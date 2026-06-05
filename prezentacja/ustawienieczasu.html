@@ -1,0 +1,198 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/ustawienieczasu"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, SetSeconds, SetMinutes, SetHours, SetDate, SetMonth, SetFullYear i SetTime"/>
+      		<meta property="og:description" content="Instrukcje JS, SetSeconds, SetMinutes, SetHours, SetDate, SetMonth, SetFullYear i SetTime"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, SetSeconds, SetMinutes, SetHours, SetDate, SetMonth, SetFullYear i SetTime</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#kliknij, #kliknij2, #kliknij3, #kliknij4, #kliknij5, #kliknij6, #kliknij7{
+					cursor: pointer;
+					font-family: new times roman;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>SetSeconds, SetMinutes, SetHours, SetDate, SetMonth, SetFullYear i SetTime</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1 (SetSeconds)</h3>
+							<p>let ustawiona_data = new Date();<br/>ustawiona_data.setSeconds(44);<br/>let zmienna = document.getElementById(&quot;kliknij&quot;);<br/>zmienna.addEventListener(&quot;click&quot;,ustaw_czas);<br/>function ustaw_czas(){<br/>zmienna.after(&quot;Ustawiona ilość sekund wynosi &quot;+ustawiona_data.getSeconds()+&quot; sekundy.&quot;);}</p>
+							<p id="kliknij">Kliknij mnie, abym pobrał ustawioną ilość sekund.</p><br/>
+
+							<h3>Przykład 2 (SetMinutes)</h3>
+							<p>let ustawiona_data = new Date();<br/>ustawiona_data.setMinutes(26);<br/>let zmienna2 = document.getElementById(&quot;kliknij2&quot;);<br/>zmienna2.addEventListener(&quot;click&quot;,ustaw_czas2);<br/>function ustaw_czas2(){<br/>zmienna2.after(&quot;Ustawiona ilość minut wynosi &quot;+ustawiona_data.getMinutes()+&quot; minut.&quot;);}</p>
+							<p id="kliknij2">Kliknij mnie, abym pobrał ustawioną ilość minut.</p><br/>
+
+							<h3>Przykład 3 (SetHours)</h3>
+							<p>let ustawiona_data = new Date();<br/>ustawiona_data.setHours(13);<br/>let zmienna3 = document.getElementById(&quot;kliknij3&quot;);<br/>zmienna3.addEventListener(&quot;click&quot;,ustaw_czas3);<br/>function ustaw_czas3(){<br/>zmienna3.after(&quot;Ustawiona ilość godzin wynosi &quot;+ustawiona_data.getHours()+&quot; godzin.&quot;);}</p>
+							<p id="kliknij3">Kliknij mnie, abym pobrał ustawioną ilość godzin.</p><br/>
+
+							<h3>Przykład 4 (SetDate)</h3>
+							<p>let ustawiona_data = new Date();<br/>ustawiona_data.setDate(22);<br/>let zmienna4 = document.getElementById(&quot;kliknij4&quot;);<br/>zmienna4.addEventListener(&quot;click&quot;,ustaw_czas4);<br/>function ustaw_czas4(){<br/>zmienna4.after(&quot;Ustawiona ilość dni wynosi &quot;+ustawiona_data.getDate()+&quot; dni.&quot;);}</p>
+							<p id="kliknij4">Kliknij mnie, abym pobrał ustawioną ilość dni.</p><br/>
+
+							<h3>Przykład 5 (SetMonth)</h3>
+							<p>let ustawiona_data = new Date();<br/>ustawiona_data.setMonth(2);<br/>let zmienna5 = document.getElementById(&quot;kliknij5&quot;);<br/>zmienna5.addEventListener(&quot;click&quot;,ustaw_czas5);<br/>function ustaw_czas5(){<br/>zmienna5.after(&quot;Ustawiony miesiąc to &quot;+ustawiona_data.getMonth()+&quot; czyli Marzec.&quot;);}</p>
+							<p id="kliknij5">Kliknij mnie, abym pobrał ustawiony miesiąc.</p><br/>
+
+							<h3>Przykład 6 (SetFullYear)</h3>
+							<p>let ustawiona_data = new Date();<br/>ustawiona_data.setFullYear(2008);<br/>let zmienna6 = document.getElementById(&quot;kliknij6&quot;);<br/>zmienna6.addEventListener(&quot;click&quot;,ustaw_czas6);<br/>function ustaw_czas6(){<br/>zmienna6.after(&quot;Ustawiony mamy &quot;+ustawiona_data.getFullYear()+&quot; rok.&quot;);}</p>
+							<p id="kliknij6">Kliknij mnie, abym pobrał ustawiony rok.</p><br/>
+
+							<h3>Przykład 7 (SetTime)</h3>
+							<p>let ustaw_sekundy = new Date();<br/>ustaw_sekundy.setTime(1293836400000);<br/>let zmienna7 = document.getElementById(&quot;kliknij7&quot;);<br/>zmienna7.addEventListener(&quot;click&quot;,ustaw_czas7);<br/>function ustaw_czas7(){<br/>zmienna7.after(&quot;Ustawiony czas jako ilość milisekund, które minęły od 1970 roku do 2011 roku, wynosi - &quot;+ustaw_sekundy.getTime()+&quot;.&quot;);}</p>
+							<p id="kliknij7">Kliknij mnie, abym pobrał ustawiony czas w postaci liczby milisekund.</p><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let ustawiona_data = new Date();
+						ustawiona_data.setSeconds(44);
+						ustawiona_data.setMinutes(26);
+						ustawiona_data.setHours(13);
+						ustawiona_data.setDate(22);
+						ustawiona_data.setMonth(2);
+						ustawiona_data.setFullYear(2008);
+						
+						let ustaw_sekundy = new Date();
+						ustaw_sekundy.setTime(1293836400000);
+						
+						let zmienna = document.getElementById("kliknij");
+						zmienna.addEventListener("click",ustaw_czas);
+						function ustaw_czas(){
+							zmienna.after("Ustawiona ilość sekund wynosi "+ustawiona_data.getSeconds()+" sekundy.");
+							zmienna.textContent = "Kliknięcie wykonane!";
+							zmienna.style.cursor = "default";
+							zmienna.removeEventListener("click",ustaw_czas);
+						}
+						
+						let zmienna2 = document.getElementById("kliknij2");
+						zmienna2.addEventListener("click",ustaw_czas2);
+						function ustaw_czas2(){
+							zmienna2.after("Ustawiona ilość minut wynosi "+ustawiona_data.getMinutes()+" minut.");
+							zmienna2.textContent = "Kliknięcie wykonane!";
+							zmienna2.style.cursor = "default";
+							zmienna2.removeEventListener("click",ustaw_czas2);
+						}
+						
+						let zmienna3 = document.getElementById("kliknij3");
+						zmienna3.addEventListener("click",ustaw_czas3);
+						function ustaw_czas3(){
+							zmienna3.after("Ustawiona ilość godzin wynosi "+ustawiona_data.getHours()+" godzin.");
+							zmienna3.textContent = "Kliknięcie wykonane!";
+							zmienna3.style.cursor = "default";
+							zmienna3.removeEventListener("click",ustaw_czas3);
+						}
+						
+						let zmienna4 = document.getElementById("kliknij4");
+						zmienna4.addEventListener("click",ustaw_czas4);
+						function ustaw_czas4(){
+							zmienna4.after("Ustawiona ilość dni wynosi "+ustawiona_data.getDate()+" dni.");
+							zmienna4.textContent = "Kliknięcie wykonane!";
+							zmienna4.style.cursor = "default";
+							zmienna4.removeEventListener("click",ustaw_czas4);
+						}
+						
+						let zmienna5 = document.getElementById("kliknij5");
+						zmienna5.addEventListener("click",ustaw_czas5);
+						function ustaw_czas5(){
+							zmienna5.after("Ustawiony miesiąc to "+ustawiona_data.getMonth()+" czyli Marzec.");
+							zmienna5.textContent = "Kliknięcie wykonane!";
+							zmienna5.style.cursor = "default";
+							zmienna5.removeEventListener("click",ustaw_czas5);
+						}
+						
+						let zmienna6 = document.getElementById("kliknij6");
+						zmienna6.addEventListener("click",ustaw_czas6);
+						function ustaw_czas6(){
+							zmienna6.after("Ustawiony mamy "+ustawiona_data.getFullYear()+" rok.");
+							zmienna6.textContent = "Kliknięcie wykonane!";
+							zmienna6.style.cursor = "default";
+							zmienna6.removeEventListener("click",ustaw_czas6);
+						}
+						
+						let zmienna7 = document.getElementById("kliknij7");
+						zmienna7.addEventListener("click",ustaw_czas7);
+						function ustaw_czas7(){
+							zmienna7.after("Ustawiony czas jako ilość milisekund, które minęły od 1970 roku do 2011 roku, wynosi - "+ustaw_sekundy.getTime()+".");
+							zmienna7.textContent = "Kliknięcie wykonane!";
+							zmienna7.style.cursor = "default";
+							zmienna7.removeEventListener("click",ustaw_czas7);
+						}
+					});
+				</script>
+			</body>
+	</html>

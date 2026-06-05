@@ -1,0 +1,116 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/typeof"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, Typeof"/>
+      		<meta property="og:description" content="Instrukcje JS, Typeof"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, Typeof</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#kliknij{
+					cursor: pointer;
+					font-family: new times roman;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>Typeof</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykłady</h3>
+							<p>let zmienna = document.getElementById(&quot;kliknij&quot;);<br/>zmienna.addEventListener(&quot;click&quot;,pokaz);<br/>function pokaz(){<br/>let lancuch = typeof &quot;przykład łańcucha&quot;;<br/>let liczba = typeof 534;<br/>let obiekt = typeof {wartosc1:&quot;przykład&quot;,wartosc2:&quot;obiektu&quot;};<br/>let data = typeof new Date();<br/>let tablica = typeof [&quot;przykład&quot;,&quot;tablicy&quot;];}</p>
+							<p id="kliknij">Kliknij mnie, aby zobaczyć przykłady typeof dla różnych zmiennych.</p><span id="dodaj"></span><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let zmienna = document.getElementById("kliknij");
+						let dodatek = document.getElementById("dodaj");
+
+						zmienna.addEventListener("click",pokaz);
+						function pokaz(){
+							let lancuch = typeof "przykład łańcucha";
+							let liczba = typeof 534;
+							let obiekt = typeof {wartosc1:"przykład",wartosc2:"obiektu"};
+							let data = typeof new Date();
+							let tablica = typeof ["przykład","tablicy"];
+							dodatek.innerHTML = "Oto przykłady typeof dla różnych zmiennych:<br/>Łańcuch znaków - "+lancuch+"<br/>Zmienna liczbowa - "+liczba+"<br/>Obiekt - "+obiekt+"<br/>Data - "+data+"<br/>Tablica - "+tablica;
+							zmienna.textContent = "Kliknięcie wykonane!";
+							zmienna.style.cursor = "default";
+							zmienna.removeEventListener("click",pokaz);
+						}
+					});
+				</script>
+			</body>
+	</html>

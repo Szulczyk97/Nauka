@@ -1,0 +1,477 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/technologia/js"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS"/>
+      		<meta property="og:description" content="Informacje o Instrukcjach JS"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Informacje o Instrukcjach JS</title>
+			<link rel="stylesheet" href="../css_nauka/nauka_js.css"/>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+			<script type="text/javascript" src="../skrypty_nauka/nauka.js" defer></script>
+		</head>
+			<body>
+				<div id="kontener">
+					<a href="../nauka"><div id="naglowek"><h1>Spis HTML, CSS, JS i Inne</h1></div></a>
+					
+					<div>
+						<a href="html"><div class="klik">HTML</div></a> <a href="css"><div class="klik">CSS</div></a> <a href="js"><div class="klik">JS</div></a> <a href="inne"><div class="klik">Inne</div></a>
+					</div>
+
+					<div id="zawartosc">
+						<div id="menu">
+							<ul class="oczko"><p><b>Instrukcje JS</b></p>
+								<a href="#addeventlistener"><li>AddEventListener</li></a>
+								<a href="#after"><li>After</li></a>
+								<a href="#alert"><li>Alert</li></a>
+								<a href="#append"><li>Append</li></a>
+								<a href="#before"><li>Before</li></a>
+								<a href="#break"><li>Break</li></a>
+								<a href="#button"><li>Button</li></a>
+								<a href="#charat"><li>CharAt</li></a>
+								<a href="#classlist"><li>ClassList</li></a>
+								<a href="#classname"><li>ClassName</li></a>
+								<a href="#clearinterval"><li>ClearInterval</li></a>
+								<a href="#cleartimeout"><li>ClearTimeout</li></a>
+								<a href="#clientx"><li>ClientX</li></a>
+								<a href="#clienty"><li>ClientY</li></a>
+								<a href="#close"><li>Close</li></a>
+								<a href="#concat"><li>Concat</li></a>
+								<a href="#confirm"><li>Confirm</li></a>
+								<a href="#consolelog"><li>Console.Log</li></a>
+								<a href="#const"><li>Const</li></a>
+								<a href="#contenteditable"><li>ContentEditable</li></a>
+								<a href="#continue"><li>Continue</li></a>
+								<a href="#copywithin"><li>CopyWithin</li></a>
+								<a href="#createattribute"><li>CreateAttribute</li></a>
+								<a href="#createelement"><li>CreateElement</li></a>
+								<a href="#createtextnode"><li>CreateTextNode</li></a>
+								<a href="#dateparse"><li>Date.Parse</li></a>
+								<a href="#dowhile"><li>Do while</li></a>
+								<a href="#endswith"><li>EndsWith</li></a>
+								<a href="#eval"><li>Eval</li></a>
+								<a href="#every"><li>Every</li></a>
+								<a href="#fill"><li>Fill</li></a>
+								<a href="#filter"><li>Filter</li></a>
+								<a href="#find"><li>Find</li></a>
+								<a href="#findindex"><li>FindIndex</li></a>
+								<a href="#findlast"><li>FindLast</li></a>
+								<a href="#findlastindex"><li>FindLastIndex</li></a>
+								<a href="#for"><li>For</li></a>
+								<a href="#foreach"><li>ForEach</li></a>
+								<a href="#forin"><li>For in</li></a>
+								<a href="#forof"><li>For of</li></a>
+								<a href="#from"><li>From</li></a>
+								<a href="#getattribute"><li>GetAttribute</li></a>
+								<a href="#getdate"><li>GetDate</li></a>
+								<a href="#getday"><li>GetDay</li></a>
+								<a href="#getelementbyid"><li>GetElementById</li></a>
+								<a href="#getelementsbyclassname"><li>GetElementsByClassName</li></a>
+								<a href="#getelementsbyname"><li>GetElementsByName</li></a>
+								<a href="#getelementsbytagname"><li>GetElementsByTagName</li></a>
+								<a href="#getfullyear"><li>GetFullYear</li></a>
+								<a href="#gethours"><li>GetHours</li></a>
+								<a href="#getminutes"><li>GetMinutes</li></a>
+								<a href="#getmonth"><li>GetMonth</li></a>
+								<a href="#getseconds"><li>GetSeconds</li></a>
+								<a href="#gettime"><li>GetTime</li></a>
+								<a href="#hasattribute"><li>HasAttribute</li></a>
+								<a href="#hasattributes"><li>HasAttributes</li></a>
+								<a href="#if"><li>If</li></a>
+								<a href="#includes"><li>Includes</li></a>
+								<a href="#indexof"><li>IndexOf</li></a>
+								<a href="#innerheight"><li>InnerHeight</li></a>
+								<a href="#innerhtml"><li>InnerHTML</li></a>
+								<a href="#innerwidth"><li>InnerWidth</li></a>
+								<a href="#isarray"><li>IsArray</li></a>
+								<a href="#isfinite"><li>IsFinite</li></a>
+								<a href="#isinteger"><li>IsInteger</li></a>
+								<a href="#isnan"><li>IsNaN</li></a>
+								<a href="#join"><li>Join</li></a>
+								<a href="#key"><li>Key</li></a>
+								<a href="#keycode"><li>KeyCode</li></a>
+								<a href="#lastindexof"><li>LastIndexOf</li></a>
+								<a href="#lastmodified"><li>LastModified</li></a>
+								<a href="#length"><li>Length</li></a>
+								<a href="#let"><li>Let</li></a>
+								<a href="#map"><li>Map</li></a>
+								<a href="#mathceil"><li>Math.Ceil</li></a>
+								<a href="#mathfloor"><li>Math.Floor</li></a>
+								<a href="#mathmax"><li>Math.Max</li></a>
+								<a href="#mathmin"><li>Math.Min</li></a>
+								<a href="#mathrandom"><li>Math.Random</li></a>
+								<a href="#mathround"><li>Math.Round</li></a>
+								<a href="#navigatoronline"><li>Navigator.OnLine</li></a>
+								<a href="#newdate"><li>New Date</li></a>
+								<a href="#now"><li>Now</li></a>
+								<a href="#number"><li>Number</li></a>
+								<a href="#open"><li>Open</li></a>
+								<a href="#outerheight"><li>OuterHeight</li></a>
+								<a href="#outerwidth"><li>OuterWidth</li></a>
+								<a href="#pagex"><li>PageX</li></a>
+								<a href="#pagexoffset"><li>PageXOffset</li></a>
+								<a href="#pagey"><li>PageY</li></a>
+								<a href="#pageyoffset"><li>PageYOffset</li></a>
+								<a href="#parsefloat"><li>ParseFloat</li></a>
+								<a href="#parseint"><li>ParseInt</li></a>
+								<a href="#pop"><li>Pop</li></a>
+								<a href="#prepend"><li>Prepend</li></a>
+								<a href="#preventdefault"><li>PreventDefault</li></a>
+								<a href="#print"><li>Print</li></a>
+								<a href="#prompt"><li>Prompt</li></a>
+								<a href="#push"><li>Push</li></a>
+								<a href="#queryselector"><li>QuerySelector</li></a>
+								<a href="#queryselectorall"><li>QuerySelectorAll</li></a>
+								<a href="#readystate"><li>ReadyState</li></a>
+								<a href="#reduce"><li>Reduce</li></a>
+								<a href="#remove"><li>Remove</li></a>
+								<a href="#removeattribute"><li>RemoveAttribute</li></a>
+								<a href="#removeeventlistener"><li>RemoveEventListener</li></a>
+								<a href="#repeat"><li>Repeat</li></a>
+								<a href="#replace"><li>Replace</li></a>
+								<a href="#replaceall"><li>ReplaceAll</li></a>
+								<a href="#resizeby"><li>ResizeBy</li></a>
+								<a href="#resizeto"><li>ResizeTo</li></a>
+								<a href="#return"><li>Return</li></a>
+								<a href="#reverse"><li>Reverse</li></a>
+								<a href="#scrollby"><li>ScrollBy</li></a>
+								<a href="#scrollto"><li>ScrollTo</li></a>
+								<a href="#search"><li>Search</li></a>
+								<a href="#setattribute"><li>SetAttribute</li></a>
+								<a href="#setdate"><li>SetDate</li></a>
+								<a href="#setfullyear"><li>SetFullYear</li></a>
+								<a href="#sethours"><li>SetHours</li></a>
+								<a href="#setinterval"><li>SetInterval</li></a>
+								<a href="#setminutes"><li>SetMinutes</li></a>
+								<a href="#setmonth"><li>SetMonth</li></a>
+								<a href="#setseconds"><li>SetSeconds</li></a>
+								<a href="#settime"><li>SetTime</li></a>
+								<a href="#settimeout"><li>SetTimeout</li></a>
+								<a href="#shift"><li>Shift</li></a>
+								<a href="#slice"><li>Slice</li></a>
+								<a href="#some"><li>Some</li></a>
+								<a href="#sort"><li>Sort</li></a>
+								<a href="#splice"><li>Splice</li></a>
+								<a href="#split"><li>Split</li></a>
+								<a href="#src"><li>Src</li></a>
+								<a href="#startswith"><li>StartsWith</li></a>
+								<a href="#stop"><li>Stop</li></a>
+								<a href="#string"><li>String</li></a>
+								<a href="#substr"><li>Substr</li></a>
+								<a href="#substring"><li>Substring</li></a>
+								<a href="#switch"><li>Switch</li></a>
+								<a href="#textcontent"><li>TextContent</li></a>
+								<a href="#this"><li>This</li></a>
+								<a href="#tofixed"><li>ToFixed</li></a>
+								<a href="#tolowercase"><li>ToLowerCase</li></a>
+								<a href="#toprecision"><li>ToPrecision</li></a>
+								<a href="#tostring"><li>ToString</li></a>
+								<a href="#touppercase"><li>ToUpperCase</li></a>
+								<a href="#trim"><li>Trim</li></a>
+								<a href="#typeof"><li>Typeof</li></a>
+								<a href="#unshift"><li>Unshift</li></a>
+								<a href="#value"><li>Value</li></a>
+								<a href="#var"><li>Var</li></a>
+								<a href="#while"><li>While</li></a>
+							</ul>
+							<ul class="oczko"><p><b>Operatory JS</b></p>
+								<a href="#rowne"><li>Operator =</li></a>
+								<a href="#porownanie"><li>Operator ==</li></a>
+								<a href="#porownanietypow"><li>Operator ===</li></a>
+								<a href="#rozne"><li>Operator !=</li></a>
+								<a href="#roznetypy"><li>Operator !==</li></a>
+								<a href="#wieksze"><li>Operator &gt;</li></a>
+								<a href="#mniejsze"><li>Operator &lt;</li></a>
+								<a href="#wiekszerowne"><li>Operator &gt;=</li></a>
+								<a href="#mniejszerowne"><li>Operator &lt;=</li></a>
+								<a href="#negacja"><li>Operator !</li></a>
+								<a href="#oraz"><li>Operator &amp;&amp;</li></a>
+								<a href="#lub"><li>Operator ||</li></a>
+								<a href="#plus"><li>Operator +</li></a>
+								<a href="#minus"><li>Operator -</li></a>
+								<a href="#razy"><li>Operator *</li></a>
+								<a href="#dzielenie"><li>Operator /</li></a>
+								<a href="#modulo"><li>Operator %</li></a>
+								<a href="#inkrementacja"><li>Operator ++</li></a>
+								<a href="#dekrementacja"><li>Operator --</li></a>
+							</ul>
+							<ul class="oczko"><p><b>Zdarzenia JS</b></p>
+								<a href="#onclick"><li>Onclick</li></a>
+								<a href="#ondblclick"><li>Ondblclick</li></a>
+								<a href="#oncontextmenu"><li>Oncontextmenu</li></a>
+								<a href="#onchange"><li>Onchange</li></a>
+								<a href="#oninput"><li>Oninput</li></a>
+								<a href="#onkeydown"><li>Onkeydown</li></a>
+								<a href="#onkeyup"><li>Onkeyup</li></a>
+								<a href="#onload"><li>Onload</li></a>
+								<a href="#onmouseenter"><li>Onmouseenter</li></a>
+								<a href="#onmouseleave"><li>Onmouseleave</li></a>
+								<a href="#onmousedown"><li>Onmousedown</li></a>
+								<a href="#onmouseup"><li>Onmouseup</li></a>
+								<a href="#onmousemove"><li>Onmousemove</li></a>
+								<a href="#onmouseout"><li>Onmouseout</li></a>
+								<a href="#onmouseover"><li>Onmouseover</li></a>
+								<a href="#onscroll"><li>Onscroll</li></a>
+								<a href="#ondragstart"><li>Ondragstart</li></a>
+								<a href="#ondragover"><li>Ondragover</li></a>
+								<a href="#ondrop"><li>Ondrop</li></a>
+							</ul>
+							<ul class="oczko"><p><b>Reszta Instrukcji</b></p>
+								<a href="#komentarz"><li>Komentarz</li></a>
+								<a href="#ciasteczka"><li>Ciasteczka</li></a>
+								<a href="#sesja"><li>Sesja lokalna/globalna</li></a>
+								<a href="#bledy"><li>Łapanie błędów</li></a>
+								<a href="#mapy"><li>Mapy Google</li></a>
+								<a href="#funkcje"><li>Funkcje</li></a>
+								<a href="#klasa"><li>Klasa</li></a>
+								<a href="#data"><li>Zapis daty</li></a>
+								<a href="#lancuch"><li>Zapis łańcucha znaków</li></a>
+								<a href="#obiekt"><li>Zapis i modyfikacja obiektu</li></a>
+								<a href="#tablica"><li>Zapis tablicy</li></a>
+								<a href="#zapisdecyzji"><li>Zapis decyzji</li></a>
+								<a href="#zwrotdecyzji"><li>Zwrot decyzji</li></a>
+								<a href="#zmianastylu"><li>Zmiana stylu CSS</li></a>
+								<a href="#zmianaatrybutu"><li>Zmiana atrybutu HTML</li></a>
+								<a href="#wyborelementu"><li>Wybór konkretnego elementu</li></a>
+							</ul>
+						</div>
+
+						<div id="opis">
+							<h2>Spis Instrukcji JS</h2>
+
+							<h3><i>Instrukcje JS</i></h3>
+							<section id="addeventlistener"><b>Instrukcja AddEventListener</b></section><i>Instrukcja pozwala na dodanie nasłuchiwacza zdarzeń, który może obsługiwać aktywowane przez użytkownika skrypty.<br/>Przykłady - <a href="../prezentacja/addeventlistener-removeeventlistener" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.addEventListener(&quot;click&quot;,funkcja);</p></i>
+							<section id="after"><b>Instrukcja After</b></section><i>Instrukcja pozwala na dodanie danego elementu (z odstępem) po określonym elemencie.<br/>Przykład - <a href="../prezentacja/after" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.after(zmienna2);</p></i>
+							<section id="alert"><b>Instrukcja Alert</b></section><i>Instrukcja pozwala na otwarcie okna z komunikatem.<br/>Przykłady - <a href="../prezentacja/alert" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">alert(&quot;komunikat&quot;);</p></i>
+							<section id="append"><b>Instrukcja Append</b></section><i>Instrukcja pozwala na dodanie danego elementu po określonym elemencie.<br/>Przykład - <a href="../prezentacja/append" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.append(zmienna2);</p></i>
+							<section id="before"><b>Instrukcja Before</b></section><i>Instrukcja pozwala na dodanie danego elementu (z odstępem) przed określonym elementem.<br/>Przykład - <a href="../prezentacja/before" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.before(zmienna2);</p></i>
+							<section id="break"><b>Instrukcja Break</b></section><i>Instrukcja pozwala na przerwanie wykonywania kodu i jest najczęściej stosowana w pętlach, głównie w pętli switch.<br/>Jak napisać?<p class="pokaz">break;</p></i>
+							<section id="button"><b>Instrukcja Button</b></section><i>Instrukcja pozwala na zwrot klawisza wciśniętego na myszce przez użytkownika.<br/>Przykład - <a href="../prezentacja/button" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">event.button;</p></i>
+							<section id="charat"><b>Instrukcja CharAt</b></section><i>Instrukcja pozwala na dostanie się do konkretnego znaku w danym łańcuchu znaków.<br/>Przykład - <a href="../prezentacja/charat" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">lancuch_znakow.charAt(numer_szufladki);</p></i>
+							<section id="classlist"><b>Instrukcja ClassList</b></section><i>Instrukcja pozwala na dodanie klas/klasy, usunięcie klas/klasy lub przełączenie klasy pomiędzy danymi elementami.<br/>Przykłady - <a href="../prezentacja/classlist" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.classList.add(&quot;klasa&quot;,&quot;klasa2&quot;);<br/><br/>zmienna.classList.remove(&quot;klasa&quot;,&quot;klasa2&quot;);<br/><br/>zmienna.classList.toggle(&quot;klasa&quot;);</p></i>
+							<section id="classname"><b>Instrukcja ClassName</b></section><i>Instrukcja pozwala na dodanie/podmianę klasy danego elementu.<br/>Przykłady - <a href="../prezentacja/classname" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.className = &quot;klasa&quot;;</p></i>
+							<section id="clearinterval"><b>Instrukcja ClearInterval</b></section><i>Instrukcja pozwala na zatrzymanie operacji, która ma być wykonywana co jakiś określony czas.<br/>Przykłady - <a href="../prezentacja/setinterval-clearinterval" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">clearInterval(zmienna);</p></i>
+							<section id="cleartimeout"><b>Instrukcja ClearTimeout</b></section><i>Instrukcja pozwala na zatrzymanie operacji, która ma zostać wykonana za jakiś określony czas.<br/>Przykłady - <a href="../prezentacja/settimeout-cleartimeout" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">clearTimeout(zmienna);</p></i>
+							<section id="clientx"><b>Instrukcja ClientX</b></section><i>Instrukcja pozwala na pokazanie, gdzie znajduje się myszka względem osi X przy kliknięciu myszki na stronie.<br/>Przykład - <a href="../prezentacja/clientx" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">event.clientX;</p></i>
+							<section id="clienty"><b>Instrukcja ClientY</b></section><i>Instrukcja pozwala na pokazanie, gdzie znajduje się myszka względem osi Y przy kliknięciu myszki na stronie.<br/>Przykład - <a href="../prezentacja/clienty" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">event.clientY;</p></i>
+							<section id="close"><b>Instrukcja Close</b></section><i>Instrukcja pozwala na zamknięcie otwartej strony.<br/>Przykład - <a href="../prezentacja/close" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">window.close();</p></i>
+							<section id="concat"><b>Instrukcja Concat</b></section><i>Instrukcja pozwala na łączenie łańcuchów znaków podobnie jak operator plus.<br/>Przykłady - <a href="../prezentacja/concat" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">lancuch_znakow.concat(&quot;połącz&quot;,&quot;mnie!&quot;);<br/><br/>lancuch_znakow.concat(zmienna,zmienna2);</p></i>
+							<section id="confirm"><b>Instrukcja Confirm</b></section><i>Instrukcja pozwala na otwarcie okna informacyjnego z potwierdzeniem zgody przez użytkownika.<br/>Przykłady - <a href="../prezentacja/confirm" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">confirm(&quot;zaakceptuj&quot;);<br/><br/>confirm(zmienna);</p></i>
+							<section id="consolelog"><b>Instrukcja Console.Log</b></section><i>Instrukcja pozwala na wypisanie tekstu/zmiennej w konsoli przeglądarki.<br/>Przykłady - <a href="../prezentacja/consolelog" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">console.log(&quot;tekst&quot;);<br/><br/>console.log(zmienna);</p></i>
+							<section id="const"><b>Instrukcja Const</b></section><i>Instrukcja pozwala na zadeklarowanie stałej zmiennej, której nie można modyfikować w trakcie wykonywania się kodu.<br/>Przykłady - <a href="../prezentacja/deklaracja" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">const zmienna = 60;</p></i>
+							<section id="contenteditable"><b>Instrukcja ContentEditable</b></section><i>Instrukcja pozwala na włączenie edycji tekstu znajdującego się na stronie internetowej.<br/>Przykład - <a href="../prezentacja/contenteditable" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.contentEditable = true;</p></i>
+							<section id="continue"><b>Instrukcja Continue</b></section><i>Instrukcja pozwala na przerwanie skryptu i przeskok na jego początek, aby wykonać skrypt ponownie. Instrukcja ta najczęściej znajduje zastosowanie w pętlach.<br/>Jak napisać?<p class="pokaz">continue;</p></i>
+							<section id="copywithin"><b>Instrukcja CopyWithin</b></section><i>Instrukcja pozwala na skopiowanie określonych elementów z danych pozycji tablicy na inne pozycje w tej samej tablicy.<br/>Przykład - <a href="../prezentacja/copywithin" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">tablica.copyWithin(2,0,2);</p></i>
+							<section id="createattribute"><b>Instrukcja CreateAttribute</b></section><i>Instrukcja pozwala na stworzenie nowych atrybutów na stronie internetowej (bez nadania im wartości).<br/>Przykład - <a href="../prezentacja/createattribute" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">let zmienna = document.createAttribute(&quot;nazwa_atrybutu&quot;);<br/><br/>zmienna.value = &quot;wartość_atrybutu&quot;;<br/><br/>zmienna2.setAttributeNode(zmienna);</p></i>
+							<section id="createelement"><b>Instrukcja CreateElement</b></section><i>Instrukcja pozwala na stworzenie nowych znaczników na stronie internetowej.<br/>Przykład - <a href="../prezentacja/createelement" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">document.createElement(&quot;nazwa_znacznika&quot;);</p></i>
+							<section id="createtextnode"><b>Instrukcja CreateTextNode</b></section><i>Instrukcja pozwala na stworzenie nowego tekstu na stronie internetowej.<br/>Przykład - <a href="../prezentacja/createtextnode" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">document.createTextNode(&quot;tekst&quot;);</p></i>
+							<section id="dateparse"><b>Instrukcja Date.Parse</b></section><i>Instrukcja pozwala na zamianę danej daty na liczbę milisekund, które minęły od 1970 roku.<br/>Przykłady - <a href="../prezentacja/dateparse" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">Date.parse(&quot;March 22,2017&quot;);</p></i>
+							<section id="dowhile"><b>Instrukcja Do while</b></section><i>Pętla warunkowa, która zawsze wykona się minimum jeden raz.<br/>Przykłady - <a href="../prezentacja/dowhile" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">do{<br/>alert(i);<br/>i++;<br/>}while(5&gt;i);</p></i>
+							<section id="endswith"><b>Instrukcja EndsWith</b></section><i>Instrukcja pozwala na sprawdzenie, czy ostatni znak w łańcuchu znaków jest identyczny jak znak podany w warunku.<br/>Przykłady - <a href="../prezentacja/endswith" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">lancuch_znakow.endsWith(&quot;szukany_znak&quot;);<br/><br/>lancuch_znakow.endsWith(&quot;szukany_znak&quot;,10);</p></i>
+							<section id="eval"><b>Instrukcja Eval</b></section><i>Instrukcja pozwala na wykonanie operacji matematycznych znajdujących się w danym łańcuchu znaków.<br/>Przykład - <a href="../prezentacja/eval" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">eval(&quot;30+20&quot;);</p></i>
+							<section id="every"><b>Instrukcja Every</b></section><i>Instrukcja pozwala na sprawdzenie, czy wszystkie elementy określonej tablicy przeszły pozytywnie dany warunek.<br/>Przykłady - <a href="../prezentacja/every" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">let tablica = [12,34,23,90,56,78];<br/>function funkcja(tablica){<br/>return tablica&gt;20;}<br/>tablica.every(funkcja);</p></i>
+							<section id="fill"><b>Instrukcja Fill</b></section><i>Instrukcja pozwala na wypełnienie całej tablicy lub jej danych elementów tą samą wartością.<br/>Przykłady - <a href="../prezentacja/fill" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">tablica.fill(&quot;znak&quot;);<br/><br/>tablica.fill(&quot;znak&quot;,2,5);</p></i>
+							<section id="filter"><b>Instrukcja Filter</b></section><i>Instrukcja pozwala na stworzenie nowej tablicy z wartościami, które spełniły dany warunek.<br/>Przykłady - <a href="../prezentacja/js-filter" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">let tablica = [12,34,23,90,56,78];<br/>function funkcja(tablica){<br/>return tablica&gt;10;}<br/>tablica.filter(funkcja);</p></i>
+							<section id="find"><b>Instrukcja Find</b></section><i>Instrukcja pozwala na zwrócenie wartości pierwszego elementu tablicy, który spełnił dany warunek.<br/>Przykłady - <a href="../prezentacja/find" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">let tablica = [12,34,23,90,56,78];<br/>function funkcja(tablica){<br/>return tablica&gt;15;}<br/>tablica.find(funkcja);</p></i>
+							<section id="findindex"><b>Instrukcja FindIndex</b></section><i>Instrukcja pozwala na zwrot indeksu pierwszego elementu tablicy, który spełnił dany warunek.<br/>Przykłady - <a href="../prezentacja/findindex" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">let tablica = [12,34,23,90,56,78];<br/>function funkcja(tablica){<br/>return tablica&gt;30;}<br/>tablica.findIndex(funkcja);</p></i>
+							<section id="findlast"><b>Instrukcja FindLast</b></section><i>Instrukcja pozwala na zwrócenie wartości ostatniego elementu tablicy, który spełnił dany warunek.<br/>Przykłady - <a href="../prezentacja/findlast" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">let tablica = [12,34,23,90,56,78];<br/>function funkcja(tablica){<br/>return tablica&gt;15;}<br/>tablica.findLast(funkcja);</p></i>
+							<section id="findlastindex"><b>Instrukcja FindLastIndex</b></section><i>Instrukcja pozwala na zwrot indeksu ostatniego elementu tablicy, który spełnił dany warunek.<br/>Przykłady - <a href="../prezentacja/findlastindex" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">let tablica = [12,34,23,90,56,78];<br/>function funkcja(tablica){<br/>return tablica&gt;30;}<br/>tablica.findLastIndex(funkcja);</p></i>
+							<section id="for"><b>Instrukcja For</b></section><i>Pętla warunkowa.<br/>Przykłady - <a href="../prezentacja/for" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">for(i=0;i&lt;5;i++){alert(i);}</p></i>
+							<section id="foreach"><b>Instrukcja ForEach</b></section><i>Instrukcja pozwala na wywołanie danej funkcji dla każdego elementu znajdującego się w określonej tablicy.<br/>Przykłady - <a href="../prezentacja/foreach" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">let tablica = [&quot;pomidory&quot;,&quot;maliny&quot;,&quot;jagody&quot;];<br/>tablica.forEach((item,index)=&gt;{alert(item+&quot; &quot;+index);});</p></i>
+							<section id="forin"><b>Instrukcja For in</b></section><i>Pętla warunkowa (obiekty).<br/>Przykład - <a href="../prezentacja/forin" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">let osoby = {imie:&quot;Jan&quot;,nazwisko:&quot;Kowalski&quot;,wiek:35};<br/>for(let x in osoby){<br/>alert(x+&quot; &quot;+osoby[x]);}</p></i>
+							<section id="forof"><b>Instrukcja For of</b></section><i>Pętla warunkowa (tablice i łańcuchy znaków).<br/>Przykłady - <a href="../prezentacja/forof" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">let imiona = [&quot;magda&quot;,&quot;alicja&quot;,&quot;anna&quot;];<br/>for(let x of imiona){<br/>alert(x);}</p></i>
+							<section id="from"><b>Instrukcja From</b></section><i>Instrukcja pozwala na przekształcenie łańcucha znaków w tablicę.<br/>Przykład - <a href="../prezentacja/from" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">Array.from(&quot;znak&quot;);</p></i>
+							<section id="getattribute"><b>Instrukcja GetAttribute</b></section><i>Instrukcja pozwala na pobranie wartości atrybutu danego elementu.<br/>Przykład - <a href="../prezentacja/getattribute" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.getAttribute(&quot;href&quot;);</p></i>
+							<section id="getdate"><b>Instrukcja GetDate</b></section><i>Instrukcja pozwala na pobranie aktualnego dnia miesiąca.<br/>Przykłady - <a href="../prezentacja/pobranieczasu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.getDate();</p></i>
+							<section id="getday"><b>Instrukcja GetDay</b></section><i>Instrukcja pozwala na pobranie aktualnej cyfry dnia tygodnia.<br/>Przykłady - <a href="../prezentacja/pobranieczasu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.getDay();</p></i>
+							<section id="getelementbyid"><b>Instrukcja GetElementById</b></section><i>Instrukcja pozwala na pobranie danego identyfikatora ze strony internetowej.<br/>Przykłady - <a href="../prezentacja/pobieranieelementu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">document.getElementById(&quot;identyfikator&quot;);</p></i>
+							<section id="getelementsbyclassname"><b>Instrukcja GetElementsByClassName</b></section><i>Instrukcja pozwala na pobranie danej klasy/klas ze strony internetowej.<br/>Przykłady - <a href="../prezentacja/pobieranieelementu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">document.getElementsByClassName(&quot;klasa&quot;);</p></i>
+							<section id="getelementsbyname"><b>Instrukcja GetElementsByName</b></section><i>Instrukcja pozwala na pobranie danego elementu/elementów z określoną nazwą ze strony internetowej.<br/>Przykłady - <a href="../prezentacja/pobieranieelementu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">document.getElementsByName(&quot;nazwa&quot;);</p></i>
+							<section id="getelementsbytagname"><b>Instrukcja GetElementsByTagName</b></section><i>Instrukcja pozwala na pobranie danego znacznika/znaczników ze strony internetowej.<br/>Przykłady - <a href="../prezentacja/pobieranieelementu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">document.getElementsByTagName(&quot;p&quot;);</p></i>
+							<section id="getfullyear"><b>Instrukcja GetFullYear</b></section><i>Instrukcja pozwala na pobranie aktualnego roku.<br/>Przykłady - <a href="../prezentacja/pobranieczasu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.getFullYear();</p></i>
+							<section id="gethours"><b>Instrukcja GetHours</b></section><i>Instrukcja pozwala na pobranie aktualnej godziny.<br/>Przykłady - <a href="../prezentacja/pobranieczasu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.getHours();</p></i>
+							<section id="getminutes"><b>Instrukcja GetMinutes</b></section><i>Instrukcja pozwala na pobranie aktualnych minut.<br/>Przykłady - <a href="../prezentacja/pobranieczasu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.getMinutes();</p></i>
+							<section id="getmonth"><b>Instrukcja GetMonth</b></section><i>Instrukcja pozwala na pobranie aktualnego miesiąca.<br/>Przykłady - <a href="../prezentacja/pobranieczasu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.getMonth();</p></i>
+							<section id="getseconds"><b>Instrukcja GetSeconds</b></section><i>Instrukcja pozwala na pobranie aktualnych sekund.<br/>Przykłady - <a href="../prezentacja/pobranieczasu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.getSeconds();</p></i>
+							<section id="gettime"><b>Instrukcja GetTime</b></section><i>Instrukcja pozwala na pobranie aktualnej ilości milisekund, która minęła od 1970 roku do teraz.<br/>Przykłady - <a href="../prezentacja/pobranieczasu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.getTime();</p></i>
+							<section id="hasattribute"><b>Instrukcja HasAttribute</b></section><i>Instrukcja pozwala na sprawdzenie, czy dana zmienna posiada jakiś konkretny atrybut.<br/>Przykład - <a href="../prezentacja/hasattribute" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.hasAttribute(&quot;href&quot;);</p></i>
+							<section id="hasattributes"><b>Instrukcja HasAttributes</b></section><i>Instrukcja pozwala na sprawdzenie, czy dana zmienna posiada jakikolwiek atrybut.<br/>Przykład - <a href="../prezentacja/hasattributes" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.hasAttributes();</p></i>
+							<section id="if"><b>Instrukcja If</b></section><i>Instrukcja warunkowa.<br/>Przykłady - <a href="../prezentacja/if" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">if(5&gt;2){<br/>alert(&quot;Tak&quot;);<br/>}else{<br/>alert(&quot;Nie&quot;);}</p></i>
+							<section id="includes"><b>Instrukcja Includes</b></section><i>Instrukcja pozwala na przeszukanie łańcucha znaków w poszukiwaniu danego znaku i poinformowaniu czy dany znak istnieje w owym łańcuchu.<br/>Przykłady - <a href="../prezentacja/includes" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">lancuch_znakow.includes(&quot;szukany_znak&quot;);<br/><br/>lancuch_znakow.includes(&quot;szukany_znak&quot;,10);</p></i>
+							<section id="indexof"><b>Instrukcja IndexOf</b></section><i>Instrukcja pozwala na przeszukanie tablicy w poszukiwaniu danego elementu i zwróceniu jego najbliższego indeksu.<br/>Przykłady - <a href="../prezentacja/indexof" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">tablica.indexOf(&quot;element&quot;);<br/><br/>tablica.indexOf(&quot;element&quot;,5);</p></i>
+							<section id="innerheight"><b>Instrukcja InnerHeight</b></section><i>Instrukcja pozwala na zwrot aktualnej wysokości strony.<br/>Przykład - <a href="../prezentacja/innerheight" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">window.innerHeight;</p></i>
+							<section id="innerhtml"><b>Instrukcja InnerHTML</b></section><i>Instrukcja pozwala na podmianę danej wartości na stronie internetowej oraz jest w stanie zwrócić wartość HTML z danymi znacznikami.<br/>Przykłady - <a href="../prezentacja/innerhtml" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.innerHTML = &quot;zmieniam się&quot;;<br/><br/>zmienna.innerHTML = zmienna2;<br/><br/>zmienna.innerHTML;</p></i>
+							<section id="innerwidth"><b>Instrukcja InnerWidth</b></section><i>Instrukcja pozwala na zwrot aktualnej szerokości strony.<br/>Przykład - <a href="../prezentacja/innerwidth" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">window.innerWidth;</p></i>
+							<section id="isarray"><b>Instrukcja IsArray</b></section><i>Instrukcja pozwala na sprawdzenie, czy dana zmienna jest tablicą.<br/>Przykłady - <a href="../prezentacja/isarray" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">Array.isArray(zmienna);</p></i>
+							<section id="isfinite"><b>Instrukcja IsFinite</b></section><i>Instrukcja pozwala na sprawdzenie, czy dana zmienna jest liczbą skończoną.<br/>Przykłady - <a href="../prezentacja/isfinite" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">isFinite(zmienna);</p></i>
+							<section id="isinteger"><b>Instrukcja IsInteger</b></section><i>Pozwala na sprawdzenie, czy dana zmienna jest liczbą całkowitą.<br/>Przykłady - <a href="../prezentacja/isinteger" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">Number.isInteger(zmienna);</p></i>
+							<section id="isnan"><b>Instrukcja IsNaN</b></section><i>Instrukcja pozwala na sprawdzenie, czy dana zmienna nie jest liczbą.<br/>Przykłady - <a href="../prezentacja/isnan" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">isNaN(zmienna);</p></i>
+							<section id="join"><b>Instrukcja Join</b></section><i>Instrukcja pozwala na przekształcenie danej tablicy w łańcuch znaków, łącząc elementy określonym znakiem.<br/>Przykład - <a href="../prezentacja/join" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">tablica.join(&quot;*&quot;);</p></i>
+							<section id="key"><b>Instrukcja Key</b></section><i>Instrukcja pozwala na zwrot informacji dotyczący wciśniętego na klawiaturze przycisku.<br/>Przykład - <a href="../prezentacja/key" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">event.key;</p></i>
+							<section id="keycode"><b>Instrukcja KeyCode</b></section><i>Instrukcja pozwala na zwrot informacji dotyczący wciśniętego na klawiaturze przycisku w postaci kodu klawisza.<br/>Przykład - <a href="../prezentacja/keycode" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">event.keyCode;</p></i>
+							<section id="lastindexof"><b>Instrukcja LastIndexOf</b></section><i>Instrukcja pozwala na wyszukanie danego elementu w tablicy i zwrot jego ostatniej pozycji.<br/>Przykłady - <a href="../prezentacja/lastindexof" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">tablica.lastIndexOf(&quot;szukany_element&quot;);<br/><br/>tablica.lastIndexOf(&quot;szukany_element&quot;,5);</p></i>
+							<section id="lastmodified"><b>Instrukcja LastModified</b></section><i>Instrukcja pozwala na pobranie ostatniej modyfikacji strony.<br/>Przykład - <a href="../prezentacja/lastmodified" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">document.lastModified;</p></i>
+							<section id="length"><b>Instrukcja Length</b></section><i>Instrukcja pozwala na pobranie długości danej zmiennej.<br/>Przykład - <a href="../prezentacja/length" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.length;</p></i>
+							<section id="let"><b>Instrukcja Let</b></section><i>Instrukcja pozwala na zadeklarowanie danej zmiennej, która może być modyfikowana w trakcie wykonywania się kodu.<br/>Przykłady - <a href="../prezentacja/deklaracja" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">let zmienna = 40;</p></i>
+							<section id="map"><b>Instrukcja Map</b></section><i>Instrukcja pozwala na wykonanie danej funkcji na każdym elemencie określonej tablicy i stworzeniu nowej tablicy ze zwróconych przez funkcję wartości.<br/>Przykłady - <a href="../prezentacja/map" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">let tablica = [12,34,23,90,56,78];<br/>function funkcja(tablica){<br/>return tablica*2;}<br/>tablica.map(funkcja);</p></i>
+							<section id="mathceil"><b>Instrukcja Math.Ceil</b></section><i>Instrukcja pozwala na zaokrąglenie liczby (w górę).<br/>Przykład - <a href="../prezentacja/mathceil" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">Math.ceil(1.43);</p></i>
+							<section id="mathfloor"><b>Instrukcja Math.Floor</b></section><i>Instrukcja pozwala na zaokrąglenie liczby (w dół).<br/>Przykład - <a href="../prezentacja/mathfloor" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">Math.floor(1.78);</p></i>
+							<section id="mathmax"><b>Instrukcja Math.Max</b></section><i>Instrukcja pozwala na zwrot największej ze wszystkich liczb.<br/>Przykład - <a href="../prezentacja/mathmax" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">Math.max(5,6,2,7,8,3,1,10);</p></i>
+							<section id="mathmin"><b>Instrukcja Math.Min</b></section><i>Instrukcja pozwala na zwrot najmniejszej ze wszystkich liczb.<br/>Przykład - <a href="../prezentacja/mathmin" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">Math.min(5,6,2,7,8,3,1,10);</p></i>
+							<section id="mathrandom"><b>Instrukcja Math.Random</b></section><i>Instrukcja pozwala na zwrot losowej liczby z określonego przedziału.<br/>Przykład - <a href="../prezentacja/mathrandom" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">Math.random();</p></i>
+							<section id="mathround"><b>Instrukcja Math.Round</b></section><i>Instrukcja pozwala na zaokrąglenie do najbliższej liczby całkowitej.<br/>Przykład - <a href="../prezentacja/mathround" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">Math.round(2.50);</p></i>
+							<section id="navigatoronline"><b>Instrukcja Navigator.OnLine</b></section><i>Instrukcja pozwala na sprawdzenie, czy przeglądarka posiada dostęp do internetu.<br/>Przykład - <a href="../prezentacja/navigatoronline" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">navigator.onLine;</p></i>
+							<section id="newdate"><b>Instrukcja New Date</b></section><i>Instrukcja pozwala na zwrot aktualnej daty i czasu.<br/>Przykład - <a href="../prezentacja/newdate" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">new Date();</p></i>
+							<section id="now"><b>Instrukcja Now</b></section><i>Instrukcja pozwala na zwrot czasu w milisekundach, który minął od 1970 roku do teraz.<br/>Przykład - <a href="../prezentacja/now" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">Date.now();</p></i>
+							<section id="number"><b>Instrukcja Number</b></section><i>Instrukcja pozwala na przekształcenie różnych typów wartości na liczby.<br/>Przykład - <a href="../prezentacja/number" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">Number(zmienna);</p></i>
+							<section id="open"><b>Instrukcja Open</b></section><i>Instrukcja pozwala na otwarcie nowej strony w oknie przeglądarki.<br/>Przykład - <a href="../prezentacja/open" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">window.open();</p></i>
+							<section id="outerheight"><b>Instrukcja OuterHeight</b></section><i>Instrukcja pozwala na zwrot całkowitej wysokości okna przeglądarki razem ze stroną internetową.<br/>Przykład - <a href="../prezentacja/outerheight" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">window.outerHeight;</p></i>
+							<section id="outerwidth"><b>Instrukcja OuterWidth</b></section><i>Instrukcja pozwala na zwrot całkowitej szerokości okna przeglądarki razem ze stroną internetową.<br/>Przykład - <a href="../prezentacja/outerwidth" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">window.outerWidth;</p></i>
+							<section id="pagex"><b>Instrukcja PageX</b></section><i>Instrukcja pozwala na zwrot dokładnych współrzędnych kliknięcia przycisku myszki względem osi X.<br/>Przykład - <a href="../prezentacja/pagex" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">event.pageX;</p></i>
+							<section id="pagexoffset"><b>Instrukcja PageXOffset</b></section><i>Instrukcja pozwala na zwrot w pikselach pozycji przewinięcia strony względem osi X.<br/>Przykład - <a href="../prezentacja/pagexoffset" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">window.pageXOffset;</p></i>
+							<section id="pagey"><b>Instrukcja PageY</b></section><i>Instrukcja pozwala na zwrot dokładnych współrzędnych kliknięcia przycisku myszki względem osi Y.<br/>Przykład - <a href="../prezentacja/pagey" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">event.pageY;</p></i>
+							<section id="pageyoffset"><b>Instrukcja PageYOffset</b></section><i>Instrukcja pozwala na zwrot w pikselach pozycji przewinięcia strony względem osi Y.<br/>Przykład - <a href="../prezentacja/pageyoffset" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">window.pageYOffset;</p></i>
+							<section id="parsefloat"><b>Instrukcja ParseFloat</b></section><i>Instrukcja pozwala na przekształcenie zmiennych i zwrot ich jako liczby zmiennoprzecinkowe.<br/>Przykład - <a href="../prezentacja/parsefloat" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">parseFloat(&quot;340.57zł&quot;);</p></i>
+							<section id="parseint"><b>Instrukcja ParseInt</b></section><i>Instrukcja pozwala na przekształcenie zmiennych i zwrot ich jako liczby całkowite.<br/>Przykład - <a href="../prezentacja/parseint" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">parseInt(&quot;340.57zł&quot;);</p></i>
+							<section id="pop"><b>Instrukcja Pop</b></section><i>Instrukcja pozwala na usunięcie ostatniego elementu tablicy i jego zwrot.<br/>Przykład - <a href="../prezentacja/pop" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">tablica.pop();</p></i>
+							<section id="prepend"><b>Instrukcja Prepend</b></section><i>Instrukcja pozwala na dodanie danego elementu przed określonym elementem.<br/>Przykład - <a href="../prezentacja/prepend" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.prepend(zmienna2);</p></i>
+							<section id="preventdefault"><b>Instrukcja PreventDefault</b></section><i>Instrukcja pozwala na wyłączenie domyślnych ustawień przeglądarki.<br/>Przykład - <a href="../prezentacja/preventdefault" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">event.preventDefault();</p></i>
+							<section id="print"><b>Instrukcja Print</b></section><i>Instrukcja pozwala na wydrukowanie aktualnej strony internetowej.<br/>Przykład - <a href="../prezentacja/print" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">window.print();</p></i>
+							<section id="prompt"><b>Instrukcja Prompt</b></section><i>Instrukcja pozwala na otwarcie okna z komunikatem, które wymaga wpisania określonej rzeczy.<br/>Przykłady - <a href="../prezentacja/prompt" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">prompt(&quot;Podaj imię&quot;);<br/><br/>prompt(&quot;Podaj nazwisko&quot;,&quot;Kowalski&quot;);</p></i>
+							<section id="push"><b>Instrukcja Push</b></section><i>Instrukcja pozwala na dodanie nowego elementu na końcu tablicy.<br/>Przykład - <a href="../prezentacja/push" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">tablica.push(&quot;nowy_element&quot;);</p></i>
+							<section id="queryselector"><b>Instrukcja QuerySelector</b></section><i>Instrukcja pozwala na pobranie danego znacznika/atrybutu, który znajduje się na stronie internetowej.<br/>Przykłady - <a href="../prezentacja/queryselector" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">document.querySelector(&quot;.klasa&quot;);</p></i>
+							<section id="queryselectorall"><b>Instrukcja QuerySelectorAll</b></section><i>Instrukcja pozwala na pobranie wszystkich danych znaczników/atrybutów, które znajdują się na stronie internetowej.<br/>Przykład - <a href="../prezentacja/queryselectorall" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">document.querySelectorAll(&quot;span&quot;);</p></i>
+							<section id="readystate"><b>Instrukcja ReadyState</b></section><i>Instrukcja pozwala na zwrot informacji czy strona w pełni się załadowała.<br/>Przykład - <a href="../prezentacja/readystate" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">document.readyState;</p></i>
+							<section id="reduce"><b>Instrukcja Reduce</b></section><i>Instrukcja pozwala na zsumowanie elementów znajdujących się w danej tablicy i wykonanie na nich określonych instrukcji.<br/>Przykłady - <a href="../prezentacja/reduce" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">let tablica = [100,200,300,400,500];<br/>function funkcja(pierwsza_liczba,reszta){<br/>return pierwsza_liczba+reszta+50;}<br/>tablica.reduce(funkcja);</p></i>
+							<section id="remove"><b>Instrukcja Remove</b></section><i>Instrukcja pozwala na usuwanie określonych elementów ze strony internetowej.<br/>Przykład - <a href="../prezentacja/remove" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.remove();</p></i>
+							<section id="removeattribute"><b>Instrukcja RemoveAttribute</b></section><i>Instrukcja pozwala na usunięcie wartości danego atrybutu.<br/>Przykład - <a href="../prezentacja/removeattribute" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.removeAttribute(&quot;class&quot;);</p></i>
+							<section id="removeeventlistener"><b>Instrukcja RemoveEventListener</b></section><i>Instrukcja pozwala na usunięcie nasłuchiwacza zdarzeń.<br/>Przykład - <a href="../prezentacja/addeventlistener-removeeventlistener" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.removeEventListener(&quot;click&quot;,funkcja);</p></i>
+							<section id="repeat"><b>Instrukcja Repeat</b></section><i>Instrukcja pozwala na wypisanie danej zmiennej określoną ilość razy.<br/>Przykład - <a href="../prezentacja/repeat" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.repeat(5);</p></i>
+							<section id="replace"><b>Instrukcja Replace</b></section><i>Instrukcja pozwala na podmianę danego znaku w określonym łańcuchu znaków.<br/>Przykład - <a href="../prezentacja/replace" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">lancuch_znakow.replace(&quot;hey&quot;,&quot;nara&quot;);</p></i>
+							<section id="replaceall"><b>Instrukcja ReplaceAll</b></section><i>Instrukcja pozwala na podmianę wszystkich danych znaków w określonym łańcuchu znaków.<br/>Przykład - <a href="../prezentacja/replaceall" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">lancuch_znakow.replaceAll(&quot;zielony&quot;,&quot;niebieski&quot;);</p></i>
+							<section id="resizeby"><b>Instrukcja ResizeBy</b></section><i>Instrukcja pozwala na rozszerzenie/zmniejszenie okna przeglądarki o określoną ilość pikseli.<br/>Przykład - <a href="../prezentacja/resizeby" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">window.resizeBy(100,100);</p></i>
+							<section id="resizeto"><b>Instrukcja ResizeTo</b></section><i>Instrukcja pozwala na rozszerzenie/zmniejszenie okna przeglądarki do określonej ilości pikseli.<br/>Przykład - <a href="../prezentacja/resizeto" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">window.resizeTo(400,400);</p></i>
+							<section id="return"><b>Instrukcja Return</b></section><i>Instrukcja pozwala na zakończenie wykonywania funkcji oraz zwrot określonej wartości znajdującej się w funkcji.<br/>Jak napisać?<p class="pokaz">return zmienna;</p></i>
+							<section id="reverse"><b>Instrukcja Reverse</b></section><i>Instrukcja pozwala na odwrócenie danej zmiennej.<br/>Przykład - <a href="../prezentacja/reverse" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.reverse();</p></i>
+							<section id="scrollby"><b>Instrukcja ScrollBy</b></section><i>Instrukcja pozwala na przewinięcie strony o określoną ilość pikseli.<br/>Przykład - <a href="../prezentacja/scrollby" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">window.scrollBy(100,100);</p></i>
+							<section id="scrollto"><b>Instrukcja ScrollTo</b></section><i>Instrukcja pozwala na przewinięcie strony do określonej ilości pikseli.<br/>Przykład - <a href="../prezentacja/scrollto" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">window.scrollTo(300,300);</p></i>
+							<section id="search"><b>Instrukcja Search</b></section><i>Instrukcja pozwala na wyszukanie określonych znaków w danym łańcuchu znaków i zwrot ich pozycji.<br/>Przykład - <a href="../prezentacja/search" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">lancuch_znakow.search(&quot;szukany_znak&quot;);</p></i>
+							<section id="setattribute"><b>Instrukcja SetAttribute</b></section><i>Instrukcja pozwala na stworzenie i ustawienie atrybutu określonemu znacznikowi.<br/>Przykład - <a href="../prezentacja/setattribute" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.setAttribute(&quot;class&quot;,&quot;nowa_klasa&quot;);</p></i>
+							<section id="setdate"><b>Instrukcja SetDate</b></section><i>Instrukcja pozwala na ustawienie konkretnego dnia miesiąca.<br/>Przykłady - <a href="../prezentacja/ustawienieczasu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.setDate(22);</p></i>
+							<section id="setfullyear"><b>Instrukcja SetFullYear</b></section><i>Instrukcja pozwala na ustawienie konkretnego roku.<br/>Przykłady - <a href="../prezentacja/ustawienieczasu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.setFullYear(2008);</p></i>
+							<section id="sethours"><b>Instrukcja SetHours</b></section><i>Instrukcja pozwala na ustawienie konkretnej godziny.<br/>Przykłady - <a href="../prezentacja/ustawienieczasu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.setHours(13);</p></i>
+							<section id="setinterval"><b>Instrukcja SetInterval</b></section><i>Instrukcja pozwala na ustawienie wykonywania danej operacji co określony okres czasu.<br/>Przykłady - <a href="../prezentacja/setinterval-clearinterval" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">setInterval(funkcja,2000);</p></i>
+							<section id="setminutes"><b>Instrukcja SetMinutes</b></section><i>Instrukcja pozwala na ustawienie konkretnych minut.<br/>Przykłady - <a href="../prezentacja/ustawienieczasu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.setMinutes(26);</p></i>
+							<section id="setmonth"><b>Instrukcja SetMonth</b></section><i>Instrukcja pozwala na ustawienie konkretnego miesiąca.<br/>Przykłady - <a href="../prezentacja/ustawienieczasu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.setMonth(2);</p></i>
+							<section id="setseconds"><b>Instrukcja SetSeconds</b></section><i>Instrukcja pozwala na ustawienie konkretnych sekund.<br/>Przykłady - <a href="../prezentacja/ustawienieczasu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.setSeconds(44);</p></i>
+							<section id="settime"><b>Instrukcja SetTime</b></section><i>Instrukcja pozwala na ustawienie konkretnej daty i godziny za pomocą liczby milisekund.<br/>Przykłady - <a href="../prezentacja/ustawienieczasu" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.setTime(1293836400000);</p></i>
+							<section id="settimeout"><b>Instrukcja SetTimeout</b></section><i>Instrukcja pozwala, aby dana operacja została wykonana za określony okres czasu.<br/>Przykłady - <a href="../prezentacja/settimeout-cleartimeout" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">setTimeout(funkcja,5000);</p></i>
+							<section id="shift"><b>Instrukcja Shift</b></section><i>Instrukcja pozwala na usunięcie pierwszego elementu tablicy i jego zwrot.<br/>Przykład - <a href="../prezentacja/shift" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">tablica.shift();</p></i>
+							<section id="slice"><b>Instrukcja Slice</b></section><i>Instrukcja pozwala na wykonanie kopii całej tablicy lub jej danej części.<br/>Przykłady - <a href="../prezentacja/slice" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">tablica.slice();<br/><br/>tablica.slice(1,4);</p></i>
+							<section id="some"><b>Instrukcja Some</b></section><i>Instrukcja pozwala na przeszukanie tablicy w poszukiwaniu danego elementu, informując czy znajduje się on w tablicy.<br/>Przykłady - <a href="../prezentacja/some" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">let tablica = [12,34,23,90,56,78];<br/>function funkcja(tablica){<br/>return tablica&gt;20;}<br/>tablica.some(funkcja);</p></i>
+							<section id="sort"><b>Instrukcja Sort</b></section><i>Instrukcja pozwala na posortowanie danej tablicy.<br/>Przykłady - <a href="../prezentacja/sort" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">tablica.sort();</p></i>
+							<section id="splice"><b>Instrukcja Splice</b></section><i>Instrukcja pozwala na dodanie, usunięcie lub zastąpienie danego elementu tablicy.<br/>Przykłady - <a href="../prezentacja/splice" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">tablica.splice(2,1,&quot;nowy_element&quot;,&quot;nowy_element2&quot;);</p></i>
+							<section id="split"><b>Instrukcja Split</b></section><i>Instrukcja pozwala na rozdzielenie łańcucha znaków ustalonym znakiem i jego zwrot w postaci tablicy.<br/>Przykład - <a href="../prezentacja/split" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">lancuch_znakow.split(&quot;.&quot;);</p></i>
+							<section id="src"><b>Instrukcja Src</b></section><i>Instrukcja pozwala na podmianę obrazka na stronie internetowej.<br/>Przykład - <a href="../prezentacja/src" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.src = &quot;obrazek.jpg&quot;;</p></i>
+							<section id="startswith"><b>Instrukcja StartsWith</b></section><i>Instrukcja pozwala na sprawdzenie, czy pierwszy znak w łańcuchu znaków jest identyczny jak znak podany w warunku.<br/>Przykłady - <a href="../prezentacja/startswith" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">lancuch_znakow.startsWith(&quot;szukany_znak&quot;);<br/><br/>lancuch_znakow.startsWith(&quot;szukany_znak&quot;,15);</p></i>
+							<section id="stop"><b>Instrukcja Stop</b></section><i>Instrukcja pozwala na zatrzymanie ładowania się strony.<br/>Przykład - <a href="../prezentacja/stop" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">window.stop();</p></i>
+							<section id="string"><b>Instrukcja String</b></section><i>Instrukcja pozwala na przekształcenie danej zmiennej na łańcuch znaków.<br/>Przykłady - <a href="../prezentacja/string" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">String(zmienna);</p></i>
+							<section id="substr"><b>Instrukcja Substr</b></section><i>Instrukcja pozwala na wyciągnięcie danej części znaków z łańcucha znaków.<br/>Przykład - <a href="../prezentacja/substr" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.substr(10,20);</p></i>
+							<section id="substring"><b>Instrukcja Substring</b></section><i>Instrukcja pozwala na wyciągnięcie danej części znaków z łańcucha znaków, tworząc nowy łańcuch znaków.<br/>Przykład - <a href="../prezentacja/substring" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.substring(10,20);</p></i>
+							<section id="switch"><b>Instrukcja Switch</b></section><i>Pętla warunków wyboru.<br/>Przykłady - <a href="../prezentacja/switch" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">switch(zmienna){<br/>case 0: zmienna = &quot;wybór 1&quot;; break;<br/>case 1: zmienna = &quot;wybór 2&quot;; break;<br/>default: zmienna = &quot;wybór 3&quot;;}</p></i>
+							<section id="textcontent"><b>Instrukcja TextContent</b></section><i>Instrukcja pozwala na pobranie lub ustawienie zawartości tekstowej na stronie internetowej.<br/>Przykłady - <a href="../prezentacja/textcontent" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.textContent = &quot;tekst&quot;;<br/><br/>zmienna.textContent = zmienna2;<br/><br/>zmienna.textContent;</p></i>
+							<section id="this"><b>Instrukcja This</b></section><i>Instrukcja pozwala na określenie wartości obiektu, do którego należy.<br/>Jak napisać?<p class="pokaz">this.wartosc_obiektu;</p></i>
+							<section id="tofixed"><b>Instrukcja ToFixed</b></section><i>Instrukcja pozwala na zaokrąglenie danej liczby do określonej ilości cyfr po przecinku.<br/>Przykład - <a href="../prezentacja/tofixed" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.toFixed(2);</p></i>
+							<section id="tolowercase"><b>Instrukcja ToLowerCase</b></section><i>Instrukcja pozwala na ustawienie małych liter w danym łańcuchu znaków.<br/>Przykład - <a href="../prezentacja/tolowercase" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.toLowerCase();</p></i>
+							<section id="toprecision"><b>Instrukcja ToPrecision</b></section><i>Instrukcja pozwala na wybranie, do jakiej cyfry ma zostać zaokrąglona dana liczba.<br/>Przykład - <a href="../prezentacja/toprecision" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.toPrecision(4);</p></i>
+							<section id="tostring"><b>Instrukcja ToString</b></section><i>Instrukcja pozwala na przekształcenie danej zmiennej w łańcuch znaków.<br/>Przykłady - <a href="../prezentacja/tostring" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.toString();</p></i>
+							<section id="touppercase"><b>Instrukcja ToUpperCase</b></section><i>Instrukcja pozwala na ustawienie dużych liter w danym łańcuchu znaków.<br/>Przykład - <a href="../prezentacja/touppercase" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.toUpperCase();</p></i>
+							<section id="trim"><b>Instrukcja Trim</b></section><i>Instrukcja pozwala na usunięcie białych znaków na początku i końcu danego łańcucha znaków.<br/>Przykład - <a href="../prezentacja/trim" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">lancuch_znakow.trim();</p></i>
+							<section id="typeof"><b>Instrukcja Typeof</b></section><i>Instrukcja pozwala na ustalenie typu danej zmiennej.<br/>Przykłady - <a href="../prezentacja/typeof" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">typeof zmienna;</p></i>
+							<section id="unshift"><b>Instrukcja Unshift</b></section><i>Instrukcja pozwala na dodanie nowego elementu na początku tablicy.<br/>Przykład - <a href="../prezentacja/unshift" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">tablica.unshift(&quot;nowy_element&quot;);</p></i>
+							<section id="value"><b>Instrukcja Value</b></section><i>Instrukcja pozwala na pobranie nadanej lub wpisanej przez użytkownika wartości z danego pola tekstowego znajdującego się na stronie internetowej.<br/>Przykłady - <a href="../prezentacja/value" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">zmienna.value;<br/><br/>zmienna.value = &quot;nowa_wartość&quot;;</p></i>
+							<section id="var"><b>Instrukcja Var</b></section><i>Instrukcja pozwala na zadeklarowanie danej zmiennej, która może być modyfikowana w trakcie wykonywania się kodu.<br/>Przykłady - <a href="../prezentacja/deklaracja" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">var zmienna = 20;</p></i>
+							<section id="while"><b>Instrukcja While</b></section><i>Pętla warunkowa.<br/>Przykłady - <a href="../prezentacja/while" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">while(i&lt;5){<br/>alert(i);<br/>i++;}</p></i>
+
+							<h3><i>Operatory JS</i></h3>
+							<section id="rowne"><p class="pokaz">Operator &quot;=&quot; - <i>Operator przypisania.</i></p></section>
+							<section id="porownanie"><p class="pokaz">Operator &quot;==&quot; - <i>Operator porównania wartości.</i></p></section>
+							<section id="porownanietypow"><p class="pokaz">Operator &quot;===&quot; - <i>Operator porównania wartości i typów.</i></p></section>
+							<section id="rozne"><p class="pokaz">Operator &quot;!=&quot; - <i>Operator poróżnienia wartości.</i></p></section>
+							<section id="roznetypy"><p class="pokaz">Operator &quot;!==&quot; - <i>Operator poróżnienia wartości i typów.</i></p></section>
+							<section id="wieksze"><p class="pokaz">Operator &quot;&gt;&quot; - <i>Operator większości.</i></p></section>
+							<section id="mniejsze"><p class="pokaz">Operator &quot;&lt;&quot; - <i>Operator mniejszości.</i></p></section>
+							<section id="wiekszerowne"><p class="pokaz">Operator &quot;&gt;=&quot; - <i>Operator większe lub równe.</i></p></section>
+							<section id="mniejszerowne"><p class="pokaz">Operator &quot;&lt;=&quot; - <i>Operator mniejsze lub równe.</i></p></section>
+							<section id="negacja"><p class="pokaz">Operator &quot;!&quot; - <i>Operator negacji.</i></p></section>
+							<section id="oraz"><p class="pokaz">Operator &quot;&amp;&amp;&quot; - <i>Operator oraz.</i></p></section>
+							<section id="lub"><p class="pokaz">Operator &quot;||&quot; - <i>Operator lub.</i></p></section>
+							<section id="plus"><p class="pokaz">Operator &quot;+&quot; - <i>Operator dodawania i łączenia zmiennych.</i></p></section>
+							<section id="minus"><p class="pokaz">Operator &quot;-&quot; - <i>Operator odejmowania.</i></p></section>
+							<section id="razy"><p class="pokaz">Operator &quot;*&quot; - <i>Operator mnożenia.</i></p></section>
+							<section id="dzielenie"><p class="pokaz">Operator &quot;/&quot; - <i>Operator dzielenia.</i></p></section>
+							<section id="modulo"><p class="pokaz">Operator &quot;%&quot; - <i>Operator zwracający resztę z dzielenia.</i></p></section>
+							<section id="inkrementacja"><p class="pokaz">Operator &quot;++&quot; - <i>Operator zwiększający daną zmienną o jeden.</i></p></section>
+							<section id="dekrementacja"><p class="pokaz">Operator &quot;--&quot; - <i>Operator zmniejszający daną zmienną o jeden.</i></p></section>
+
+							<h3><i>Zdarzenia JS</i></h3>
+							<section id="onclick"><p class="pokaz">&quot;onclick&quot; - <i>Gdy element zostanie kliknięty lewym przyciskiem myszy.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="ondblclick"><p class="pokaz">&quot;ondblclick&quot; - <i>Gdy element zostanie kliknięty dwa razy lewym przyciskiem myszy.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="oncontextmenu"><p class="pokaz">&quot;oncontextmenu&quot; - <i>Gdy element zostanie kliknięty prawym przyciskiem myszy.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="onchange"><p class="pokaz">&quot;onchange&quot; - <i>Gdy element zostanie zmieniony i zatwierdzony w polu input.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="oninput"><p class="pokaz">&quot;oninput&quot; - <i>Gdy element zostanie zmieniony w polu input.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="onkeydown"><p class="pokaz">&quot;onkeydown&quot; - <i>Gdy zostanie wciśnięty jakikolwiek klawisz na klawiaturze.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="onkeyup"><p class="pokaz">&quot;onkeyup&quot; - <i>Gdy zostanie wciśnięty jakikolwiek klawisz na klawiaturze i zostanie  on puszczony.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="onload"><p class="pokaz">&quot;onload&quot; - <i>Gdy strona zostanie załadowana.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="onmouseenter"><p class="pokaz">&quot;onmouseenter&quot; - <i>Gdy kursor myszy wejdzie na element.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="onmouseleave"><p class="pokaz">&quot;onmouseleave&quot; - <i>Gdy kursor myszy zejdzie z elementu.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="onmousedown"><p class="pokaz">&quot;onmousedown&quot; - <i>Gdy zostanie wciśnięty jakikolwiek przycisk myszy.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="onmouseup"><p class="pokaz">&quot;onmouseup&quot; - <i>Gdy zostanie wciśnięty, a następnie puszczony jakikolwiek przycisk myszy.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="onmousemove"><p class="pokaz">&quot;onmousemove&quot; - <i>Gdy kursor myszy porusza się po elemencie.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="onmouseout"><p class="pokaz">&quot;onmouseout&quot; - <i>Gdy kursor myszy opuści element.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="onmouseover"><p class="pokaz">&quot;onmouseover&quot; - <i>Gdy kursor myszy najedzie na element.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="onscroll"><p class="pokaz">&quot;onscroll&quot; - <i>Gdy przewijamy stronę.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="ondragstart"><p class="pokaz">&quot;ondragstart&quot; - <i>Gdy zaczniemy przeciągać element.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="ondragover"><p class="pokaz">&quot;ondragover&quot; - <i>Gdy przeciągamy element.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+							<section id="ondrop"><p class="pokaz">&quot;ondrop&quot; - <i>Gdy upuścimy element.<br/>Przykład - <a href="../prezentacja/zdarzenia" target="_blank">Tutaj</a></i></p></section>
+
+							<h3><i>Reszta Instrukcji</i></h3>
+							<section id="komentarz"><b>Komentarz</b></section><i>Instrukcja służy do zamieszczania w kodzie komentarzy.<br/>Jak napisać?<p class="pokaz">/* komentarz wieloliniowy */<br/>// komentarz jednoliniowy</p></i>
+							<section id="ciasteczka"><b>Ciasteczka</b></section><i>Instrukcja pozwala na tworzenie, zmienianie i kasację ciasteczek.<br/>Przykłady - <a href="../prezentacja/ciasteczka" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">document.cookie = &quot;username=Jan Kowalski;expires=Mon, 02 Jan 2023 00:00:00 UTC;path=/&quot;;</p></i>
+							<section id="sesja"><b>Sesja lokalna/globalna</b></section><i>Instrukcje służące do zapisywania, ustawiania i kasowania danych w sesji lokalnej/globalnej.<br/>Jak napisać?<p class="pokaz">sessionStorage.setItem(&quot;klucz&quot;,&quot;wartość&quot;);<br/>Zapis informacji (na jedną sesję).<br/><br/>sessionStorage.getItem(&quot;klucz&quot;);<br/>Odczytywanie zapisanych informacji (na jedną sesję).<br/><br/>sessionStorage.removeItem(&quot;klucz&quot;);<br/>Usuwanie jednej zapisanej informacji (na jedną sesję).<br/><br/>sessionStorage.clear();<br/>Usuwanie wszystkich zapisanych informacji (na jedną sesję).<br/><br/>localStorage.setItem(&quot;klucz&quot;,&quot;wartość&quot;);<br/>Zapis informacji (na stałe).<br/><br/>localStorage.getItem(&quot;klucz&quot;);<br/>Odczytywanie zapisanych informacji (na stałe).<br/><br/>localStorage.removeItem(&quot;klucz&quot;);<br/>Usuwanie jednej zapisanej informacji (na stałe).</p></i>
+							<section id="bledy"><b>Łapanie Błędów</b></section><i>Instrukcja pozwala na zastosowanie specjalnego zapisu pozwalającego na łapanie błędów w kodzie.<br/>Przykłady - <a href="../prezentacja/lapaniebledow" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">try{if(zmienna&gt;10) throw &quot;Błąd!&quot;;}<br/>catch(err){alert(err);}<br/>finally{alert(&quot;To wszystko!&quot;);}</p></i>
+							<section id="mapy"><b>Mapy Google</b></section><i>Instrukcja umożliwia wstawienie mapy Google na stronę internetową.<br/>Jak napisać?<p class="pokaz">1. Należy wejść na stronę map Google: <a href="https://www.google.com/maps" target="_blank">www.google.com/maps</a>.<br/>2. Wpisać dany adres.<br/>3. Kliknąć opcję Menu.<br/>4. Następnie wybrać opcję Udostępnij lub umieść mapę.<br/>5. Kliknąć opcję Umieszczanie mapy.<br/>6. Następnie dopasować rozmiar mapy.<br/>7. Skopiować kod wygenerowany przez Google.<br/>8. Na końcu wkleić kod na naszą stronę internetową.</p></i>
+							<section id="funkcje"><b>Funkcje</b></section><i>Zapis funkcji anonimowej.<br/>Jak napisać?<p class="pokaz">function(){...}<br/><br/>()=&gt;{...}</p>Zapis funkcji nazwanej.<br/>Jak napisać?<p class="pokaz">function przyklad(){...}<br/><br/>przyklad=()=&gt;{...}</p>Zapis funkcji nazwanej z przesłanymi argumentami.<br/>Jak napisać?<p class="pokaz">function przyklad(wartosc1,wartosc2=25){...}<br/><br/>przyklad=(wartosc1,wartosc2=25)=&gt;{...}</p></i>
+							<section id="klasa"><b>Klasa</b></section><i>Instrukcja pozwala na stworzenie klasy.<br/>Jak napisać?<p class="pokaz">class nowa{<br/>constructor(imie,nazwisko,wiek){<br/>this.imie = imie;<br/>this.nazwisko = nazwisko;<br/>this.wiek = wiek;}<br/>wywolaj(){<br/>return &quot;Oto moje imie, nazwisko i wiek: &quot;+this.imie+&quot; &quot;+this.nazwisko+&quot; &quot;+this.wiek;}}<br/>let zmienna = new nowa(&quot;Jan&quot;,&quot;Kowalski&quot;,30);<br/>zmienna.wywolaj();</p></i>
+							<section id="data"><b>Zapis daty</b></section><i>Instrukcja pozwala na zadeklarowanie i zapis daty/czasu.<br/>Jak napisać?<p class="pokaz">let nowa_data = new Date(2010, 11, 24, 10);<br/>let nowa_data2 = new Date(&quot;May 16, 2014 12:33:09&quot;);<br/>let nowa_data3 = new Date(234987236129);<br/>let nowa_data4 = new Date(-100345197561);</p></i>
+							<section id="lancuch"><b>Zapis łańcucha znaków</b></section><i>Instrukcja pozwala na zadeklarowanie i zapis łańcucha znaków.<br/>Jak napisać?<p class="pokaz">let lancuch_znakow = &quot;tekst&quot;;<br/>let lancuch_znakow2 = &apos;tekst2&apos;;</p></i>
+							<section id="obiekt"><b>Zapis i modyfikacja obiektu</b></section><i>Instrukcja pozwala na zadeklarowanie, modyfikację i zapis/usunięcie obiektu.<br/>Jak napisać?<p class="pokaz">let nowy_obiekt = {imie:&quot;Jan&quot;,nazwisko:&quot;Kowalski&quot;};<br/>nowy_obiekt.imie = &quot;Bartosz&quot;;<br/>delete nowy_obiekt.imie;<br/>nowy_obiekt.wiek = 30;</p></i>
+							<section id="tablica"><b>Zapis tablicy</b></section><i>Instrukcja pozwala na zadeklarowanie i zapis tablicy.<br/>Jak napisać?<p class="pokaz">let tablica = [];<br/>let tablica2 = [&quot;tekst&quot;, 4, 36.2, zmienna];</p></i>
+							<section id="zapisdecyzji"><b>Zapis decyzji</b></section><i>Instrukcja pozwala na zadeklarowanie i zapis wartości decyzyjnych.<br/>Jak napisać?<p class="pokaz">(10 &gt; 8) - prawda<br/>10 &lt; 8 - fałsz</p></i>
+							<section id="zwrotdecyzji"><b>Zwrot decyzji</b></section><i>Instrukcja pozwala na zwrot wartości zależnych od określonego wyrażenia.<br/>Jak napisać?<p class="pokaz">let zmienna = (5&gt;2) ? &quot;prawda&quot; : &quot;fałsz&quot;;</p></i>
+							<section id="zmianastylu"><b>Zmiana stylu CSS</b></section><i>Instrukcja pozwala zmienić określony selektor CSS.<br/>Jak napisać?<p class="pokaz">zmienna.style.backgroundColor = &quot;red&quot;;</p></i>
+							<section id="zmianaatrybutu"><b>Zmiana atrybutu HTML</b></section><i>Instrukcja pozwala zmienić dany atrybut HTML.<br/>Jak napisać?<p class="pokaz">zmienna.disabled = true;</p></i>
+							<section id="wyborelementu"><b>Wybór konkretnego elementu</b></section><i>Instrukcja pozwala dokładnie wybrać dany element na stronie, wyciągając go z listy elementów.<br/>Jak napisać?<p class="pokaz">zmienna[2].style.color = &quot;green&quot;;</p></i>
+
+							<input type="text" value="3" id="wielkosc" disabled/>
+						</div>
+					</div>
+
+					<div id="powrot">Powrót do góry</div>
+
+					<div id="odstep"></div>
+					
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+			</body>
+	</html>

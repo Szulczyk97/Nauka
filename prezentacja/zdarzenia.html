@@ -1,0 +1,310 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/zdarzenia"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, Zdarzenia"/>
+      		<meta property="og:description" content="Instrukcje JS, Zdarzenia"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, Zdarzenia</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+					--ramka: 2px solid black;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: var(--ramka);
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#kliknij, #kliknij2, #kliknij3, #kliknij4, #kliknij5, #kliknij6, #kliknij7, #kliknij8{
+					cursor: pointer;
+				}
+
+				input{
+					font-size: 20px;
+					text-align: center;
+					background-color: white;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#wyrownaj{
+					width: 450px;
+					height: 240px;
+					margin: auto;
+				}
+
+				#kwadrat{
+					width: 100px;
+					height: 100px;
+					float: left;
+					background-color: red;
+					border: var(--ramka);
+				}
+
+				#prostokat{
+					width: 300px;
+					height: 200px;
+					float: right;
+					background-color: blue;
+					border: var(--ramka);
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>Zdarzenia</h1></div>
+					
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1 (onclick)</h3>
+							<p>let zmienna = document.getElementById(&quot;kliknij&quot;);<br/>zmienna.addEventListener(&quot;click&quot;,()=&gt;{<br/>alert(&quot;Kliknąłeś mnie!&quot;);});</p>
+							<span id="kliknij">Kliknij mnie lewym przyciskiem myszy, aby przetestować zdarzenie onclick.</span><br/><br/>
+
+							<h3>Przykład 2 (ondblclick)</h3>
+							<p>let zmienna2 = document.getElementById(&quot;kliknij2&quot;);<br/>zmienna2.addEventListener(&quot;dblclick&quot;,()=&gt;{<br/>alert(&quot;Kliknąłeś mnie podwójnie!&quot;);});</p>
+							<span id="kliknij2">Kliknij mnie podwójnie lewym przyciskiem myszy, aby przetestować zdarzenie ondblclick.</span><br/><br/>
+
+							<h3>Przykład 3 (oncontextmenu)</h3>
+							<p>let zmienna3 = document.getElementById(&quot;kliknij3&quot;);<br/>zmienna3.addEventListener(&quot;contextmenu&quot;,()=&gt;{<br/>alert(&quot;Kliknąłeś mnie prawym przyciskiem myszy!&quot;);});</p>
+							<span id="kliknij3">Kliknij mnie prawym przyciskiem myszy, aby przetestować zdarzenie oncontextmenu.</span><br/><br/>
+
+							<h3>Przykład 4 (onchange)</h3>
+							<p>let zmienna4 = document.getElementsByTagName(&quot;input&quot;);<br/>zmienna4[0].addEventListener(&quot;change&quot;,()=&gt;{<br/>alert(&quot;Zmieniłeś coś w polu input i zatwierdziłeś!&quot;);});</p>
+							<span>Kliknij, a następnie wpisz coś w polu input i zaakceptuj, aby przetestować zdarzenie onchange.</span><br/><br/><input type="text" placeholder="Wpisz coś" autocomplete="off"/><br/>
+
+							<h3>Przykład 5 (oninput)</h3>
+							<p>let zmienna4 = document.getElementsByTagName(&quot;input&quot;);<br/>zmienna4[1].addEventListener(&quot;input&quot;,()=&gt;{<br/>alert(&quot;Zmieniłeś coś w polu input!&quot;);});</p>
+							<span>Kliknij, a następnie wpisz coś w polu input, aby przetestować zdarzenie oninput.</span><br/><br/><input type="text" placeholder="Wpisz coś" autocomplete="off"/><br/>
+
+							<h3>Przykład 6 (onkeydown)</h3>
+							<p>let zmienna4 = document.getElementsByTagName(&quot;input&quot;);<br/>zmienna4[2].addEventListener(&quot;keydown&quot;,()=&gt;{<br/>alert(&quot;Wcisnąłeś przycisk na klawiaturze!&quot;);});</p>
+							<span>Kliknij, a następnie spróbuj coś wpisać w polu input, aby przetestować zdarzenie onkeydown.</span><br/><br/><input type="text" placeholder="Wpisz coś" autocomplete="off"/><br/>
+							
+							<h3>Przykład 7 (onkeyup)</h3>
+							<p>let zmienna4 = document.getElementsByTagName(&quot;input&quot;);<br/>zmienna4[3].addEventListener(&quot;keyup&quot;,()=&gt;{<br/>alert(&quot;Wcisnąłeś przycisk na klawiaturze i puściłeś go!&quot;);});</p>
+							<span>Kliknij, a następnie spróbuj coś wpisać w polu input, aby przetestować zdarzenie onkeyup.</span><br/><br/><input type="text" placeholder="Wpisz coś" autocomplete="off"/><br/>
+
+							<h3>Przykład 8 (onload)</h3>
+							<p>window.addEventListener(&quot;load&quot;,()=&gt;{<br/>alert(&quot;Załadowałeś stronę!&quot;);});</p>
+							<span id="kliknij4">Kliknij mnie, aby przetestować zdarzenie onload.</span><br/><br/>
+
+							<h3>Przykład 9 (onmouseenter)</h3>
+							<p>let zmienna6 = document.getElementById(&quot;najedz&quot;);<br/>zmienna6.addEventListener(&quot;mouseenter&quot;,()=&gt;{<br/>alert(&quot;Najechałeś na mnie!&quot;);});</p>
+							<span id="najedz">Najedź na mnie, aby przetestować zdarzenie onmouseenter.</span><br/><br/>
+
+							<h3>Przykład 10 (onmouseleave)</h3>
+							<p>let zmienna7 = document.getElementById(&quot;opusc&quot;);<br/>zmienna7.addEventListener(&quot;mouseleave&quot;,()=&gt;{<br/>alert(&quot;Najechałeś na mnie, a następnie wyjechałeś poza mój obszar!&quot;);});</p>
+							<span id="opusc">Najedź na mnie, a następnie wyjedź poza mój obszar, aby przetestować zdarzenie onmouseleave.</span><br/><br/>
+
+							<h3>Przykład 11 (onmousedown)</h3>
+							<p>let zmienna8 = document.getElementById(&quot;kliknij5&quot;);<br/>zmienna8.addEventListener(&quot;mousedown&quot;,()=&gt;{<br/>alert(&quot;Wcisnąłeś przycisk myszy!&quot;);});</p>
+							<span id="kliknij5">Kliknij mnie prawym lub lewym przyciskiem myszki, aby przetestować zdarzenie onmousedown.</span><br/><br/>
+
+							<h3>Przykład 12 (onmouseup)</h3>
+							<p>let zmienna9 = document.getElementById(&quot;kliknij6&quot;);<br/>zmienna9.addEventListener(&quot;mouseup&quot;,()=&gt;{<br/>alert(&quot;Wcisnąłeś przycisk myszy i puściłeś go!&quot;);});</p>
+							<span id="kliknij6">Kliknij mnie prawym lub lewym przyciskiem myszki, a następnie puść przycisk, aby przetestować zdarzenie onmouseup.</span><br/><br/>
+
+							<h3>Przykład 13 (onmousemove)</h3>
+							<p>let zmienna10 = document.getElementById(&quot;najedz2&quot;);<br/>zmienna10.addEventListener(&quot;mousemove&quot;,()=&gt;{<br/>alert(&quot;Najechałeś na mnie i poruszasz myszką!&quot;);});</p>
+							<span id="najedz2">Najedź na mnie, aby przetestować zdarzenie onmousemove.</span><br/><br/>
+
+							<h3>Przykład 14 (onmouseout)</h3>
+							<p>let zmienna11 = document.getElementById(&quot;opusc2&quot;);<br/>zmienna11.addEventListener(&quot;mouseout&quot;,()=&gt;{<br/>alert(&quot;Najechałeś na mnie, a następnie opuściłeś mój obszar!&quot;);});</p>
+							<span id="opusc2">Najedź na mnie, a następnie opuść mój obszar, aby przetestować zdarzenie onmouseout.</span><br/><br/>
+
+							<h3>Przykład 15 (onmouseover)</h3>
+							<p>let zmienna12 = document.getElementById(&quot;najedz3&quot;);<br/>zmienna12.addEventListener(&quot;mouseover&quot;,()=&gt;{<br/>alert(&quot;Najechałeś na mnie!&quot;);});</p>
+							<span id="najedz3">Najedź na mnie, aby przetestować zdarzenie onmouseover.</span><br/><br/>
+
+							<h3>Przykład 16 (onscroll)</h3>
+							<p>window.addEventListener(&quot;scroll&quot;,()=&gt;{<br/>alert(&quot;Przewinąłeś stronę!&quot;);});</p>
+							<span id="kliknij7">Kliknij mnie, a następnie przewiń stronę, aby przetestować zdarzenie onscroll.</span><br/><br/>
+
+							<h3>Przykład 17 (ondragstart, ondragover, ondrop)</h3>
+							<p>let zmienna14 = document.getElementById(&quot;kliknij8&quot;);<br/>let kwadrat = document.getElementById(&quot;kwadrat&quot;);<br/>let prostokat = document.getElementById(&quot;prostokat&quot;);<br/>zmienna14.addEventListener(&quot;click&quot;,start);<br/>function start(){<br/>kwadrat.draggable = true;<br/><br/>document.addEventListener(&quot;dragstart&quot;,zaczynam);<br/>function zaczynam(event){<br/>event.dataTransfer.setData(&quot;Text&quot;,event.target.id);}<br/><br/>document.addEventListener(&quot;dragover&quot;,przeciagam);<br/>function przeciagam(event){<br/>event.preventDefault();}<br/><br/>prostokat.addEventListener(&quot;drop&quot;,koncze);<br/>function koncze(event){<br/>event.preventDefault();<br/>let przenies = event.dataTransfer.getData(&quot;Text&quot;);<br/>event.target.append(document.getElementById(przenies));<br/>kwadrat.draggable = false;}}</p>
+							<span id="kliknij8">Kliknij mnie, aby przetestować zdarzenia ondragstart, ondragover i ondrop.</span><br/><br/><div id="wyrownaj"><div id="kwadrat" draggable="false">Kwadracik</div><div id="prostokat">Prostokącik</div></div>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let zmienna = document.getElementById("kliknij");
+						zmienna.addEventListener("click",()=>{
+							alert("Kliknąłeś mnie!");
+						});
+						
+						let zmienna2 = document.getElementById("kliknij2");
+						zmienna2.addEventListener("dblclick",()=>{
+							alert("Kliknąłeś mnie podwójnie!");
+						});
+						
+						let zmienna3 = document.getElementById("kliknij3");
+						zmienna3.addEventListener("contextmenu",()=>{
+							event.preventDefault();
+							alert("Kliknąłeś mnie prawym przyciskiem myszy!");
+						});
+						
+						let zmienna4 = document.getElementsByTagName("input");
+						zmienna4[0].addEventListener("change",()=>{
+							alert("Zmieniłeś coś w polu input i zatwierdziłeś!");
+						});
+
+						zmienna4[1].addEventListener("input",()=>{
+							alert("Zmieniłeś coś w polu input!");
+						});
+						
+						zmienna4[2].addEventListener("keydown",()=>{
+							alert("Wcisnąłeś przycisk na klawiaturze!");
+						});
+						
+						zmienna4[3].addEventListener("keyup",()=>{
+							alert("Wcisnąłeś przycisk na klawiaturze i puściłeś go!");
+						});
+						
+						let zmienna5 = document.getElementById("kliknij4");
+						zmienna5.addEventListener("click",()=>{
+							alert("Załadowałeś stronę!");
+							location.reload();
+						});
+						
+						let zmienna6 = document.getElementById("najedz");
+						zmienna6.addEventListener("mouseenter",()=>{
+							alert("Najechałeś na mnie!");
+						});
+						
+						let zmienna7 = document.getElementById("opusc");
+						zmienna7.addEventListener("mouseleave",()=>{
+							alert("Najechałeś na mnie, a następnie wyjechałeś poza mój obszar!");
+						});
+						
+						let zmienna8 = document.getElementById("kliknij5");
+						zmienna8.addEventListener("mousedown",()=>{
+							alert("Wcisnąłeś przycisk myszy!");
+						});
+						
+						let zmienna9 = document.getElementById("kliknij6");
+						zmienna9.addEventListener("mouseup",()=>{
+							alert("Wcisnąłeś przycisk myszy i puściłeś go!");
+						});
+						
+						let zmienna10 = document.getElementById("najedz2");
+						zmienna10.addEventListener("mousemove",()=>{
+							alert("Najechałeś na mnie i poruszasz myszką!");
+						});
+						
+						let zmienna11 = document.getElementById("opusc2");
+						zmienna11.addEventListener("mouseout",()=>{
+							alert("Najechałeś na mnie, a następnie opuściłeś mój obszar!");
+						});
+						
+						let zmienna12 = document.getElementById("najedz3");
+						zmienna12.addEventListener("mouseover",()=>{
+							alert("Najechałeś na mnie!");
+						});
+						
+						let zmienna13 = document.getElementById("kliknij7");
+						zmienna13.addEventListener("click",()=>{
+							let decyzja = 0;
+							window.addEventListener("scroll",()=>{
+								if(decyzja == 0){
+									alert("Przewinąłeś stronę!");
+									decyzja++;
+								}
+							});
+						});
+						
+						let zmienna14 = document.getElementById("kliknij8");
+						let kwadrat = document.getElementById("kwadrat");
+						let prostokat = document.getElementById("prostokat");
+						zmienna14.addEventListener("click",start);
+						function start(){
+							kwadrat.draggable = true;
+							zmienna14.textContent = "Teraz możesz już przeciągnąć kwadracik i upuścić w prostokącie!";
+							zmienna14.style.cursor = "default";
+							zmienna14.removeEventListener("click",start);
+						
+							document.addEventListener("dragstart",zaczynam);
+							function zaczynam(event){
+								event.dataTransfer.setData("Text",event.target.id);
+							}
+						
+							document.addEventListener("dragover",przeciagam);
+							function przeciagam(event){
+								event.preventDefault();
+							}
+						
+							prostokat.addEventListener("drop",koncze);
+							function koncze(event){
+								event.preventDefault();
+								let przenies = event.dataTransfer.getData("Text");
+								event.target.append(document.getElementById(przenies));
+								zmienna14.textContent = "Przeciągnąłeś kwadracik!";
+								kwadrat.draggable = false;
+								document.removeEventListener("dragstart",zaczynam);
+								document.removeEventListener("dragover",przeciagam);
+								prostokat.removeEventListener("drop",koncze);
+							}
+						}
+					});
+				</script>
+			</body>
+	</html>

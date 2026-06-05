@@ -1,0 +1,162 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/animation"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia CSS, Animation"/>
+      		<meta property="og:description" content="Selektory CSS, Animation"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Selektory CSS, Animation</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#jeden, #dwa, #trzy, #cztery, #piec, #szesc, #siedem, #osiem{
+					width: 100px;
+					height: 100px;
+					margin-left: 50px;
+					line-height: 100px;
+					background-color: red;
+					border: 3px solid black;
+					border-radius: 3px;
+				}
+
+				@keyframes pokaz{
+					from{transform: translateX(0px);}
+					to{transform: translateX(700px);}
+				}
+
+				#jeden{
+					animation: pokaz 15s ease 2s 2 normal;
+				}
+
+				#dwa{
+					animation: pokaz 15s ease-in 2s 2 alternate;
+				}
+
+				#trzy{
+					animation: pokaz 15s ease-out 2s 2 reverse;
+				}
+
+				#cztery{
+					animation: pokaz 15s ease-in-out 2s infinite;
+				}
+
+				#piec{
+					animation: pokaz 15s linear 2s 2 alternate-reverse;
+				}
+
+				#szesc{
+					animation: pokaz 15s ease 2s infinite alternate;
+				}
+
+				#siedem{
+					animation: pokaz 15s steps(10) 2s 2 forwards;
+				}
+
+				#osiem{
+					animation: pokaz 15s ease 2s 2 backwards;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>Animation</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1</h3>
+							<p>animation: pokaz 15s ease 2s 2 normal;<br/>@keyframes pokaz{<br/>from<br/>{transform: translateX(0px);}<br/>to<br/>{transform: translateX(700px);}}</p>
+							<div id="jeden">1</div><br/>
+
+							<h3>Przykład 2</h3>
+							<p>animation: pokaz 15s ease-in 2s 2 alternate;<br/>@keyframes pokaz{<br/>from<br/>{transform: translateX(0px);}<br/>to<br/>{transform: translateX(700px);}}</p>
+							<div id="dwa">2</div><br/>
+
+							<h3>Przykład 3</h3>
+							<p>animation: pokaz 15s ease-out 2s 2 reverse;<br/>@keyframes pokaz{<br/>from<br/>{transform: translateX(0px);}<br/>to<br/>{transform: translateX(700px);}}</p>
+							<div id="trzy">3</div><br/>
+
+							<h3>Przykład 4</h3><p>animation: pokaz 15s ease-in-out 2s infinite;<br/>@keyframes pokaz{<br/>from<br/>{transform: translateX(0px);}<br/>to<br/>{transform: translateX(700px);}}</p>
+							<div id="cztery">4</div><br/>
+
+							<h3>Przykład 5</h3><p>animation: pokaz 15s linear 2s 2 alternate-reverse;<br/>@keyframes pokaz{<br/>from<br/>{transform: translateX(0px);}<br/>to<br/>{transform: translateX(700px);}}</p>
+							<div id="piec">5</div><br/>
+
+							<h3>Przykład 6</h3><p>animation: pokaz 15s ease 2s infinite alternate;<br/>@keyframes pokaz{<br/>from<br/>{transform: translateX(0px);}<br/>to<br/>{transform: translateX(700px);}}</p>
+							<div id="szesc">6</div><br/>
+
+							<h3>Przykład 7</h3><p>animation: pokaz 15s steps(10) 2s 2 forwards;<br/>@keyframes pokaz{<br/>from<br/>{transform: translateX(0px);}<br/>to<br/>{transform: translateX(700px);}}</p>
+							<div id="siedem">7</div><br/>
+
+							<h3>Przykład 8</h3><p>animation: pokaz 15s ease 2s 2 backwards;<br/>@keyframes pokaz{<br/>from<br/>{transform: translateX(0px);}<br/>to<br/>{transform: translateX(700px);}}</p>
+							<div id="osiem">8</div><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+			</body>
+	</html>

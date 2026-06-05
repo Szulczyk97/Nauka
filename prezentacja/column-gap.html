@@ -1,0 +1,116 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/column-gap"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia CSS, Column-gap"/>
+      		<meta property="og:description" content="Selektory CSS, Column-gap"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Selektory CSS, Column-gap</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#jeden, #dwa, #trzy{
+					width: 600px;
+					height: 200px;
+					margin: auto;
+					column-count: 3;
+					font-size: 20px;
+					border: 5px solid black;
+					background-color: red;
+				}
+
+				#jeden{
+					column-gap: 5px;
+				}
+
+				#dwa{
+					column-gap: normal;
+				}
+
+				#trzy{
+					column-gap: 80px;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>Column-gap</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1</h3><p>column-gap: 5px;</p><div id="jeden">Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla.</div><br/>
+
+							<h3>Przykład 2</h3><p>column-gap: normal;</p><div id="dwa">Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla.</div><br/>
+
+							<h3>Przykład 3</h3><p>column-gap: 80px;</p><div id="trzy">Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla, Bla bla bla.</div><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+			</body>
+	</html>

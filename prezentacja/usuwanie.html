@@ -1,0 +1,114 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/usuwanie"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologie Inne, Usuwanie"/>
+      		<meta property="og:description" content="Reszta, Usuwanie"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Reszta, Usuwanie</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+					
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#kliknij, #kliknij2, #kliknij3{
+					font-size: 20px;
+					font-style: italic;
+					cursor: pointer;
+				}
+						
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>Usuwanie</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1 (Remove)</h3>
+							<p>$(&quot;#kliknij&quot;).one(&quot;click&quot;,function(){$(this).remove();});</p>
+							<span id="kliknij">Kliknij mnie, aby usunąć mnie za pomocą JQuery poprzez funkcję remove.</span><br/><br/>
+
+							<h3>Przykład 2 (Empty)</h3>
+							<p>$(&quot;#kliknij2&quot;).one(&quot;click&quot;,function(){$(this).empty();});</p>
+							<span id="kliknij2">Kliknij mnie, aby usunąć mnie za pomocą JQuery poprzez funkcję empty.</span><br/><br/>
+
+							<h3>Przykład 3 (Detach)</h3>
+							<p>$(&quot;#kliknij3&quot;).one(&quot;click&quot;,function(){$(this).detach();});</p>
+							<span id="kliknij3">Kliknij mnie, aby usunąć mnie za pomocą JQuery poprzez funkcję detach.</span><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script src="../skrypty_nauka/jquery.js"></script>
+				<script>
+					$(document).ready(()=>{
+						$("#kliknij").one("click",function(){$(this).remove();});
+						$("#kliknij2").one("click",function(){$(this).empty();});
+						$("#kliknij3").one("click",function(){$(this).detach();});
+					});
+				</script>
+			</body>
+	</html>

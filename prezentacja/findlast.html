@@ -1,0 +1,132 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/findlast"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, FindLast"/>
+      		<meta property="og:description" content="Instrukcje JS, FindLast"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, FindLast</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#kliknij, #kliknij2{
+					cursor: pointer;
+					font-family: new times roman;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>FindLast</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1</h3>
+							<p>let zmienna = document.getElementById(&quot;kliknij&quot;);<br/>zmienna.addEventListener(&quot;click&quot;,pokaz);<br/>function pokaz(){<br/>let tablica = [3,5,2,18,12,8,14,18,9];<br/>function znajdz1(tablica){<br/>return tablica&gt;10;}<br/>let wynik = tablica.findLast(znajdz1);<br/>zmienna.after(&quot;Funkcja znalazła ostatnią wartość spełniającą warunek na pozycji siódmej - &quot;+wynik+&quot;.&quot;);}</p>
+							<p id="kliknij">Kliknij mnie, aby przefiltrować tablicę i znaleźć ostatnią wartość, która spełnia warunek.</p><br/>
+
+							<h3>Przykład 2</h3>
+							<p>let zmienna2 = document.getElementById(&quot;kliknij2&quot;);<br/>zmienna2.addEventListener(&quot;click&quot;,pokaz2);<br/>function pokaz2(){<br/>let tablica2 = [&quot;bobry&quot;,&quot;delfiny&quot;,&quot;lisy&quot;,&quot;myszy&quot;,&quot;delfiny&quot;];<br/>function znajdz2(tablica){<br/>return tablica==&quot;delfiny&quot;;}<br/>let wynik2 = tablica2.findLast(znajdz2);<br/>zmienna2.after(&quot;Funkcja znalazła ostatnią wartość spełniającą warunek na pozycji czwartej - &quot;+wynik2+&quot;.&quot;);}</p>
+							<p id="kliknij2">Kliknij mnie, aby przefiltrować tablicę i znaleźć ostatnią wartość, która spełnia warunek.</p><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let zmienna = document.getElementById("kliknij");
+						zmienna.addEventListener("click",pokaz);
+						function pokaz(){
+							let tablica = [3,5,2,18,12,8,14,18,9];
+							function znajdz1(tablica){
+								return tablica>10;
+							}
+							let wynik = tablica.findLast(znajdz1);
+							zmienna.after("Funkcja znalazła ostatnią wartość spełniającą warunek na pozycji siódmej - "+wynik+".");
+							zmienna.textContent = "Kliknięcie wykonane!";
+							zmienna.style.cursor = "default";
+							zmienna.removeEventListener("click",pokaz);
+						}
+						
+						let zmienna2 = document.getElementById("kliknij2");
+						zmienna2.addEventListener("click",pokaz2);
+						function pokaz2(){
+							let tablica2 = ["bobry","delfiny","lisy","myszy","delfiny"];
+							function znajdz2(tablica){
+								return tablica=="delfiny";
+							}
+							let wynik2 = tablica2.findLast(znajdz2);
+							zmienna2.after("Funkcja znalazła ostatnią wartość spełniającą warunek na pozycji czwartej - "+wynik2+".");
+							zmienna2.textContent = "Kliknięcie wykonane!";
+							zmienna2.style.cursor = "default";
+							zmienna2.removeEventListener("click",pokaz2);
+						}
+					});
+				</script>
+			</body>
+	</html>

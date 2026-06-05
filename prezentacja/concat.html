@@ -1,0 +1,129 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/concat"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, Concat"/>
+      		<meta property="og:description" content="Instrukcje JS, Concat"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, Concat</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#kliknij, #kliknij2{
+					cursor: pointer;
+					font-family: new times roman;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>Concat</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1</h3>
+							<p>let zmienna = document.getElementById(&quot;kliknij&quot;);<br/>zmienna.addEventListener(&quot;click&quot;,lacze_slowa);<br/>function lacze_slowa(){<br/>let slowo1 = &quot;Dzisiaj &quot;;<br/>let slowo2 = &quot;i&quot;;<br/>let slowo3 = &quot; słońce&quot;;<br/>let cale_slowo = slowo1.concat(slowo2,&quot; wczoraj&quot;,&quot; świeciło&quot;,slowo3,&quot;.&quot;);<br/>zmienna.after(cale_slowo);}</p>
+							<p id="kliknij">Kliknij mnie, a pokażę ci złączenie pięciu łańcuchów znaków w jeden.</p><br/>
+
+							<h3>Przykład 2</h3>
+							<p>let zmienna2 = document.getElementById(&quot;kliknij2&quot;);<br/>zmienna2.addEventListener(&quot;click&quot;,lacze_slowa2);<br/>function lacze_slowa2(){<br/>let slowo4 = &quot;Jutro będzie padał &quot;;<br/>let slowo5 = &quot; a do tego będzie wiał mocny wiatr&quot;;<br/>let cale_slowo2 = slowo4.concat(&quot;śnieg z deszczem,&quot;,slowo5,&quot;.&quot;);<br/>zmienna2.after(cale_slowo2);}</p>
+							<p id="kliknij2">Kliknij mnie, a pokażę ci złączenie czterech łańcuchów znaków w jeden.</p><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let zmienna = document.getElementById("kliknij");
+						zmienna.addEventListener("click",lacze_slowa);
+						function lacze_slowa(){
+							let slowo1 = "Dzisiaj ";
+							let slowo2 = "i";
+							let slowo3 = " słońce";
+							let cale_slowo = slowo1.concat(slowo2," wczoraj"," świeciło",slowo3,".");
+							zmienna.after(cale_slowo);
+							zmienna.textContent = "Kliknięcie wykonane!";
+							zmienna.style.cursor = "default";
+							zmienna.removeEventListener("click",lacze_slowa);
+						}
+						
+						let zmienna2 = document.getElementById("kliknij2");
+						zmienna2.addEventListener("click",lacze_slowa2);
+						function lacze_slowa2(){
+							let slowo4 = "Jutro będzie padał ";
+							let slowo5 = " a do tego będzie wiał mocny wiatr";
+							let cale_slowo2 = slowo4.concat("śnieg z deszczem,",slowo5,".");
+							zmienna2.after(cale_slowo2);
+							zmienna2.textContent = "Kliknięcie wykonane!";
+							zmienna2.style.cursor = "default";
+							zmienna2.removeEventListener("click",lacze_slowa2);
+						}
+					});
+				</script>
+			</body>
+	</html>

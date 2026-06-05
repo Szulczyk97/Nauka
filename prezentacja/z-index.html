@@ -1,0 +1,162 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/z-index"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia CSS, Z-index"/>
+      		<meta property="og:description" content="Selektory CSS, Z-index"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Selektory CSS, Z-index</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					height: 1200px;
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#jeden, #dwa, #trzy, #cztery, #piec, #szesc{
+					position: absolute;
+				}
+
+				#jeden, #cztery{
+					width: 200px;
+					height: 200px;
+				}
+
+				#dwa, #piec{
+					width: 300px;
+					height: 300px;
+				}
+
+				#trzy, #szesc{
+					width: 400px;
+					height: 400px;
+				}
+
+				#jeden, #dwa, #trzy{
+					top: 250px;
+					left: 400px;
+				}
+
+				#jeden{
+					line-height: 50px;
+					z-index: 3;
+					background-color: red;
+				}
+
+				#dwa{
+					line-height: 500px;
+					z-index: 2;
+					background-color: blue;
+				}
+
+				#trzy{
+					line-height: 700px;
+					z-index: 1;
+					background-color: green;
+				}
+
+				#cztery{
+					top: 800px;
+					left: 870px;
+					text-indent: 135px;
+					z-index: 3;
+					background-color: violet;
+				}
+
+				#piec{
+					top: 800px;
+					left: 700px;
+					z-index: 4;
+					background-color: brown;
+				}
+
+				#szesc{
+					top: 800px;
+					left: 750px;
+					line-height: 650px;
+					z-index: 2;
+					background-color: navy;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>Z-index</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<div id="jeden"><h3>Przykład 1</h3><p>z-index: 3;</p></div>
+							<div id="dwa"><p>z-index: 2;</p></div>
+							<div id="trzy"><p>z-index: 1;</p></div>
+							
+							<div id="cztery"><p>z-</p><p>index:</p><p>3;</p></div>
+							<div id="piec"><h3>Przykład 2</h3><p>z-index: 4;</p></div>
+							<div id="szesc"><p>z-index: 2;</p></div>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+			</body>
+	</html>

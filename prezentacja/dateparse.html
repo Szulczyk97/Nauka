@@ -1,0 +1,119 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/dateparse"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, Date.Parse"/>
+      		<meta property="og:description" content="Instrukcje JS, Date.Parse"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, Date.Parse</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#pokaz > span{
+					cursor: pointer;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>Date.Parse</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1</h3>
+							<p>let zmienna = document.getElementById(&quot;kliknij&quot;);<br/>zmienna.addEventListener(&quot;click&quot;,function(){<br/>let wartosc = Date.parse(&quot;March 22,2021&quot;);<br/>this.textContent = &quot;Wartość milisekund, która minęła od 1970 roku, do 22 Marca 2021 roku wynosi: &quot;+wartosc+&quot;.&quot;;});</p>
+							<span id="kliknij">Kliknij mnie, a zamienię datę 22 Marca 2021 roku na liczbę milisekund, które minęły od 1970 roku do tej daty.</span><br/><br/>
+
+							<h3>Przykład 2</h3>
+							<p>let zmienna2 = document.getElementById(&quot;kliknij2&quot;);<br/>zmienna2.addEventListener(&quot;click&quot;,pokaz_czas);<br/>function pokaz_czas(){<br/>let wartosc = Date.parse(new Date());<br/>zmienna2.textContent = &quot;Wartość milisekund, która minęła od 1970 roku, do teraz wynosi: &quot;+wartosc+&quot;.&quot;;}</p>
+							<span id="kliknij2">Kliknij mnie, a zamienię aktualną datę na liczbę milisekund, które minęły od 1970 roku do tej daty.</span><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let zmienna = document.getElementById("kliknij");
+						zmienna.addEventListener("click",function(){
+							let wartosc = Date.parse("March 22,2021");
+							this.textContent = "Wartość milisekund, która minęła od 1970 roku, do 22 Marca 2021 roku wynosi: "+wartosc+".";
+							this.style.cursor = "default";
+						});
+						
+						let zmienna2 = document.getElementById("kliknij2");
+						zmienna2.addEventListener("click",pokaz_czas);
+						function pokaz_czas(){
+							let wartosc = Date.parse(new Date());
+							zmienna2.textContent = "Wartość milisekund, która minęła od 1970 roku, do teraz wynosi: "+wartosc+".";
+							zmienna2.style.cursor = "default";
+							zmienna2.removeEventListener("click",pokaz_czas);
+						}
+					});
+				</script>
+			</body>
+	</html>

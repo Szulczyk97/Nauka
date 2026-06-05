@@ -1,0 +1,133 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/background-repeat"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia CSS, Background-repeat"/>
+      		<meta property="og:description" content="Selektory CSS, Background-repeat"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Selektory CSS, Background-repeat</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#jeden, #dwa, #trzy, #cztery, #piec, #szesc{
+					width: 400px;
+					height: 400px;
+					margin: auto;
+					border: 5px solid black;
+					background-image: url("../obrazki_nauka/wojownik.webp");
+					background-size: 100px;
+				}
+
+				#jeden{
+					background-repeat: no-repeat;
+				}
+
+				#dwa{
+					background-repeat: repeat;
+				}
+
+				#trzy{
+					background-repeat: repeat-x;
+				}
+
+				#cztery{
+					background-repeat: repeat-y;
+				}
+
+				#piec{
+					background-repeat: space;
+				}
+
+				#szesc{
+					background-repeat: round;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>Background-repeat</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1</h3><p>background-repeat: no-repeat;</p><div id="jeden"></div><br/>
+
+							<h3>Przykład 2</h3><p>background-repeat: repeat;</p><div id="dwa"></div><br/>
+
+							<h3>Przykład 3</h3><p>background-repeat: repeat-x;</p><div id="trzy"></div><br/>
+
+							<h3>Przykład 4</h3><p>background-repeat: repeat-y;</p><div id="cztery"></div><br/>
+
+							<h3>Przykład 5</h3><p>background-repeat: space;</p><div id="piec"></div><br/>
+
+							<h3>Przykład 6</h3><p>background-repeat: round;</p><div id="szesc"></div><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+			</body>
+	</html>

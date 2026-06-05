@@ -1,0 +1,139 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/display"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia CSS, Display"/>
+      		<meta property="og:description" content="Selektory CSS, Display"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Selektory CSS, Display</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				.jeden, .dwa, .trzy, .cztery, .piec, .szesc{
+					width: 50px;
+					height: 50px;
+					margin: auto;
+					padding: 12px;
+					border: 3px solid black;
+					border-radius: var(--obramowanie);
+					background-color: red;
+				}
+
+				.jeden{
+					display: inline-block;
+				}
+
+				.dwa{
+					display: inline;
+				}
+
+				.trzy{
+					display: block;
+				}
+
+				.cztery{
+					display: none;
+				}
+
+				#fpiec{
+					display: flex;
+					flex-direction: row-reverse;
+				}
+
+				#gszesc{
+					display: grid;
+					gap: 20px 5px;
+					grid-template-columns: auto auto auto auto;
+					grid-template-rows: 150px;
+					justify-content: end;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>Display</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1</h3><p>display: inline-block;</p><div class="jeden">1</div><div class="jeden">2</div><div class="jeden">3</div><div class="jeden">4</div><div class="jeden">5</div><div class="jeden">6</div><br/><br/>
+
+							<h3>Przykład 2</h3><p>display: inline;</p><br/><div class="dwa">1</div><div class="dwa">2</div><div class="dwa">3</div><div class="dwa">4</div><div class="dwa">5</div><div class="dwa">6</div><br/><br/>
+
+							<h3>Przykład 3</h3><p>display: block;</p><div class="trzy">1</div><div class="trzy">2</div><div class="trzy">3</div><div class="trzy">4</div><div class="trzy">5</div><div class="trzy">6</div><br/><br/>
+
+							<h3>Przykład 4</h3><p>display: none;</p><div class="cztery">1</div><div class="cztery">2</div><div class="cztery">3</div><div class="cztery">4</div><div class="cztery">5</div><div class="cztery">6</div><br/><br/>
+
+							<h3>Przykład 5</h3><p>display: flex;<br/>flex-direction: row-reverse;</p><div id="fpiec"><div class="piec">1</div><div class="piec">2</div><div class="piec">3</div><div class="piec">4</div><div class="piec">5</div><div class="piec">6</div></div><br/><br/>
+
+							<h3>Przykład 6</h3><p>display: grid;<br/>gap: 20px 5px;<br/>grid-template-columns: auto auto auto auto;<br/>grid-template-rows: 150px;<br/>justify-content: end;</p><div id="gszesc"><div class="szesc">1</div><div class="szesc">2</div><div class="szesc">3</div><div class="szesc">4</div><div class="szesc">5</div><div class="szesc">6</div></div><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+			</body>
+	</html>

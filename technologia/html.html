@@ -1,0 +1,183 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/technologia/html"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia HTML"/>
+      		<meta property="og:description" content="Informacje o Znacznikach HTML"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Informacje o Znacznikach HTML</title>
+			<link rel="stylesheet" href="../css_nauka/nauka_html.css"/>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+			<script type="text/javascript" src="../skrypty_nauka/nauka.js" defer></script>
+		</head>
+			<body>
+				<div id="kontener">
+					<a href="../nauka"><div id="naglowek"><h1>Spis HTML, CSS, JS i Inne</h1></div></a>
+					
+					<div>
+						<a href="html"><div class="klik">HTML</div></a> <a href="css"><div class="klik">CSS</div></a> <a href="js"><div class="klik">JS</div></a> <a href="inne"><div class="klik">Inne</div></a>
+					</div>
+					
+					<div id="zawartosc">
+						<div id="menu">
+							<ul class="oczko"><p><b>Znaczniki Startowe</b></p>
+								<a href="#body"><li>Body</li></a>
+								<a href="#doctype"><li>Doctype</li></a>
+								<a href="#head"><li>Head</li></a>
+								<a href="#html"><li>Html</li></a>
+							</ul>
+							<ul class="oczko"><p><b>Znaczniki Head</b></p>
+								<a href="#link"><li>Link</li></a>
+								<a href="#meta"><li>Meta</li></a>
+								<a href="#script"><li>Script</li></a>
+								<a href="#title"><li>Title</li></a>
+							</ul>
+							<ul class="oczko"><p><b>Znaczniki Body</b></p>
+								<a href="#a"><li>A</li></a>
+								<a href="#abbr"><li>Abbr</li></a>
+								<a href="#address"><li>Address</li></a>
+								<a href="#article"><li>Article</li></a>
+								<a href="#aside"><li>Aside</li></a>
+								<a href="#audio"><li>Audio</li></a>
+								<a href="#b"><li>B</li></a>
+								<a href="#blockquote"><li>Blockquote</li></a>
+								<a href="#br"><li>Br</li></a>
+								<a href="#button"><li>Button</li></a>
+								<a href="#cite"><li>Cite</li></a>
+								<a href="#code"><li>Code</li></a>
+								<a href="#del"><li>Del</li></a>
+								<a href="#details"><li>Details</li></a>
+								<a href="#dfn"><li>Dfn</li></a>
+								<a href="#div"><li>Div</li></a>
+								<a href="#dl"><li>Dl</li></a>
+								<a href="#em"><li>Em</li></a>
+								<a href="#fieldset"><li>Fieldset</li></a>
+								<a href="#figure"><li>Figure</li></a>
+								<a href="#footer"><li>Footer</li></a>
+								<a href="#form"><li>Form</li></a>
+								<a href="#h"><li>H1-6</li></a>
+								<a href="#header"><li>Header</li></a>
+								<a href="#hr"><li>Hr</li></a>
+								<a href="#i"><li>I</li></a>
+								<a href="#iframe"><li>Iframe</li></a>
+								<a href="#img"><li>Img</li></a>
+								<a href="#ins"><li>Ins</li></a>
+								<a href="#kbd"><li>Kbd</li></a>
+								<a href="#komentarz"><li>Komentarz</li></a>
+								<a href="#main"><li>Main</li></a>
+								<a href="#mark"><li>Mark</li></a>
+								<a href="#marquee"><li>Marquee</li></a>
+								<a href="#nav"><li>Nav</li></a>
+								<a href="#noscript"><li>Noscript</li></a>
+								<a href="#object"><li>Object</li></a>
+								<a href="#ol"><li>Ol</li></a>
+								<a href="#p"><li>P</li></a>
+								<a href="#picture"><li>Picture</li></a>
+								<a href="#pre"><li>Pre</li></a>
+								<a href="#q"><li>Q</li></a>
+								<a href="#s"><li>S</li></a>
+								<a href="#section"><li>Section</li></a>
+								<a href="#span"><li>Span</li></a>
+								<a href="#strong"><li>Strong</li></a>
+								<a href="#sub"><li>Sub</li></a>
+								<a href="#sup"><li>Sup</li></a>
+								<a href="#table"><li>Table</li></a>
+								<a href="#u"><li>U</li></a>
+								<a href="#ul"><li>Ul</li></a>
+								<a href="#video"><li>Video</li></a>
+								<a href="#znaki-specjalne"><li>Znaki specjalne</li></a>
+							</ul>
+						</div>
+
+						<div id="opis">
+							<h2>Spis Znaczników HTML</h2>
+
+							<h3><i>Znaczniki Startowe</i></h3>
+							<section id="body"><b>Znacznik Body</b></section><i>Ciało strony w pliku HTML.<br/>Jak napisać?<p class="pokaz">&lt;body&gt;Zawartość&lt;/body&gt;</p></i>
+							<section id="doctype"><b>Znacznik Doctype</b></section><i>Informacja dla przeglądarki, że dokument jest w standardzie HTML5.<br/>Jak napisać?<p class="pokaz">&lt;!doctype html&gt;</p></i>
+							<section id="head"><b>Znacznik Head</b></section><i>Głowa strony w pliku HTML.<br/>Jak napisać?<p class="pokaz">&lt;head&gt;Zawartość&lt;/head&gt;</p></i>
+							<section id="html"><b>Znacznik Html</b></section><i>Szkielet strony w pliku HTML.<br/>Jak napisać?<p class="pokaz">&lt;html lang=&quot;pl&quot;&gt;Zawartość&lt;/html&gt;</p></i>
+
+							<h3><i>Znaczniki Head</i></h3>
+							<section id="link"><b>Znacznik Link</b></section><i>Relacja pliku HTML z plikami CSS lub ikonką.<br/>Jak napisać?<p class="pokaz">&lt;link rel=&quot;stylesheet&quot; href=&quot;plik.css&quot;/&gt;<br/><br/>&lt;link rel=&quot;stylesheet&quot; media=&quot;(width &lt;= 640px)&quot; href=&quot;mobile.css&quot;/&gt;<br/><br/>&lt;link rel=&quot;shortcut icon&quot; href=&quot;favicon.ico&quot;/&gt;</p></i>
+							<section id="meta"><b>Znacznik Meta</b></section><i>Znaczniki zawierające informacje o stronie dla robotów wyszukujących.<br/>Jak napisać?<p class="pokaz">&lt;meta charset=&quot;UTF-8&quot;/&gt;<br/><br/>&lt;meta name=&quot;description&quot; content=&quot;Opis strony&quot;/&gt;<br/><br/>&lt;meta name=&quot;author&quot; content=&quot;Autor&quot;/&gt;<br/><br/>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;/&gt;<br/><br/>&lt;meta name=&quot;robots&quot; content=&quot;index, follow&quot;/&gt;</p></i>
+							<section id="script"><b>Znacznik Script</b></section><i>Znacznik zawierający skrypt/skrypty lub odnośnik do zewnętrznego pliku ze skryptem.<br/>Jak napisać?<p class="pokaz">&lt;script type=&quot;text/javascript&quot; src=&quot;plik.js&quot;&gt;&lt;/script&gt;<br/>Dodatkowe właściwości async, defer.</p></i>
+							<section id="title"><b>Znacznik Title</b></section><i>Znacznik zawierający tytuł strony.<br/>Jak napisać?<p class="pokaz">&lt;title&gt;Tytuł&lt;/title&gt;</p></i>
+
+							<h3><i>Znaczniki Body</i></h3>
+							<section id="a"><b>Znacznik A</b></section><i>Odsyłacz do strony, poczty, pobierania, innej części strony, telefonu lub skryptu.<br/>Przykłady - <a href="../nauka">Odsyłacz do strony</a>, <a href="mailto:przemo.ppk@gmail.com">Odsyłacz pocztowy</a>, <a href="../obrazki_nauka/wojownik.webp" download>Pobranie obrazka</a>, <a href="#body">Odesłanie do innej części strony</a>, <a href="tel:+48790324165">Odesłanie do telefonu</a>, <a href="javascript:alert('Przykład');">Odesłanie do skryptu</a><br/>Jak napisać?<p class="pokaz">&lt;a href=&quot;strona internetowa&quot;&gt;Strona&lt;/a&gt;<br/><br/>&lt;a href=&quot;mailto: adres mailowy&quot;&gt;Email&lt;/a&gt;<br/><br/>&lt;a href=&quot;plik.jpg&quot; download&gt;Pobieranie&lt;/a&gt;<br/><br/>&lt;a href=&quot;#odsyłam&quot;&gt;Inna część strony&lt;/a&gt;<br/><br/>&lt;a href=&quot;tel:+48425324176&quot;&gt;Telefon&lt;/a&gt;<br/><br/>&lt;a href=&quot;javascript:alert(&apos;Przykład&apos;);&quot;&gt;Skrypt&lt;/a&gt;<br/>Dodatkowa właściwość target.</p></i>
+							<section id="abbr"><b>Znacznik Abbr</b></section><i>Znacznik oznaczający skrót danego słowa.<br/>Przykład - <abbr title="Profesor">Prof.</abbr><br/>Jak napisać?<p class="pokaz">&lt;abbr title=&quot;Profesor&quot;&gt;Prof.&lt;/abbr&gt;</p></i>
+							<section id="address"><b>Znacznik Address</b></section><i>Znacznik dostarczający opcji kontaktowych.<br/>Przykład<address>Ul. Krzywa 5</address><br/>Jak napisać?<p class="pokaz">&lt;address&gt;Ul. Krzywa 5&lt;/address&gt;</p></i>
+							<section id="article"><b>Znacznik Article</b></section><i>Artykuł strony.<br/>Przykład<article>Artykuł</article><br/>Jak napisać?<p class="pokaz">&lt;article&gt;Artykuł&lt;/article&gt;</p></i>
+							<section id="aside"><b>Znacznik Aside</b></section><i>Znacznik oznaczający boczną zawartość strony.<br/>Przykład<aside>Boczna część</aside><br/>Jak napisać?<p class="pokaz">&lt;aside&gt;Boczna część&lt;/aside&gt;</p></i>
+							<section id="audio"><b>Znacznik Audio</b></section><i>Odtwarzacz formatu audio.<br/>Przykład<p><audio preload="metadata" controls><source src="../dzwiek_nauka/woda.mp3" type="audio/mp3"/></audio></p>Jak napisać?<p class="pokaz">&lt;audio controls&gt;&lt;source src=&quot;plik.mp3&quot; type=&quot;audio/mp3&quot;/&gt;&lt;/audio&gt;<br/>Dodatkowe właściwości autoplay, loop, muted, preload.</p></i>
+							<section id="b"><b>Znacznik B</b></section><i>Pogrubienie tekstu.<br/>Przykład - <b>Pogrubiony</b><br/>Jak napisać?<p class="pokaz">&lt;b&gt;Pogrubiony&lt;/b&gt;</p></i>
+							<section id="blockquote"><b>Znacznik Blockquote</b></section><i>Znacznik oznaczający treść cytowaną z określonego źródła.<br/>Przykład<blockquote>Cytuję coś</blockquote><br/>Jak napisać?<p class="pokaz">&lt;blockquote&gt;Cytuję coś&lt;/blockquote&gt;</p></i>
+							<section id="br"><b>Znacznik Br</b></section><i>Powoduje odstępy.<br/>Jak napisać?<p class="pokaz">&lt;br/&gt;</p></i>
+							<section id="button"><b>Znacznik Button</b></section><i>Tworzy przycisk.<br/>Przykład - <button>Przycisk</button><br/>Jak napisać?<p class="pokaz">&lt;button&gt;Przycisk&lt;/button&gt;</p></i>
+							<section id="cite"><b>Znacznik Cite</b></section><i>Zawiera odwołanie do treści określonej pracy (książki, utworu, wiersza itd.).<br/>Przykład - <cite>Iliada i Odyseja</cite><br/>Jak napisać?<p class="pokaz">&lt;cite&gt;Iliada i Odyseja&lt;/cite&gt;</p></i>
+							<section id="code"><b>Znacznik Code</b></section><i>Wyświetla dany tekst w postaci czcionki wyglądającej jak kod.<br/>Przykład - <code>x = 25</code><br/> Jak napisać?<p class="pokaz">&lt;code&gt;x = 25&lt;/code&gt;</p></i>
+							<section id="del"><b>Znacznik Del</b></section><i>Przekreśla tekst.<br/>Przykład - <del>Skreślone</del><br/>Jak napisać?<p class="pokaz">&lt;del&gt;Skreślone&lt;/del&gt;</p></i>
+							<section id="details"><b>Znacznik Details</b></section><i>Tworzy pojemnik, którego część jest ukryta, a część jest widoczna. Po kliknięciu na widoczną część otwiera się część ukryta.<br/>Przykład<details><summary>Widoczna zawartość</summary>Ukryta zawartość</details><br/>Jak napisać?<p class="pokaz">&lt;details&gt;<br/>&lt;summary&gt;Widoczna zawartość&lt;/summary&gt;Ukryta zawartość<br/>&lt;/details&gt;</p></i>
+							<section id="dfn"><b>Znacznik Dfn</b></section><i>Określenie definicji danego pojęcia.<br/>Przykład - <dfn>Definicja</dfn><br/>Jak napisać?<p class="pokaz">&lt;dfn&gt;Definicja&lt;/dfn&gt;</p></i>
+							<section id="div"><b>Znacznik Div</b></section><i>Pojemnik.<br/>Przykład<div style="border: 2px solid black;">Pojemnik</div><br/>Jak napisać?<p class="pokaz">&lt;div&gt;Pojemnik&lt;/div&gt;</p></i>
+							<section id="dl"><b>Znacznik Dl</b></section><i>Znacznik listy definicyjnej.<br/>Przykład<dl><dt>1</dt><dd>jeden</dd><dt>2</dt><dd>dwa</dd></dl><br/>Jak napisać?<p class="pokaz">&lt;dl&gt;<br/>&lt;dt&gt;1&lt;/dt&gt;<br/>&lt;dd&gt;jeden&lt;/dd&gt;<br/>&lt;dt&gt;2&lt;/dt&gt;<br/>&lt;dd&gt;dwa&lt;/dd&gt;<br/>&lt;/dl&gt;</p></i>
+							<section id="em"><b>Znacznik Em</b></section><i>Podkreślenie akcentu.<br/>Przykład - <em>Akcent</em><br/>Jak napisać?<p class="pokaz">&lt;em&gt;Akcent&lt;/em&gt;</p></i>
+							<section id="fieldset"><b>Znacznik Fieldset</b></section><i>Ramka z opisem.<br/>Przykład<fieldset>Opis tytułu<legend>Tytuł</legend></fieldset><br/>Jak napisać?<p class="pokaz">&lt;fieldset&gt;Opis tytułu<br/>&lt;legend&gt;Tytuł&lt;/legend&gt;<br/>&lt;/fieldset&gt;</p></i>
+							<section id="figure"><b>Znacznik Figure</b></section><i>Pozwala na zamieszczenie obrazka razem z określonym opisem.<br/>Przykład<figure><img src="../obrazki_nauka/wojownik.webp" width="200px" height="150px" loading="lazy" alt="tekst alternatywny"/><figcaption>Wojownik</figcaption></figure><br/>Jak napisać?<p class="pokaz">&lt;figure&gt;<br/>&lt;img src=&quot;plik.jpg&quot; alt=&quot;tekst alternatywny&quot;/&gt;<br/>&lt;figcaption&gt;Wojownik&lt;/figcaption&gt;<br/>&lt;/figure&gt;</p></i>
+							<section id="footer"><b>Znacznik Footer</b></section><i>Stopka strony.<br/>Przykład<footer>Stopka</footer><br/>Jak napisać?<p class="pokaz">&lt;footer&gt;Stopka&lt;/footer&gt;</p></i>
+							<section id="form"><b>Znacznik Form</b></section><i>Znacznik tworzący i przesyłający formularz.<br/>Przykłady<br/><form enctype="multipart/form-data" method="post" action="">Login - <input class="bialy" type="text" placeholder="Wpisz nick"/>, Dodatkowe właściwości autocomplete, maxlength, minlength, pattern, placeholder.<br/>Szukaj - <input class="bialy" type="search" placeholder="Wyszukaj nick"/>, Dodatkowe właściwości autocomplete, maxlength, minlength, pattern, placeholder.<br/>Hasło - <input class="bialy" type="password" placeholder="Wpisz hasło"/>, Dodatkowe właściwości maxlength, minlength, pattern, placeholder.<br/>Liczby - <input class="bialy" type="number" placeholder="3"/>, Dodatkowe właściwości max, min, placeholder, step, value.<br/>Pole akceptacji - <input type="checkbox"/>, Dodatkowa właściwość checked.<br/>Pole wyboru - <input type="radio" name="plec" value="m"/>Mężczyzna<input type="radio" name="plec" value="k"/>Kobieta, Dodatkowa właściwość checked.<br/>Wybór postaci - <select class="bialy" id="postacie"><optgroup label="Postacie"><option value="a">Alicja</option><option value="k">Karolina</option><option value="n">Natalia</option></optgroup></select>, Dodatkowa właściwość selected.<br/>Głośność - <input type="range" min="1" max="100"/>, Dodatkowe właściwości max, min, step.<br/>Skomentuj - <textarea class="bialy"></textarea>, Dodatkowe właściwości cols, maxlength, minlength, placeholder, rows, spellcheck.<br/>Przycisk - <input type="submit" value="Kliknij, a Cię przeniosę"/><br/>Przycisk 2 - <input type="button" value="Kliknij, a nic nie zrobię"/><br/>Przycisk 3 (obrazek) - <input type="image" src="../obrazki_nauka/obrazek_test.webp" alt="Przycisk wysyłania"/><br/>Postęp - <progress value="30" max="100"></progress><br/>Wysyłanie - <input class="bialy" type="email"/>, Dodatkowe właściwości autocomplete, maxlength, minlength, pattern, placeholder.<br/>Wybór koloru - <input type="color"/><br/>Wybór daty i czasu - <input class="bialy" type="time"/> <input class="bialy" type="date"/><br/>Wpisz ulubiony kolor - <input class="bialy" type="text" list="kolor"/><datalist id="kolor"><option value="czerwony"/><option value="zielony"/><option value="szary"/><option value="pomarańczowy"/><option value="żółty"/><option value="biały"/><option value="czarny"/><option value="niebieski"/><option value="brązowy"/><option value="srebrny"/><option value="złoty"/><option value="granatowy"/></datalist>, Dodatkowa właściwość placeholder.<br/>Telefon - <input class="bialy" type="tel" pattern=".{9}"/>, Dodatkowe właściwości autocomplete, maxlength, minlength, pattern, placeholder.<br/>Przycisk resetu - <input type="reset" value="Resetuj"/><br/>Załączenie pliku - <input type="file" name="plik"/>, Dodatkowe właściwości accept, size.<br/>Dodatkowe właściwości dla wszystkich autofocus, readonly, required.</form>Jak napisać?<p class="pokaz">&lt;form enctype=&quot;multipart/form-data&quot; method=&quot;post&quot; action=&quot;plik.php&quot;&gt;<br/>&lt;input type=&quot;text&quot;/&gt;<br/><br/>&lt;input type=&quot;search&quot;/&gt;<br/><br/>&lt;input type=&quot;password&quot;/&gt;<br/><br/>&lt;input type=&quot;number&quot;/&gt;<br/><br/>&lt;input type=&quot;checkbox&quot;/&gt;<br/><br/>&lt;input type=&quot;radio&quot; name=&quot;plec&quot; value=&quot;m&quot;/&gt;<br/>&lt;input type=&quot;radio&quot; name=&quot;plec&quot; value=&quot;k&quot;/&gt;<br/><br/>&lt;select&gt;<br/>&lt;optgroup label=&quot;Postacie&quot;&gt;<br/>&lt;option value=&quot;a&quot;&gt;Alicja&lt;/option&gt;<br/>&lt;option value=&quot;k&quot;&gt;Karolina&lt;/option&gt;<br/>&lt;option value=&quot;n&quot;&gt;Natalia&lt;/option&gt;<br/>&lt;/optgroup&gt;<br/>&lt;/select&gt;<br/><br/>&lt;input type=&quot;range&quot;/&gt;<br/><br/>&lt;textarea&gt;&lt;/textarea&gt;<br/><br/>&lt;input type=&quot;submit&quot; value=&quot;Kliknij, a Cię przeniosę&quot;/&gt;<br/><br/>&lt;input type=&quot;button&quot; value=&quot;Kliknij, a nic nie zrobię&quot;/&gt;<br/><br/>&lt;input type=&quot;image&quot; src=&quot;plik.jpg&quot; alt=&quot;Przycisk wysyłania&quot;/&gt;<br/><br/>&lt;progress value=&quot;30&quot; max=&quot;100&quot;&gt;&lt;/progress&gt;<br/><br/>&lt;input type=&quot;email&quot;/&gt;<br/><br/>&lt;input type=&quot;color&quot;/&gt;<br/><br/>&lt;input type=&quot;time&quot;/&gt;&lt;input type=&quot;date&quot;/&gt;<br/><br/>&lt;input type=&quot;text&quot; list=&quot;kolor&quot;/&gt;<br/>&lt;datalist id=&quot;kolor&quot;&gt;<br/>&lt;option value=&quot;czerwony&quot;/&gt;<br/>&lt;option value=&quot;zielony&quot;/&gt;<br/>&lt;option value=&quot;szary&quot;/&gt;<br/>&lt;option value=&quot;pomarańczowy&quot;/&gt;<br/>&lt;option value=&quot;żółty&quot;/&gt;<br/>&lt;option value=&quot;biały&quot;/&gt;<br/>&lt;option value=&quot;czarny&quot;/&gt;<br/>&lt;option value=&quot;niebieski&quot;/&gt;<br/>&lt;option value=&quot;brązowy&quot;/&gt;<br/>&lt;option value=&quot;srebrny&quot;/&gt;<br/>&lt;option value=&quot;złoty&quot;/&gt;<br/>&lt;option value=&quot;granatowy&quot;/&gt;<br/>&lt;/datalist&gt;<br/><br/>&lt;input type=&quot;tel&quot; pattern=&quot;.{9}&quot;/&gt;<br/><br/>&lt;input type=&quot;reset&quot; value=&quot;Resetuj&quot;/&gt;<br/><br/>&lt;input type=&quot;file&quot; name=&quot;plik&quot;/&gt;<br/>&lt;/form&gt;</p></i>
+							<section id="h"><b>Znacznik H1-6</b></section><i>Znacznik nagłówkowy.<br/>Przykłady<h1>Nagłówek</h1><h2>Nagłówek</h2><h3>Nagłówek</h3><h4>Nagłówek</h4><h5>Nagłówek</h5><h6>Nagłówek</h6><br/>Jak napisać?<p class="pokaz">&lt;h1 - 6&gt;Nagłówek&lt;/h1 - 6&gt;</p></i>
+							<section id="header"><b>Znacznik Header</b></section><i>Znacznik oznaczający nagłówek strony.<br/>Przykład<header>To jest nagłówek</header><br/>Jak napisać?<p class="pokaz">&lt;header&gt;To jest nagłówek&lt;/header&gt;</p></i>
+							<section id="hr"><b>Znacznik Hr</b></section><i>Linia oddzielająca pola.<br/>Jak napisać?<p class="pokaz">&lt;hr/&gt;</p></i>
+							<section id="i"><b>Znacznik I</b></section><i>Pochylenie.<br/>Przykład - Pochylone<br/>Jak napisać?<p class="pokaz">&lt;i&gt;Pochylone&lt;/i&gt;</p></i>
+							<section id="iframe"><b>Znacznik Iframe</b></section><i>Ramka na obrazki/strony internetowe/pliki wideo.<br/>Przykład - <iframe src="../obrazki_nauka/wojownik.webp" loading="lazy"></iframe><br/>Jak napisać?<p class="pokaz">&lt;iframe src=&quot;plik.jpg&quot;&gt;&lt;/iframe&gt;</p></i>
+							<section id="img"><b>Znacznik Img</b></section><i>Znacznik zamieszczający obrazek na stronę.<br/>Przykład - <img src="../obrazki_nauka/wojownik.webp" width="200px" height="150px" loading="lazy" alt="tekst alternatywny"/><br/>Jak napisać?<p class="pokaz">&lt;img src=&quot;plik.jpg&quot; alt=&quot;tekst alternatywny&quot;/&gt;</p></i>
+							<section id="ins"><b>Znacznik Ins</b></section><i>Pokazuje zmiany w dokumencie poprzez czcionkę oraz podkreślenie.<br/>Przykład - <ins>Zmiana</ins><br/>Jak napisać?<p class="pokaz">&lt;ins&gt;Zmiana&lt;/ins&gt;</p></i>
+							<section id="kbd"><b>Znacznik Kbd</b></section><i>Wyświetla dany tekst w postaci czcionki wyglądającej jak tekst z klawiatury.<br/>Przykład - <kbd>Ctrl + F</kbd><br/>Jak napisać?<p class="pokaz">&lt;kbd&gt;Ctrl + F&lt;/kbd&gt;</p></i>
+							<section id="komentarz"><b>Znacznik Komentarz</b></section><i>Pozwala umieścić komentarz w środku kodu.<br/>Jak napisać?<p class="pokaz">&lt;!-- Komentarz --&gt;</p></i>
+							<section id="main"><b>Znacznik Main</b></section><i>Menu strony.<br/>Przykład<main>Menu</main><br/>Jak napisać?<p class="pokaz">&lt;main&gt;Menu&lt;/main&gt;</p></i>
+							<section id="mark"><b>Znacznik Mark</b></section><i>Uwydatnia ważny tekst za pomocą koloru i czcionki.<br/>Przykład - <mark>Ważne</mark><br/>Jak napisać?<p class="pokaz">&lt;mark&gt;Ważne&lt;/mark&gt;</p></i>
+							<section id="marquee"><b>Znacznik Marquee</b></section><i>Przesuwający się tekst.<br/>Przykład<marquee>Przesuwam się</marquee><br/>Jak napisać?<p class="pokaz">&lt;marquee&gt;Przesuwam się&lt;/marquee&gt;</p></i>
+							<section id="nav"><b>Znacznik Nav</b></section><i>Nawigacja strony.<br/>Przykład<nav>Środek strony</nav><br/>Jak napisać?<p class="pokaz">&lt;nav&gt;Środek strony&lt;/nav&gt;</p></i>
+							<section id="noscript"><b>Znacznik Noscript</b></section><i>Znacznik komunikujący brak działania skryptów w przeglądarce.<br/>Jak napisać?<p class="pokaz">&lt;noscript&gt;Skrypty nie działają&lt;/noscript&gt;</p></i>
+							<section id="object"><b>Znacznik Object</b></section><i>Ramka na dokumenty/obrazki/strony internetowe/pliki wideo.<br/>Przykład - <object data="../obrazki_nauka/wojownik.webp" type="image/webp" width="200px" height="150px"></object><br/>Jak napisać?<p class="pokaz">&lt;object data=&quot;plik.jpg&quot; type=&quot;image/jpeg&quot;&gt;&lt;/object&gt;</p></i>
+							<section id="ol"><b>Znacznik Ol</b></section><i>Lista numerowana.<br/>Przykład<ol><li>Śniadanie</li><li>Obiad</li><li>Kolacja</li></ol>Jak napisać?<p class="pokaz">&lt;ol&gt;<br/>&lt;li&gt;Śniadanie&lt;/li&gt;<br/>&lt;li&gt;Obiad&lt;/li&gt;<br/>&lt;li&gt;Kolacja&lt;/li&gt;<br/>&lt;/ol&gt;<br/>Dodatkowe właściwości reversed, start.</p></i>
+							<section id="p"><b>Znacznik P</b></section><i>Akapit.<br/>Przykład<p>Tekst po akapicie</p><br/>Jak napisać?<p class="pokaz">&lt;p&gt;Tekst po akapicie&lt;/p&gt;</p></i>
+							<section id="picture"><b>Znacznik Picture</b></section><i>Pozwala na wyświetlanie obrazka/obrazków dla określonej szerokości strony.<br/>Przykład - <picture><source srcset="../obrazki_nauka/wojownik.webp" media="(width < 700px)" width="200px" height="150px"/><img src="../obrazki_nauka/obrazek_test.webp" width="50px" height="50px" loading="lazy" alt="tekst alternatywny"/></picture><br/>Jak napisać?<p class="pokaz">&lt;picture&gt;<br/>&lt;source srcset=&quot;plik2.png&quot; media=&quot;(width &lt; 700px)&quot;/&gt;<br/>&lt;img src=&quot;plik.jpg&quot; alt=&quot;tekst alternatywny&quot;/&gt;<br/>&lt;/picture&gt;</p></i>
+							<section id="pre"><b>Znacznik Pre</b></section><i>Wyświetla tekst z oryginalnym formatowaniem - takim jaki znajduje się bezpośrednio w pliku.<br/>Przykład<pre>Ory Gi Nalny Tekst</pre><br/>Jak napisać?<p class="pokaz">&lt;pre&gt;Ory Gi Nalny Tekst&lt;/pre&gt;</p></i>
+							<section id="q"><b>Znacznik Q</b></section><i>Cytat.<br/>Przykład - <q>Tylko martwi ujrzeli koniec wojny.</q><br/>Jak napisać?<p class="pokaz">&lt;q&gt;Tylko martwi ujrzeli koniec wojny.&lt;/q&gt;</p></i>
+							<section id="s"><b>Znacznik S</b></section><i>Tekst skreślony.<br/>Przykład - <s>Skreślony</s><br/>Jak napisać?<p class="pokaz">&lt;s&gt;Skreślony&lt;/s&gt;</p></i>
+							<section id="section"><b>Znacznik Section</b></section><i>Oznacza sekcję strony.<br/>Przykład<section>Sekcja znaczników</section><br/>Jak napisać?<p class="pokaz">&lt;section&gt;Sekcja znaczników&lt;/section&gt;</p></i>
+							<section id="span"><b>Znacznik Span</b></section><i>Tworzy uniwersalny zakres liniowy.<br/>Przykład - <span>Zakres liniowy</span><br/>Jak napisać?<p class="pokaz">&lt;span&gt;Zakres liniowy&lt;/span&gt;</p></i>
+							<section id="strong"><b>Znacznik Strong</b></section><i>Znacznik o silnym znaczeniu.<br/>Przykład - <strong>SILNE znaczenie</strong><br/>Jak napisać?<p class="pokaz">&lt;strong&gt;SILNE znaczenie&lt;/strong&gt;</p></i>
+							<section id="sub"><b>Znacznik Sub</b></section><i>Ustawia indeks dolny.<br/>Przykład - <sub>Na dole</sub><br/>Jak napisać?<p class="pokaz">&lt;sub&gt;Na dole&lt;/sub&gt;</p></i>
+							<section id="sup"><b>Znacznik Sup</b></section><i>Ustawia indeks górny.<br/>Przykład - <sup>Na górze</sup><br/>Jak napisać?<p class="pokaz">&lt;sup&gt;Na górze&lt;/sup&gt;</p></i>
+							<section id="table"><b>Znacznik Table</b></section><i>Znacznik tworzący tabelkę.<br/>Przykład<table border="2" style="margin: auto;"><caption>Nagłówek tabelki</caption><thead><tr><th>Jeden</th><th>Dwa</th><th>Trzy</th></tr></thead><tbody><tr><td>Zawartość#1</td><td>Zawartość#2</td><td>Zawartość#3</td></tr></tbody><tfoot><tr><td>Zawartość#4</td><td>Zawartość#5</td><td>Zawartość#6</td></tr></tfoot></table><br/>Jak napisać?<p class="pokaz">&lt;table&gt;<br/>&lt;caption&gt;Nagłówek tabelki&lt;/caption&gt;<br/>&lt;thead&gt;<br/>&lt;tr&gt;<br/>&lt;th&gt;Jeden&lt;/th&gt;&lt;th&gt;Dwa&lt;/th&gt;&lt;th&gt;Trzy&lt;/th&gt;<br/>&lt;/tr&gt;<br/>&lt;/thead&gt;<br/>&lt;tbody&gt;<br/>&lt;tr&gt;<br/>&lt;td&gt;Zawartość#1&lt;/td&gt;&lt;td&gt;Zawartość#2&lt;/td&gt;&lt;td&gt;Zawartość#3&lt;/td&gt;<br/>&lt;/tr&gt;<br/>&lt;/tbody&gt;<br/>&lt;tfoot&gt;<br/>&lt;tr&gt;<br/>&lt;td&gt;Zawartość#4&lt;/td&gt;&lt;td&gt;Zawartość#5&lt;/td&gt;&lt;td&gt;Zawartość#6&lt;/td&gt;<br/>&lt;/tr&gt;<br/>&lt;/tfoot&gt;<br/>&lt;/table&gt;<br/>Dodatkowe właściwości border, cellpadding, cellspacing, colspan, rowspan.</p></i>
+							<section id="u"><b>Znacznik U</b></section><i>Podkreślenie tekstu.<br/>Przykład - <u>Podkreślenie</u><br/>Jak napisać?<p class="pokaz">&lt;u&gt;Podkreślenie&lt;/u&gt;</p></i>
+							<section id="ul"><b>Znacznik Ul</b></section><i>Lista nienumerowana.<br/>Przykład<ul><li>Woda</li><li>Ogień</li><li>Powietrze</li></ul>Jak napisać?<p class="pokaz">&lt;ul&gt;<br/>&lt;li&gt;Woda&lt;/li&gt;<br/>&lt;li&gt;Ogień&lt;/li&gt;<br/>&lt;li&gt;Powietrze&lt;/li&gt;<br/>&lt;/ul&gt;</p></i>
+							<section id="video"><b>Znacznik Video</b></section><i>Odtwarzacz formatu wideo.<br/>Przykład<p><video width="600px" height="400px" preload="metadata" controls><source src="../film_nauka/wodospad.mp4" type="video/mp4"/></video></p>Jak napisać?<p class="pokaz">&lt;video controls&gt;&lt;source src=&quot;plik.mp4&quot; type=&quot;video/mp4&quot;/&gt;&lt;/video&gt;<br/>Dodatkowe właściwości autoplay, loop, muted, poster, preload.</p></i>
+							<section id="znaki-specjalne"><b>Znaki specjalne</b></section><i>Jak napisać?<p class="pokaz">Znak większości - &gt; czyli &<span>gt;</span><br/><br/>Znak mniejszości - &lt; czyli &<span>lt;</span><br/><br/>Spacja - &nbsp; czyli &<span>nbsp;</span><br/><br/>Cudzysłów - &quot; czyli &<span>quot;</span><br/><br/>Apostrof - &apos; czyli &<span>apos;</span><br/><br/>Ampersand - &amp; czyli &<span>amp;</span><br/><br/>Funt - &pound; czyli &<span>pound;</span><br/><br/>Euro - &euro; czyli &<span>euro;</span><br/><br/>Znak copyright - &copy; czyli &<span>copy;</span><br/><br/>Zarejestrowany znak towarowy - &reg; czyli &<span>reg;</span><br/><br/>Ułamek - &frac14; czyli &<span>frac14;</span></p></i>
+
+							<input type="text" value="1" id="wielkosc" disabled/>
+						</div>
+					</div>
+
+					<div id="powrot">Powrót do góry</div>
+
+					<div id="odstep"></div>
+					
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+			</body>
+	</html>

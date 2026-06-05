@@ -1,0 +1,125 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/classname"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, ClassName"/>
+      		<meta property="og:description" content="Instrukcje JS, ClassName"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, ClassName</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#pokaz > span{
+					cursor: pointer;
+				}
+
+				.szary{
+					color: gray;
+				}
+
+				.fioletowy{
+					color: purple;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>ClassName</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1</h3>
+							<p>let zmienna = document.getElementsByTagName(&quot;span&quot;);<br/>zmienna[0].addEventListener(&quot;click&quot;,function(){<br/>this.className = &quot;szary&quot;;<br/>this.textContent = &quot;Dodałeś klasę szary!&quot;;});</p>
+							<span>Kliknij mnie, a dodam klasę szary.</span><br/><br/>
+
+							<h3>Przykład 2</h3>
+							<p>let zmienna2 = document.getElementsByClassName(&quot;klasa2&quot;);<br/>zmienna2[0].addEventListener(&quot;click&quot;,function(){<br/>this.textContent = &quot;Podmieniłeś klasę na fioletową!&quot;;<br/>this.className = &quot;fioletowy&quot;;});</p>
+							<span class="klasa2">Kliknij mnie, a podmienię klasę klasa2 na klasę fioletowy.</span><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let zmienna = document.getElementsByTagName("span");
+						zmienna[0].addEventListener("click",function(){
+							this.className = "szary";
+							this.textContent = "Dodałeś klasę szary!";
+							this.style.cursor = "default";
+						});
+						
+						let zmienna2 = document.getElementsByClassName("klasa2");
+						zmienna2[0].addEventListener("click",function(){
+							this.textContent = "Podmieniłeś klasę na fioletową!";
+							this.style.cursor = "default";
+							this.className = "fioletowy";
+						});
+					});
+				</script>
+			</body>
+	</html>

@@ -1,0 +1,135 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/dodanie-zdarzenia-na-1-wykonanie"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologie Inne, Dodanie Zdarzenia (Na 1 Wykonanie)"/>
+      		<meta property="og:description" content="Reszta, Dodanie Zdarzenia (Na 1 Wykonanie)"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Reszta, Dodanie Zdarzenia (Na 1 Wykonanie)</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+					
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#kliknij, #kliknij2{
+					font-size: 20px;
+					font-style: italic;
+					cursor: pointer;
+				}
+
+				i{
+					font-size: 20px;
+				}
+						
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>Dodanie Zdarzenia (Na 1 Wykonanie)</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1</h3>
+							<p>$(&quot;#kliknij&quot;).one(&quot;click&quot;,()=&gt;{alert(&quot;Mam dodane zdarzenie onclick na 1 wykonanie!&quot;);});</p>
+							<span id="kliknij">Kliknij mnie, aby zobaczyć dodanie zdarzenia onclick na 1 wykonanie w JQuery.</span><br/><br/>
+
+							<h3>Przykład 2</h3>
+							<p>$(&quot;#najedz&quot;).one(&quot;mouseenter&quot;,()=&gt;{alert(&quot;Mam dodane zdarzenie onmouseenter na 1 wykonanie!&quot;);});</p>
+							<i id="najedz">Najedź na mnie, aby zobaczyć dodanie zdarzenia onmouseenter na 1 wykonanie w JQuery.</i><br/><br/>
+
+							<h3>Przykład 3</h3>
+							<p>let decyzja = 0;<br/>$(&quot;#kliknij2&quot;).one(&quot;click contextmenu&quot;,function(){<br/>decyzja++;<br/>if(decyzja == 1){<br/>alert(&quot;Mam dodane zdarzenia onclick, oncontextmenu na 1 wykonanie! Właśnie zostało wykonane jedno z tych zdarzeń, ale pozostało jeszcze jedno!&quot;);<br/>$(this).text(&quot;Jedno z kliknięć zostało wykonane, możesz kliknąć mnie jeszcze raz, aby zobaczyć 2 zdarzenie!&quot;);<br/>}else if(decyzja == 2){<br/>alert(&quot;Właśnie wykonało się drugie z dwóch dodanych zdarzeń!&quot;);<br/>$(this).text(&quot;Oba kliknięcia zostały wykonane!&quot;);}});</p>
+							<span id="kliknij2">Kliknij mnie prawym lub lewym przyciskiem myszy, aby zobaczyć dodanie zdarzeń onclick, oncontextmenu na 1 wykonanie w JQuery.</span><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script src="../skrypty_nauka/jquery.js"></script>
+				<script>
+					$(document).ready(()=>{
+						let decyzja = 0;
+						$("#kliknij").one("click",function(){
+							alert("Mam dodane zdarzenie onclick na 1 wykonanie!");
+							$(this).css("cursor","default").text("Kliknięcie wykonane!");
+						});
+						$("#najedz").one("mouseenter",function(){
+							alert("Mam dodane zdarzenie onmouseenter na 1 wykonanie!");
+							$(this).text("Najechanie wykonane!");
+						});
+						$("#kliknij2").one("click contextmenu",function(){
+							event.preventDefault();
+							decyzja++;
+							if(decyzja == 1){
+								alert("Mam dodane zdarzenia onclick, oncontextmenu na 1 wykonanie! Właśnie zostało wykonane jedno z tych zdarzeń, ale pozostało jeszcze jedno!");
+								$(this).text("Jedno z kliknięć zostało wykonane, możesz kliknąć mnie jeszcze raz, aby zobaczyć 2 zdarzenie!");
+							}else if(decyzja == 2){
+								alert("Właśnie wykonało się drugie z dwóch dodanych zdarzeń!");
+								$(this).text("Oba kliknięcia zostały wykonane!").css("cursor","default");
+							}
+						});
+					});
+				</script>
+			</body>
+	</html>

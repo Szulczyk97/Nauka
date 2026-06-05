@@ -1,0 +1,148 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/pobieranieelementu"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, GetElementById, GetElementsByClassName, GetElementsByName i GetElementsByTagName"/>
+      		<meta property="og:description" content="Instrukcje JS, GetElementById, GetElementsByClassName, GetElementsByName i GetElementsByTagName"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, GetElementById, GetElementsByClassName, GetElementsByName i GetElementsByTagName</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#kliknij, .kliknij2, p[name="kliknij3"], #plus{
+					cursor: pointer;
+					font-family: new times roman;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>GetElementById, GetElementsByClassName, GetElementsByName i GetElementsByTagName</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1 (GetElementById)</h3>
+							<p>let zmienna = document.getElementById(&quot;kliknij&quot;);<br/>zmienna.addEventListener(&quot;click&quot;,identyfikator);<br/>function identyfikator(){<br/>zmienna.after(&quot;Tak się pobiera elementy za pomocą id!&quot;);}</p>
+							<p id="kliknij">Kliknij mnie, aby zobaczyć jak działa pobieranie elementu za pomocą id.</p><br/>
+
+							<h3>Przykład 2 (GetElementsByClassName)</h3>
+							<p>let zmienna2 = document.getElementsByClassName(&quot;kliknij2&quot;);<br/>zmienna2[0].addEventListener(&quot;click&quot;,klasa);<br/>function klasa(){<br/>zmienna2[0].after(&quot;Tak się pobiera elementy za pomocą klasy!&quot;);}</p>
+							<p class="kliknij2">Kliknij mnie, aby zobaczyć jak działa pobieranie elementu za pomocą klasy.</p><br/>
+
+							<h3>Przykład 3 (GetElementsByName)</h3>
+							<p>let zmienna3 = document.getElementsByName(&quot;kliknij3&quot;);<br/>zmienna3[0].addEventListener(&quot;click&quot;,nazwa);<br/>function nazwa(){<br/>zmienna3[0].after(&quot;Tak się pobiera elementy za pomocą nazwy!&quot;);}</p>
+							<p name="kliknij3">Kliknij mnie, aby zobaczyć jak działa pobieranie elementu za pomocą nazwy.</p><br/>
+
+							<h3>Przykład 4 (GetElementsByTagName)</h3>
+							<p>let zmienna4 = document.getElementsByTagName(&quot;p&quot;);<br/>zmienna4[7].addEventListener(&quot;click&quot;,nazwa_tagu);<br/>function nazwa_tagu(){<br/>zmienna4[7].after(&quot;Tak się pobiera elementy za pomocą nazwy tagu!&quot;);}</p>
+							<p id="plus">Kliknij mnie, aby zobaczyć jak działa pobieranie elementu za pomocą nazwy tagu.</p><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let zmienna = document.getElementById("kliknij");
+						zmienna.addEventListener("click",identyfikator);
+						function identyfikator(){
+							zmienna.after("Tak się pobiera elementy za pomocą id!");
+							zmienna.textContent = "Kliknięcie wykonane!";
+							zmienna.style.cursor = "default";
+							zmienna.removeEventListener("click",identyfikator);
+						}
+						
+						let zmienna2 = document.getElementsByClassName("kliknij2");
+						zmienna2[0].addEventListener("click",klasa);
+						function klasa(){
+							zmienna2[0].after("Tak się pobiera elementy za pomocą klasy!");
+							zmienna2[0].textContent = "Kliknięcie wykonane!";
+							zmienna2[0].style.cursor = "default";
+							zmienna2[0].removeEventListener("click",klasa);
+						}
+						
+						let zmienna3 = document.getElementsByName("kliknij3");
+						zmienna3[0].addEventListener("click",nazwa);
+						function nazwa(){
+							zmienna3[0].after("Tak się pobiera elementy za pomocą nazwy!");
+							zmienna3[0].textContent = "Kliknięcie wykonane!";
+							zmienna3[0].style.cursor = "default";
+							zmienna3[0].removeEventListener("click",nazwa);
+						}
+						
+						let zmienna4 = document.getElementsByTagName("p");
+						zmienna4[7].addEventListener("click",nazwa_tagu);
+						function nazwa_tagu(){
+							zmienna4[7].after("Tak się pobiera elementy za pomocą nazwy znacznika!");
+							zmienna4[7].textContent = "Kliknięcie wykonane!";
+							zmienna4[7].style.cursor = "default";
+							zmienna4[7].removeEventListener("click",nazwa_tagu);
+						}
+					});
+				</script>
+			</body>
+	</html>

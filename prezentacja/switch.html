@@ -1,0 +1,127 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/switch"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, Switch"/>
+      		<meta property="og:description" content="Instrukcje JS, Switch"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, Switch</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#pokaz > span{
+					cursor: pointer;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>Switch</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1</h3>
+							<p>let zmienna = document.getElementById(&quot;kliknij&quot;);<br/>zmienna.addEventListener(&quot;click&quot;,()=&gt;{<br/>let decyduj = 3;<br/>switch(decyduj){<br/>case 1: alert(&quot;Wybór numeru 1!&quot;); break;<br/>case 2: alert(&quot;Wybór numeru 2!&quot;); break;<br/>case 3: alert(&quot;Wybór numeru 3!&quot;); break;<br/>case 4: alert(&quot;Wybór numeru 4!&quot;); break;<br/>default: alert(&quot;Inny wybór numeru!&quot;);}});</p>
+							<span id="kliknij">Kliknij mnie, aby zobaczyć działanie pętli switch dla wyboru liczbowego.</span><br/><br/>
+
+							<h3>Przykład 2</h3>
+							<p>let zmienna2 = document.getElementById(&quot;kliknij2&quot;);<br/>zmienna2.addEventListener(&quot;click&quot;,()=&gt;{<br/>let decyduj2 = &quot;zima&quot;;<br/>switch(decyduj2){<br/>case &quot;wiosna&quot;: alert(&quot;Wybór wiosny!&quot;); break;<br/>case &quot;lato&quot;: alert(&quot;Wybór lata!&quot;); break;<br/>case &quot;jesień&quot;: alert(&quot;Wybór jesieni!&quot;); break;<br/>case &quot;zima&quot;: alert(&quot;Wybór zimy!&quot;); break;<br/>default: alert(&quot;Inny wybór pory roku!&quot;);}});</p>
+							<span id="kliknij2">Kliknij mnie, aby zobaczyć działanie pętli switch dla wyboru znakowego.</span><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let zmienna = document.getElementById("kliknij");
+						zmienna.addEventListener("click",()=>{
+							let decyduj = 3;
+							switch(decyduj){
+								case 1: alert("Wybór numeru 1!"); break;
+								case 2: alert("Wybór numeru 2!"); break;
+								case 3: alert("Wybór numeru 3!"); break;
+								case 4: alert("Wybór numeru 4!"); break;
+								default: alert("Inny wybór numeru!");
+							}
+						});
+						
+						let zmienna2 = document.getElementById("kliknij2");
+						zmienna2.addEventListener("click",()=>{
+							let decyduj2 = "zima";
+							switch(decyduj2){
+								case "wiosna": alert("Wybór wiosny!"); break;
+								case "lato": alert("Wybór lata!"); break;
+								case "jesień": alert("Wybór jesieni!"); break;
+								case "zima": alert("Wybór zimy!"); break;
+								default: alert("Inny wybór pory roku!");
+							}
+						});
+					});
+				</script>
+			</body>
+	</html>

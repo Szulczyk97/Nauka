@@ -1,0 +1,122 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/consolelog"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, Console.Log"/>
+      		<meta property="og:description" content="Instrukcje JS, Console.Log"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, Console.Log</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#pokaz > span{
+					cursor: pointer;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>Console.Log</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1</h3>
+							<p>let zmienna = document.getElementById(&quot;kliknij&quot;);<br/>zmienna.addEventListener(&quot;click&quot;,napisz_w_konsoli);<br/>function napisz_w_konsoli(){console.log(&quot;To jest nowy tekst w konsoli!&quot;);}</p>
+							<span id="kliknij">Kliknij mnie, a napiszę nowy tekst w konsoli przeglądarki.</span><br/><br/>
+
+							<h3>Przykład 2</h3>
+							<p>let zmienna2 = document.getElementById(&quot;kliknij2&quot;);<br/>zmienna2.addEventListener(&quot;click&quot;,napisz_w_konsoli2);<br/>function napisz_w_konsoli2(){let dodaj = &quot;Zmienna Z&quot;;<br/>console.log(&quot;To jest nowy tekst w konsoli ze zmienną: &quot;+dodaj+&quot;!&quot;);}</p>
+							<span id="kliknij2">Kliknij mnie, a napiszę nowy tekst ze zmienną w konsoli przeglądarki.</span><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let zmienna = document.getElementById("kliknij");
+						zmienna.addEventListener("click",napisz_w_konsoli);
+						function napisz_w_konsoli(){
+							console.log("To jest nowy tekst w konsoli!");
+							zmienna.style.cursor = "default";
+							zmienna.textContent = "Tekst został napisany, aby zobaczyć rezultat kliknij prawym przyciskiem myszki, a następnie wybierz Zbadaj.";
+							zmienna.removeEventListener("click",napisz_w_konsoli);
+						}
+						
+						let zmienna2 = document.getElementById("kliknij2");
+						zmienna2.addEventListener("click",napisz_w_konsoli2);
+						function napisz_w_konsoli2(){
+							let dodaj = "Zmienna Z";
+							console.log("To jest nowy tekst w konsoli ze zmienną: "+dodaj+"!");
+							zmienna2.style.cursor = "default";
+							zmienna2.textContent = "Tekst ze zmienną został napisany, aby zobaczyć rezultat kliknij prawym przyciskiem myszki, a następnie wybierz Zbadaj.";
+							zmienna2.removeEventListener("click",napisz_w_konsoli2);
+						}
+					});
+				</script>
+			</body>
+	</html>

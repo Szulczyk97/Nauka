@@ -1,0 +1,138 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/classlist"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, ClassList"/>
+      		<meta property="og:description" content="Instrukcje JS, ClassList"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, ClassList</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#pokaz > span{
+					cursor: pointer;
+				}
+
+				.czerwony{
+					color: red;
+				}
+
+				.zielony{
+					color: green;
+				}
+
+				.brazowy{
+					color: brown;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>ClassList</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1 (Dodanie klasy)</h3>
+							<p>let zmienna = document.getElementsByClassName(&quot;klasa&quot;);<br/>zmienna[0].addEventListener(&quot;click&quot;,function(){<br/>this.classList.add(&quot;czerwony&quot;);<br/>this.textContent = &quot;Dodałeś klasę czerwony!&quot;;});</p>
+							<span class="klasa">Kliknij mnie, a dodam klasę czerwony.</span><br/><br/>
+
+							<h3>Przykład 2 (Usunięcie klasy)</h3>
+							<p>let zmienna2 = document.getElementsByClassName(&quot;klasa2&quot;);<br/>zmianna2[0].addEventListener(&quot;click&quot;,function(){<br/>this.classList.remove(&quot;zielony&quot;);<br/>this.textContent = &quot;Usunąłeś klasę zielony!&quot;;});</p>
+							<span class="klasa2 zielony">Kliknij mnie, a usunę klasę zielony.</span><br/><br/>
+
+							<h3>Przykład 3 (Przełączanie klas)</h3>
+							<p>let zmienna3 = document.getElementsByClassName(&quot;klasa3&quot;);<br/>zmienna3[0].addEventListener(&quot;click&quot;,function(){<br/>this.classList.toggle(&quot;brazowy&quot;);});</p>
+							<span class="klasa3">Klikając mnie, będziesz się przełączać między klasami klasa3 oraz brazowy.</span><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let zmienna = document.getElementsByClassName("klasa");
+						zmienna[0].addEventListener("click",function(){
+							this.classList.add("czerwony");
+							this.textContent = "Dodałeś klasę czerwony!";
+							this.style.cursor = "default";
+						});
+						
+						let zmienna2 = document.getElementsByClassName("klasa2");
+						zmienna2[0].addEventListener("click",function(){
+							this.classList.remove("zielony");
+							this.textContent = "Usunąłeś klasę zielony!";
+							this.style.cursor = "default";
+						});
+						
+						let zmienna3 = document.getElementsByClassName("klasa3");
+						zmienna3[0].addEventListener("click",function(){
+							this.classList.toggle("brazowy");
+						});
+					});
+				</script>
+			</body>
+	</html>

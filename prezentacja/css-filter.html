@@ -1,0 +1,159 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/filter"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia CSS, Filter"/>
+      		<meta property="og:description" content="Selektory CSS, Filter"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Selektory CSS, Filter</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#jeden, #dwa, #trzy, #cztery, #piec, #szesc, #siedem, #osiem, #dziewiec, #dziesiec{
+					width: 350px;
+					height: 250px;
+					margin: auto;
+					border: 10px double black;
+					background-image: url("../obrazki_nauka/wojownik.webp");
+					background-position: center;
+					background-repeat: no-repeat;
+					background-size: 100% 100%;
+				}
+
+				#jeden{
+					filter: grayscale(70%);
+				}
+
+				#dwa{
+					filter: sepia(50%);
+				}
+
+				#trzy{
+					filter: saturate(60%);
+				}
+
+				#cztery{
+					filter: hue-rotate(30%);
+				}
+
+				#piec{
+					filter: invert(20%);
+				}
+
+				#szesc{
+					filter: brightness(80%);
+				}
+
+				#siedem{
+					filter: contrast(90%);
+				}
+
+				#osiem{
+					filter: blur(50%);
+				}
+
+				#dziewiec{
+					filter: opacity(60%);
+				}
+
+				#dziesiec{
+					filter: drop-shadow(45%);
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>Filter</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1</h3><p>filter: grayscale(70%);</p><div id="jeden"></div><br/>
+
+							<h3>Przykład 2</h3><p>filter: sepia(50%);</p><div id="dwa"></div><br/>
+
+							<h3>Przykład 3</h3><p>filter: saturate(60%);</p><div id="trzy"></div><br/>
+
+							<h3>Przykład 4</h3><p>filter: hue-rotate(30%);</p><div id="cztery"></div><br/>
+
+							<h3>Przykład 5</h3><p>filter: invert(20%);</p><div id="piec"></div><br/>
+
+							<h3>Przykład 6</h3><p>filter: brightness(80%);</p><div id="szesc"></div><br/>
+
+							<h3>Przykład 7</h3><p>filter: contrast(90%);</p><div id="siedem"></div><br/>
+
+							<h3>Przykład 8</h3><p>filter: blur(50%);</p><div id="osiem"></div><br/>
+
+							<h3>Przykład 9</h3><p>filter: opacity(60%);</p><div id="dziewiec"></div><br/>
+
+							<h3>Przykład 10</h3><p>filter: drop-shadow(45%);</p><div id="dziesiec"></div><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+			</body>
+	</html>

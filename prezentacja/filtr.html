@@ -1,0 +1,107 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/filtr"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologie Inne, Filtr"/>
+      		<meta property="og:description" content="Reszta, Filtr"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Reszta, Filtr</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+					
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#kliknij{
+					font-size: 20px;
+					font-style: italic;
+					cursor: pointer;
+				}
+						
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1><span><i class="zmien">Filtr</i></span></h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3><i class="zmien">Przykład</i></h3>
+							<p>$(&quot;#kliknij&quot;).one(&quot;click&quot;,()=&gt;{$(&quot;i&quot;).filter(&quot;.zmien&quot;).css(&quot;color&quot;,&quot;navy&quot;);});</p>
+							<span id="kliknij">Kliknij mnie, aby przefiltrować stronę i znaleźć elementy posiadające klasę zmien, a następnie zmienić ich<br/>kolor na niebieski za pomocą JQuery.</span><br/><br/>
+						</div>
+					</div>
+					
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script src="../skrypty_nauka/jquery.js"></script>
+				<script>
+					$(document).ready(()=>{
+						$("#kliknij").one("click",function(){
+							$(this).html("Strona została przefiltrowana, a <i  class='zmien'>elementy</i> z klasą zmien, otrzymały niebieski kolor!").css("cursor","default");
+							$("i").filter(".zmien").css("color","navy");
+						});
+					});
+				</script>
+			</body>
+	</html>

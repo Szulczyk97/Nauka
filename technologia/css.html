@@ -1,0 +1,227 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/technologia/css"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia CSS"/>
+      		<meta property="og:description" content="Informacje o Selektorach CSS"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Informacje o Selektorach CSS</title>
+			<link rel="stylesheet" href="../css_nauka/nauka_css.css"/>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+			<script type="text/javascript" src="../skrypty_nauka/nauka.js" defer></script>
+		</head>
+			<body>
+				<div id="kontener">
+					<a href="../nauka"><div id="naglowek"><h1>Spis HTML, CSS, JS i Inne</h1></div></a>
+					
+					<div>
+						<a href="html"><div class="klik">HTML</div></a> <a href="css"><div class="klik">CSS</div></a> <a href="js"><div class="klik">JS</div></a> <a href="inne"><div class="klik">Inne</div></a>
+					</div>
+
+					<div id="zawartosc">
+						<div id="menu">
+							<ul class="oczko"><p><b>Selektory CSS</b></p>
+								<a href="#accent-color"><li>Accent-color</li></a>
+								<a href="#active"><li>Active</li></a>
+								<a href="#animation"><li>Animation</li></a>
+								<a href="#backdrop-filter"><li>Backdrop-filter</li></a>
+								<a href="#background-attachment"><li>Background-attachment</li></a>
+								<a href="#background-clip"><li>Background-clip</li></a>
+								<a href="#background-color"><li>Background-color</li></a>
+								<a href="#background-color-rgba"><li>Background-color rgba</li></a>
+								<a href="#background-conic-gradient"><li>Background conic-gradient</li></a>
+								<a href="#background-image"><li>Background-image</li></a>
+								<a href="#background-linear-gradient"><li>Background linear-gradient</li></a>
+								<a href="#background-origin"><li>Background-origin</li></a>
+								<a href="#background-position"><li>Background-position</li></a>
+								<a href="#background-radial-gradient"><li>Background radial-gradient</li></a>
+								<a href="#background-repeat"><li>Background-repeat</li></a>
+								<a href="#background-size"><li>Background-size</li></a>
+								<a href="#border"><li>Border</li></a>
+								<a href="#border-image"><li>Border-image</li></a>
+								<a href="#border-radius"><li>Border-radius</li></a>
+								<a href="#border-style"><li>Border-style</li></a>
+								<a href="#bottom"><li>Bottom</li></a>
+								<a href="#box-shadow"><li>Box-shadow</li></a>
+								<a href="#box-sizing"><li>Box-sizing</li></a>
+								<a href="#caret-color"><li>Caret-color</li></a>
+								<a href="#clear"><li>Clear</li></a>
+								<a href="#clip-path"><li>Clip-path</li></a>
+								<a href="#color"><li>Color</li></a>
+								<a href="#column-count"><li>Column-count</li></a>
+								<a href="#column-gap"><li>Column-gap</li></a>
+								<a href="#column-rule"><li>Column-rule</li></a>
+								<a href="#cursor"><li>Cursor</li></a>
+								<a href="#direction"><li>Direction</li></a>
+								<a href="#display"><li>Display</li></a>
+								<a href="#filter"><li>Filter</li></a>
+								<a href="#float"><li>Float</li></a>
+								<a href="#focus"><li>Focus</li></a>
+								<a href="#font-family"><li>Font-family</li></a>
+								<a href="#font-size"><li>Font-size</li></a>
+								<a href="#font-style"><li>Font-style</li></a>
+								<a href="#font-weight"><li>Font-weight</li></a>
+								<a href="#height"><li>Height</li></a>
+								<a href="#hover"><li>Hover</li></a>
+								<a href="#image-rendering"><li>Image-rendering</li></a>
+								<a href="#left"><li>Left</li></a>
+								<a href="#letter-spacing"><li>Letter-spacing</li></a>
+								<a href="#line-height"><li>Line-height</li></a>
+								<a href="#list-style-image"><li>List-style-image</li></a>
+								<a href="#list-style-position"><li>List-style-position</li></a>
+								<a href="#list-style-type"><li>List-style-type</li></a>
+								<a href="#margin"><li>Margin</li></a>
+								<a href="#object-fit"><li>Object-fit</li></a>
+								<a href="#object-position"><li>Object-position</li></a>
+								<a href="#opacity"><li>Opacity</li></a>
+								<a href="#outline"><li>Outline</li></a>
+								<a href="#outline-offset"><li>Outline-offset</li></a>
+								<a href="#overflow"><li>Overflow</li></a>
+								<a href="#padding"><li>Padding</li></a>
+								<a href="#position"><li>Position</li></a>
+								<a href="#resize"><li>Resize</li></a>
+								<a href="#right"><li>Right</li></a>
+								<a href="#scroll-behavior"><li>Scroll-behavior</li></a>
+								<a href="#text-align"><li>Text-align</li></a>
+								<a href="#text-decoration"><li>Text-decoration</li></a>
+								<a href="#text-indent"><li>Text-indent</li></a>
+								<a href="#text-shadow"><li>Text-shadow</li></a>
+								<a href="#text-transform"><li>Text-transform</li></a>
+								<a href="#top"><li>Top</li></a>
+								<a href="#transform"><li>Transform</li></a>
+								<a href="#transition"><li>Transition</li></a>
+								<a href="#user-select"><li>User-select</li></a>
+								<a href="#vertical-align"><li>Vertical-align</li></a>
+								<a href="#visibility"><li>Visibility</li></a>
+								<a href="#visited"><li>Visited</li></a>
+								<a href="#width"><li>Width</li></a>
+								<a href="#word-break"><li>Word-break</li></a>
+								<a href="#word-spacing"><li>Word-spacing</li></a>
+								<a href="#z-index"><li>Z-index</li></a>
+							</ul>
+							<ul class="oczko"><p><b>Sposoby wyboru</b></p>
+								<a href="#sposob1"><li>Wybór elementu</li></a>
+								<a href="#sposob2"><li>Wybór klasy</li></a>
+								<a href="#sposob3"><li>Wybór identyfikatora</li></a>
+								<a href="#sposob4"><li>Wybór wszystkich elementów</li></a>
+								<a href="#sposob5"><li>Wybór ważności elementu</li></a>
+								<a href="#sposob6"><li>Inne wybory</li></a>
+								<a href="#sposob7"><li>Wybór konkretnych pól</li></a>
+								<a href="#sposob8"><li>Wybór pseudo-selektorów</li></a>
+							</ul>
+						</div>
+
+						<div id="opis">
+							<h2>Spis Selektorów CSS</h2>
+
+							<h3><i>Selektory CSS</i></h3>
+							<section id="accent-color"><b>Selektor Accent-color</b></section><i>Pozwala na zmianę koloru określonych znaczników input.<br/>Przykład - <input type="checkbox" style="accent-color: red;" checked/><br/>Jak napisać?<p class="pokaz">accent-color: red;</p></i>
+							<section id="active"><b>Selektor Active</b></section><i>Aktywowany w momencie kliknięcia i przytrzymania określonego elementu przez użytkownika.<br/>Przykład - <a id="przyklad_active" href="../nauka" target="_blank">Kliknij mnie i przytrzymaj!</a><br/>Jak napisać?<p class="pokaz">a:active {color: green;}</p></i>
+							<section id="animation"><b>Selektor Animation</b></section><i>Określa i definiuje animacje oraz jej wszystkie opcje.<br/>Przykłady - <a href="../prezentacja/animation" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">animation: przyklad 5s ease 2s 3 normal;<br/>@keyframes przyklad{<br/>from<br/>{transform: translateX(0px);}<br/>to<br/>{transform: translateX(200px);}}</p></i>
+							<section id="backdrop-filter"><b>Selektor Backdrop-filter</b></section><i>Pozwala nałożyć filtr na obszar znajdujący się za danym elementem.<br/>Przykład - <a href="../prezentacja/backdrop-filter" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">backdrop-filter: blur(10px);</p></i>
+							<section id="background-attachment"><b>Selektor Background-attachment</b></section><i>Określa położenie i opcje tła dla danego elementu podczas przewijania strony przez użytkownika.<br/>Przykłady - <a href="../prezentacja/background-attachment" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">background-attachment: scroll;</p></i>
+							<section id="background-clip"><b>Selektor Background-clip</b></section><i>Określa sposób przycięcia tła (koloru) dla danego elementu.<br/>Przykłady - <a href="../prezentacja/background-clip" target="_blank">Tutaj</a><br/> Jak napisać?<p class="pokaz">background-clip: border-box;</p></i>
+							<section id="background-color"><b>Selektor Background-color</b></section><i>Określa kolor tła danego elementu.<br/>Przykłady - <a href="../prezentacja/background-color" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">background-color: red;</p></i>
+							<section id="background-color-rgba"><b>Selektor Background-color rgba</b></section><i>Określa kolor tła i przezroczystość danego elementu.<br/>Przykłady - <a href="../prezentacja/background-color-rgba" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">background-color: rgba(139, 18, 18, 0.6);</p></i>
+							<section id="background-conic-gradient"><b>Selektor Background conic-gradient</b></section><i>Ustawia gradient (obszarowy) dla określonego elementu.<br/>Przykłady - <a href="../prezentacja/background-conic-gradient" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">background: conic-gradient(white, yellow, blue, gray, black);</p></i>
+							<section id="background-image"><b>Selektor Background-image</b></section><i>Pozwala na ustawienie obrazka jako tła dla danego elementu.<br/>Przykład - <a href="../prezentacja/background-image" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">background-image: url(&quot;tapeta.jpg&quot;);</p></i>
+							<section id="background-linear-gradient"><b>Selektor Background linear-gradient</b></section><i>Ustawia gradient dla danego elementu.<br/>Przykłady - <a href="../prezentacja/background-linear-gradient" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">background: linear-gradient(to top right, red, blue);</p></i>
+							<section id="background-origin"><b>Selektor Background-origin</b></section><i>Określa sposób przycięcia tła (obrazka) dla danego elementu.<br/>Przykłady - <a href="../prezentacja/background-origin" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">background-origin: border-box;</p></i>
+							<section id="background-position"><b>Selektor Background-position</b></section><i>Określa pozycję tła (obrazka) dla określonego elementu.<br/>Przykłady - <a href="../prezentacja/background-position" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">background-position: right;</p></i>
+							<section id="background-radial-gradient"><b>Selektor Background radial-gradient</b></section><i>Ustawia gradient (owalny) dla danego elementu.<br/>Przykłady - <a href="../prezentacja/background-radial-gradient" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">background: radial-gradient(green 10%, red 35%, blue 65%);</p></i>
+							<section id="background-repeat"><b>Selektor Background-repeat</b></section><i>Określa powtarzanie się obrazka jako tła dla danego elementu.<br/>Przykłady - <a href="../prezentacja/background-repeat" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">background-repeat: no-repeat;</p></i>
+							<section id="background-size"><b>Selektor Background-size</b></section><i>Określa wielkość tła dla określonego elementu.<br/>Przykłady - <a href="../prezentacja/background-size" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">background-size: 200px;</p></i>
+							<section id="border"><b>Selektor Border</b></section><i>Określa obramowanie danego elementu.<br/>Przykład - <span style="border: 3px solid black;">Jestem w ramce!</span><br/>Jak napisać?<p class="pokaz">border: 3px solid black;</p></i>
+							<section id="border-image"><b>Selektor Border-image</b></section><i>Określa obramowanie danego elementu za pomocą określonego obrazka.<br/>Przykłady<br/><br/><span style="border: 10px solid transparent; border-image: url(../obrazki_nauka/obrazek_test.webp) 40 round;">Jestem w ramce z obrazka #1!</span><br/><br/><span style="border: 10px solid transparent; border-image: url(../obrazki_nauka/obrazek_test.webp) 20 stretch;">Jestem w ramce z obrazka #2!</span><br/><br/>Jak napisać?<p class="pokaz">border: 10px solid transparent;<br/>border-image: url(plik.jpg) 40 round;<br/><br/>border: 10px solid transparent;<br/>border-image: url(plik.jpg) 20 stretch;</p></i>
+							<section id="border-radius"><b>Selektor Border-radius</b></section><i>Określa zaokrąglenie obramowania danego elementu.<br/>Przykład - <span style="border: 3px solid black; border-radius: 10px;">Zaokrąglone obramowanie!</span><br/>Jak napisać?<p class="pokaz">border: 3px solid black;<br/>border-radius: 10px;</p></i>
+							<section id="border-style"><b>Selektor Border-style</b></section><i>Określa styl obramowania danego elementu.<br/>Przykłady<br/><br/><span style="border: 8px solid black;">Obramowanie #1</span><br/><br/><br/><span style="border: 8px double black;">Obramowanie #2</span><br/><br/><br/><span style="border: 8px dotted black;">Obramowanie #3</span><br/><br/><br/><span style="border: 8px dashed black;">Obramowanie #4</span><br/><br/><br/><span style="border: 8px ridge black;">Obramowanie #5</span><br/><br/><br/><span style="border: 8px groove black;">Obramowanie #6</span><br/><br/><br/><span style="border: 8px inset black;">Obramowanie #7</span><br/><br/><br/><span style="border: 8px outset black;">Obramowanie #8</span><br/><br/>Jak napisać?<p class="pokaz">border-style: solid;<br/><br/>border-style: double;<br/><br/>border-style: dotted;<br/><br/>border-style: dashed;<br/><br/>border-style: ridge;<br/><br/>border-style: groove;<br/><br/>border-style: inset;<br/><br/>border-style: outset;</p></i>
+							<section id="bottom"><b>Selektor Bottom</b></section><i>Określa wartość, na jaką ma się ustawić dany element od dolnej części strony przy określonym pozycjonowaniu.<br/>Przykład - <a href="../prezentacja/bottom" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">position: absolute;<br/>bottom: 400px;</p></i>
+							<section id="box-shadow"><b>Selektor Box-shadow</b></section><i>Określa efekty cieniowe danego pojemnika.<br/>Przykład<div style="box-shadow: 4px 4px 5px 4px red inset;">Mój pojemnik ma cieniowanie!</div><br/>Jak napisać?<p class="pokaz">box-shadow: 4px 4px 5px 4px red inset;</p></i>
+							<section id="box-sizing"><b>Selektor Box-sizing</b></section><i>Pozwala uwzględnić margines wewnętrzny i obramowanie do całkowitej wysokości i szerokości danego elementu.<br/>Przykład - <a href="../prezentacja/box-sizing" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">box-sizing: border-box;</p></i>
+							<section id="caret-color"><b>Selektor Caret-color</b></section><i>Określa kolor wskaźnika w polach input.<br/>Przykład - <input type="text" style="caret-color: magenta;"/><br/>Jak napisać?<p class="pokaz">caret-color: magenta;</p></i>
+							<section id="clear"><b>Selektor Clear</b></section><i>Określa, do jakiego momentu dany element ma być opływowy.<br/>Przykłady - <a href="../prezentacja/clear" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">clear: left;</p></i>
+							<section id="clip-path"><b>Selektor Clip-path</b></section><i>Określa kształt, do jakiego może zostać przycięty obszar danego elementu.<br/>Przykłady - <a href="../prezentacja/clip-path" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">clip-path: inset(15px 40px 50px 20px);</p></i>
+							<section id="color"><b>Selektor Color</b></section><i>Określa kolor tekstu danego elementu.<br/>Przykład - <span style="color: brown;">Jestem koloru brązowego!</span><br/>Jak napisać?<p class="pokaz">color: brown;</p></i>
+							<section id="column-count"><b>Selektor Column-count</b></section><i>Określa podział i ilość kolumn dla danego elementu.<br/>Przykłady - <a href="../prezentacja/column-count" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">column-count: 4;</p></i>
+							<section id="column-gap"><b>Selektor Column-gap</b></section><i>Określa szerokość między kolumnami dla danego elementu.<br/>Przykłady - <a href="../prezentacja/column-gap" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">column-gap: 5px;</p></i>
+							<section id="column-rule"><b>Selektor Column-rule</b></section><i>Określa wygląd linii oddzielającej kolumny danego elementu.<br/>Przykłady - <a href="../prezentacja/column-rule" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">column-rule: 3px solid black;</p></i>
+							<section id="cursor"><b>Selektor Cursor</b></section><i>Określa wygląd kursora.<br/>Przykłady i Napisanie<br/><br/><span style="cursor: all-scroll;">Najedź na mnie</span> - <i class="pokaz">cursor: all-scroll;</i><br/><br/><span style="cursor: auto;">Najedź na mnie</span> - <i class="pokaz">cursor: auto;</i><br/><br/><span style="cursor: cell;">Najedź na mnie</span> - <i class="pokaz">cursor: cell;</i><br/><br/><span style="cursor: col-resize;">Najedź na mnie</span> - <i class="pokaz">cursor: col-resize;</i><br/><br/><span style="cursor: crosshair;">Najedź na mnie</span> - <i class="pokaz">cursor: crosshair;</i><br/><br/><span style="cursor: default;">Najedź na mnie</span> - <i class="pokaz">cursor: default;</i><br/><br/><span style="cursor: grab;">Najedź na mnie</span> - <i class="pokaz">cursor: grab;</i><br/><br/><span style="cursor: grabbing;">Najedź na mnie</span> - <i class="pokaz">cursor: grabbing;</i><br/><br/><span style="cursor: help;">Najedź na mnie</span> - <i class="pokaz">cursor: help;</i><br/><br/><span style="cursor: move;">Najedź na mnie</span> - <i class="pokaz">cursor: move;</i><br/><br/><span style="cursor: no-drop;">Najedź na mnie</span> - <i class="pokaz">cursor: no-drop;</i><br/><br/><span style="cursor: none;">Najedź na mnie</span> - <i class="pokaz">cursor: none;</i><br/><br/><span style="cursor: not-allowed;">Najedź na mnie</span> - <i class="pokaz">cursor: not-allowed;</i><br/><br/><span style="cursor: pointer;">Najedź na mnie</span> - <i class="pokaz">cursor: pointer;</i><br/><br/><span style="cursor: progress;">Najedź na mnie</span> - <i class="pokaz">cursor: progress;</i><br/><br/><span style="cursor: row-resize;">Najedź na mnie</span> - <i class="pokaz">cursor: row-resize;</i><br/><br/><span style="cursor: text;">Najedź na mnie</span> - <i class="pokaz">cursor: text;</i><br/><br/><span style="cursor: url(../obrazki_nauka/obrazek_test.webp),auto;">Najedź na mnie</span> - <i class="pokaz">cursor: url(plik.png),auto;</i><br/><br/><span style="cursor: wait;">Najedź na mnie</span> - <i class="pokaz">cursor: wait;</i><br/><br/><span style="cursor: zoom-in;">Najedź na mnie</span> - <i class="pokaz">cursor: zoom-in;</i><br/><br/><span style="cursor: zoom-out;">Najedź na mnie</span> - <i class="pokaz">cursor: zoom-out;</i></i><br/><br/>
+							<section id="direction"><b>Selektor Direction</b></section><i>Określa kierunek tekstu.<br/>Przykłady<br/><br/><span style="direction: rtl;">W prawo!</span><br/><br/><span style="direction: ltr;">W lewo!</span><br/><br/>Jak napisać?<p class="pokaz">direction: rtl;<br/><br/>direction: ltr;</p></i>
+							<section id="display"><b>Selektor Display</b></section><i>Określa wyświetlanie i pozycjonowanie danych elementów.<br/>Przykłady - <a href="../prezentacja/display" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">display: inline-block;</p></i>
+							<section id="filter"><b>Selektor Filter</b></section><i>Pozwala nałożyć filtr na dany element.<br/>Przykłady - <a href="../prezentacja/css-filter" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">filter: grayscale(70%);</p></i>
+							<section id="float"><b>Selektor Float</b></section><i>Pozwala nadać kierunek opływania dla danego elementu.<br/>Przykłady - <a href="../prezentacja/float" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">float: left;</p></i>
+							<section id="focus"><b>Selektor Focus</b></section><i>Określa podświetlenie dla określonych elementów input.<br/>Przykład - <input id="przyklad_focus" type="text" autocomplete="off"/><br/>Jak napisać?<p class="pokaz">input:focus {background-color: red;}</p></i>
+							<section id="font-family"><b>Selektor Font-family</b></section><i>Ustawia rodzaj czcionki tekstu danego elementu.<br/>Przykład - <span style="font-family: arial;">Mam inną czcionkę!</span><br/>Jak napisać?<p class="pokaz">font-family: arial;</p></i>
+							<section id="font-size"><b>Selektor Font-size</b></section><i>Określa wielkość tekstu danego elementu.<br/>Przykład - <span style="font-size: 8px;">Jestem malutki!</span><br/>Jak napisać?<p class="pokaz">font-size: 8px;</p></i>
+							<section id="font-weight"><b>Selektor Font-weight</b></section><i>Określa grubość tekstu danego elementu.<br/>Przykład - <span style="font-weight: bold;">Jestem pogrubiony!</span><br/>Jak napisać?<p class="pokaz">font-weight: bold;</p></i>
+							<section id="font-style"><b>Selektor Font-style</b></section><i>Określa pochylenie tekstu danego elementu.<br/>Przykład - <span style="font-style: italic;">Jestem pochylony!</span><br/>Jak napisać?<p class="pokaz">font-style: italic;</p></i>
+							<section id="height"><b>Selektor Height</b></section><i>Określa wysokość danego pojemnika.<br/>Przykład - <a href="../prezentacja/height" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">height: 3000px;</p></i>
+							<section id="hover"><b>Selektor Hover</b></section><i>Aktywowany w momencie najechania myszką na dany element przez użytkownika.<br/>Przykład - <span id="przyklad_hover">Najedź na mnie!</span><br/>Jak napisać?<p class="pokaz">span:hover {color: gray;}</p></i>
+							<section id="image-rendering"><b>Selektor Image-rendering</b></section><i>Modyfikuje wygląd obrazka wykorzystując wbudowane w przeglądarkę algorytmy.<br/>Przykłady - <a href="../prezentacja/image-rendering" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">image-rendering: smooth;</p></i>
+							<section id="left"><b>Selektor Left</b></section><i>Określa wartość, na jaką ma się ustawić dany element od lewej części strony przy określonym pozycjonowaniu.<br/>Przykład - <a href="../prezentacja/left" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">position: absolute;<br/>left: 200px;</p></i>
+							<section id="letter-spacing"><b>Selektor Letter-spacing</b></section><i>Określa odstęp między literami w danym elemencie.<br/>Przykład - <span style="letter-spacing: 6px;">Mam odstępy!</span><br/>Jak napisać?<p class="pokaz">letter-spacing: 6px;</p></i>
+							<section id="line-height"><b>Selektor Line-height</b></section><i>Określa wielkość wierszy danego elementu.<br/>Przykład - <a href="../prezentacja/line-height" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">line-height: 50px;</p></i>
+							<section id="list-style-image"><b>Selektor List-style-image</b></section><i>Określa wyświetlanie obrazka jako punktów listy.<br/>Przykład<ul style="list-style-image: url('../obrazki_nauka/obrazek_test.webp'); margin-left: 200px;"><li>Element #1</li><li>Element #2</li><li>Element #3</li></ul><br/>Jak napisać?<p class="pokaz">list-style-image: url(&quot;plik.jpg&quot;);</p></i>
+							<section id="list-style-position"><b>Selektor List-style-position</b></section><i>Określa pozycję zajmowaną przez listę.<br/>Przykład<ul style="list-style-position: inside;"><li>Wewnątrz #1</li><li>Wewnątrz #2</li></ul><ul style="list-style-position: outside; margin-left: 200px;"><li>Na zewnątrz #1</li><li>Na zewnątrz #2</li></ul><br/><br/>Jak napisać?<p class="pokaz">list-style-position: inside;<br/><br/>list-style-position: outside;</p></i>
+							<section id="list-style-type"><b>Selektor List-style-type</b></section><i>Określa styl punktorów listy.<br/>Przykład<ul style="list-style-type: square; margin-left: 200px;"><li>Kwadracik</li></ul><ul style="list-style-type: disc; margin-left: 200px;"><li>Kółko</li></ul><ul style="list-style-type: circle; margin-left: 200px;"><li>Puste kółko</li></ul><ul style="list-style-type: decimal; margin-left: 200px;"><li>Liczba</li></ul><ul style="list-style-type: none; margin-left: 200px;"><li>Brak stylu</li></ul><br/>Jak napisać?<p class="pokaz">list-style-type: square;<br/><br/>list-style-type: disc;<br/><br/>list-style-type: circle;<br/><br/>list-style-type: decimal;<br/><br/>list-style-type: none;</p></i>
+							<section id="margin"><b>Selektor Margin</b></section><i>Określa margines zewnętrzny dla danego elementu.<br/>Przykłady - <a href="../prezentacja/margin" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">margin: 200px;</p></i>
+							<section id="object-fit"><b>Selektor Object-fit</b></section><i>Pozwala dopasować obrazek odpowiednio do danego obszaru.<br/>Przykłady - <a href="../prezentacja/object-fit" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">object-fit: fill;</p></i>
+							<section id="object-position"><b>Selektor Object-position</b></section><i>Pozwala dopasować i wyświetlić określoną część obrazka na danym obszarze.<br/>Przykłady - <a href="../prezentacja/object-position" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">object-fit: cover;<br/>object-position: 25% 75%;</p></i>
+							<section id="opacity"><b>Selektor Opacity</b></section><i>Określa przezroczystość danego elementu.<br/>Przykład - <span style="opacity: 0.4;">Prawie mnie nie widać!</span><br/>Jak napisać?<p class="pokaz">opacity: 0.4;</p></i>
+							<section id="outline"><b>Selektor Outline</b></section><i>Określa kontury zewnętrzne danego elementu.<br/>Przykład - <span style="outline: 3px double blue;">Mam kontury!</span><br/>Jak napisać?<p class="pokaz">outline: 3px double blue;</p></i>
+							<section id="outline-offset"><b>Selektor Outline-offset</b></section><i>Określa oddalenie konturów zewnętrznych od danego elementu.<br/><br/>Przykład - <span style="outline: 3px double red; outline-offset: 10px;">Mam oddalone kontury!</span><br/><br/>Jak napisać?<p class="pokaz">outline: 3px double red;<br/>outline-offset: 10px;</p></i>
+							<section id="overflow"><b>Selektor Overflow</b></section><i>Pozwala zapobiegać zjawisku wystawania zawartości poza określony element.<br/>Przykłady - <a href="../prezentacja/overflow" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">overflow: hidden;</p></i>
+							<section id="padding"><b>Selektor Padding</b></section><i>Określa margines wewnętrzny dla danego elementu.<br/>Przykłady - <a href="../prezentacja/padding" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">padding: 200px;</p></i>
+							<section id="position"><b>Selektor Position</b></section><i>Pozwala na określenie pozycji dla danego elementu.<br/>Przykłady - <a href="../prezentacja/position" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">position: static;</p></i>
+							<section id="resize"><b>Selektor Resize</b></section><i>Pozwala nadać opcję rozciągania danego elementu w określoną stronę.<br/>Przykłady<br/><div style="overflow: auto; resize: vertical; border: 2px solid black;">Pociągnij w dół/w górę!</div><br/><div style="overflow: auto; resize: horizontal; border: 2px solid black;">Pociągnij w prawo/w lewo!</div><br/><div style="overflow: auto; resize: both; border: 2px solid black;">Pociągnij, w którą chcesz!</div>Jak napisać?<p class="pokaz">resize: vertical; overflow: auto;<br/><br/>resize: horizontal; overflow: auto;<br/><br/>resize: both; overflow: auto;</p></i>
+							<section id="right"><b>Selektor Right</b></section><i>Określa wartość, na jaką ma się ustawić dany element od prawej części strony przy określonym pozycjonowaniu.<br/>Przykład - <a href="../prezentacja/right" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">position: absolute;<br/>right: 200px;</p></i>
+							<section id="scroll-behavior"><b>Selektor Scroll-behavior</b></section><i>Pozwala na zastosowanie gładkiego efektu przewijania podczas powrotu do określonej części strony.<br/>Przykład - <a href="#menu">Tutaj</a><br/>Jak napisać?<p class="pokaz">scroll-behavior: smooth;</p></i>
+							<section id="text-align"><b>Selektor Text-align</b></section><i>Określa pozycję danego tekstu.<br/>Przykłady<br/><div style="text-align: right;">Jestem po prawej stronie!</div><br/><div style="text-align: center;">Jestem na środku!</div><br/><div style="text-align: left;">Jestem po lewej stronie!</div><br/><div style="text-align: justify;">Jestem wyjustowany!</div>Jak napisać?<p class="pokaz">text-align: right;<br/><br/>text-align: center;<br/><br/>text-align: left;<br/><br/>text-align: justify;</p></i>
+							<section id="text-decoration"><b>Selektor Text-decoration</b></section><i>Określa dekorację danego tekstu.<br/>Przykład - <span style="text-decoration: underline red wavy;">Mam faliste podkreślenie!</span><br/>Jak napisać?<p class="pokaz">text-decoration: underline red wavy;</p></i>
+							<section id="text-indent"><b>Selektor Text-indent</b></section><i>Określa wcięcia (akapity) dla tekstu.<br/>Przykład<span style="text-align: left;"><p style="text-indent: 75px;">Mam akapit!</p></span>Jak napisać?<p class="pokaz">text-indent: 75px;</p></i>
+							<section id="text-shadow"><b>Selektor Text-shadow</b></section><i>Określa efekty cieniowe dla danego tekstu.<br/>Przykład - <span style="text-shadow: 2px 3px 4px red;">Mam czerwony cień!</span><br/>Jak napisać?<p class="pokaz">text-shadow: 2px 3px 4px red;</p></i>
+							<section id="text-transform"><b>Selektor Text-transform</b></section><i>Określa transformacje liter danego tekstu.<br/>Przykłady<br/><br/><span style="text-transform: capitalize;">pierwsze litery są duże!</span><br/><br/><span style="text-transform: uppercase;">mam duże litery!</span><br/><br/><span style="text-transform: lowercase;">MAM MAŁE LITERY!</span><br/><br/>Jak napisać?<p class="pokaz">text-transform: capitalize;<br/><br/>text-transform: uppercase;<br/><br/>text-transform: lowercase;</p></i>
+							<section id="top"><b>Selektor Top</b></section><i>Określa wartość, na jaką ma się ustawić dany element od górnej części strony przy określonym pozycjonowaniu.<br/>Przykład - <a href="../prezentacja/top" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">position: absolute;<br/>top: 400px;</p></i>
+							<section id="transform"><b>Selektor Transform</b></section><i>Pozwala na przekształcenie danego elementu.<br/>Przykłady - <a href="../prezentacja/transform" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">transform: translateX(350px) translateY(-100px);</p></i>
+							<section id="transition"><b>Selektor Transition</b></section><i>Pozwala na określenie płynnego przejścia między przekształceniem danego elementu.<br/>Przykłady - <a href="../prezentacja/transition" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">transition: all .4s ease .3s;<br/><br/>transition: width 2s, height 2s, transform 2s ease;</p></i>
+							<section id="user-select"><b>Selektor User-select</b></section><i>Określa sposób zaznaczenia i skopiowania danej treści.<br/>Przykłady<br/><br/><span style="user-select: text;">Możesz mnie skopiować #1</span><br/><span style="user-select: auto;">Możesz mnie skopiować #2</span><br/><span style="user-select: all;">Możesz mnie skopiować tylko w całości #3</span><br/><span style="user-select: none;">Mnie nie skopiujesz #4</span><br/><br/>Jak napisać?<p class="pokaz">user-select: text;<br/><br/>user-select: auto;<br/><br/>user-select: all;<br/><br/>user-select: none;</p></i>
+							<section id="vertical-align"><b>Selektor Vertical-align</b></section><i>Określa sposób wyrównania tekstu w poziomie.<br/>Przykłady<br/><br/>Wypozycjonowany na <span style="vertical-align: middle">środek!</span><br/><br/>Wypozycjonowany na <span style="vertical-align: sub">dół!</span><br/><br/>Wypozycjonowany na <span style="vertical-align: super">górę!</span><br/><br/>Jak napisać?<p class="pokaz">vertical-align: middle;<br/><br/>vertical-align: sub;<br/><br/>vertical-align: super;</p></i>
+							<section id="visibility"><b>Selektor Visibility</b></section><i>Określa widoczność danego elementu.<br/>Przykład - <span id="vis">Widzisz mnie, a po najechaniu na mnie już nie!</span><br/>Jak napisać?<p class="pokaz">visibility: visible;<br/><br/>visibility: hidden;</p></i>
+							<section id="visited"><b>Selektor Visited</b></section><i>Pozwala na określenie wyglądu odwiedzonego wcześniej hiperłącza.<br/>Przykład - <a id="przyklad_visited" href="../nauka" target="_blank">Jeśli mnie odwiedziłeś, to jestem koloru białego!</a><br/>Jak napisać?<p class="pokaz">a:visited {color: white;}</p></i>
+							<section id="width"><b>Selektor Width</b></section><i>Określa szerokość danego pojemnika.<br/>Przykład - <a href="../prezentacja/width" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">width: 2000px;</p></i>
+							<section id="word-break"><b>Selektor Word-break</b></section><i>Pozwala na przełamanie długich wyrazów do nowej linii.<br/>Przykłady - <a href="../prezentacja/word-break" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">word-break: break-all;<br/><br/>word-break: keep-all;</p></i>
+							<section id="word-spacing"><b>Selektor Word-spacing</b></section><i>Pozwala na określenie odstępów między wyrazami.<br/>Przykład - <span style="word-spacing: 50px;">Mam odstęp!</span><br/>Jak napisać?<p class="pokaz">word-spacing: 50px;</p></i>
+							<section id="z-index"><b>Selektor Z-index</b></section><i>Określa poziom widoczności dla danego elementu.<br/>Przykłady - <a href="../prezentacja/z-index" target="_blank">Tutaj</a><br/>Jak napisać?<p class="pokaz">z-index: 3;</p></i>
+
+							<h3><i>Sposoby wyboru</i></h3>
+							<section id="sposob1"><b>Wybór elementu</b></section><i>Wybierz wszystkie elementy o znaczniku p.<br/>Jak napisać?<p class="pokaz">p {...}</p></i>
+							<section id="sposob2"><b>Wybór klasy</b></section><i>Wybierz wszystkie elementy, które posiadają klasę o nazwie przyklad1.<br/>Jak napisać?<p class="pokaz">.przyklad1 {...}</p></i>
+							<section id="sposob3"><b>Wybór identyfikatora</b></section><i>Wybierz element, który posiada identyfikator o nazwie przyklad2.<br/>Jak napisać?<p class="pokaz">#przyklad2 {...}</p></i>
+							<section id="sposob4"><b>Wybór wszystkich elementów</b></section><i>Wybierz wszystkie elementy znajdujące się na stronie.<br/>Jak napisać?<p class="pokaz">* {...}</p></i>
+							<section id="sposob5"><b>Wybór ważności elementu</b></section><i>Neguje zasadę ważności danego elementu.<br/>Jak napisać?<p class="pokaz">p {color: red !important;}</p></i>
+							<section id="sposob6"><b>Inne wybory</b></section><i>Wybierz wszystkie elementy posiadające znaczniki div oraz p.<br/>Jak napisać?<p class="pokaz">div, p {...}</p>Wybierz wszystkie elementy posiadające znacznik p, których nazwa klasy to przyklad1. Dodatkowo elementy te muszą znajdować się w znaczniku div.<br/>Jak napisać?<p class="pokaz">div p.przyklad1 {...}</p>Wybierz wszystkie elementy posiadające znacznik p, których nazwa klasy to przyklad2. Dodatkowo elementy te muszą być bezpośrednimi dziećmi znacznika div.<br/>Jak napisać?<p class="pokaz">div &gt; p.przyklad2 {...}</p>Wybierz wszystkie elementy posiadające znacznik p, których nazwa klasy to przyklad3. Dodatkowo elementy te muszą znajdować się dokładnie obok (po) znaczniku div.<br/>Jak napisać?<p class="pokaz">div + p.przyklad3 {...}</p>Wybierz wszystkie elementy posiadające znacznik p, których nazwa klasy to przyklad4. Dodatkowo elementy te muszą sąsiadować ze znacznikami div.<br/>Jak napisać?<p class="pokaz">div ~ p.przyklad4 {...}</p>Wybierz wszystkie elementy, jeżeli strona ma 600 pikseli szerokości lub mniej.<br/>Jak napisać?<p class="pokaz">@media (width &lt;= 600px) {...}</p>Wybierz wszystkie elementy, jeżeli strona ma minimalnie od 600 pikseli szerokości do maksymalnie 1000 pikseli szerokości.<br/>Jak napisać?<p class="pokaz">@media (600px &lt;= width &lt;= 1000px) {...}</p></i>
+							<section id="sposob7"><b>Wybór konkretnych pól</b></section><i><p class="pokaz">^ - Rozpoczyna się od.<br/>* - Zawiera w sobie.<br/>$ - Kończy się na.</p>Wybierz wszystkie elementy zawierające znacznik input, które posiadają atrybut required.<br/>Jak napisać?<p class="pokaz">input[required] {...}</p>Wybierz wszystkie elementy zawierające znacznik a, które posiadają atrybut href równy mojastrona.pl.<br/>Jak napisać?<p class="pokaz">a[href=&quot;mojastrona.pl&quot;] {...}</p>Wybierz wszystkie elementy zawierające znacznik input, które są typu text.<br/>Jak napisać?<p class="pokaz">input[type=&quot;text&quot;] {...}</p>Wybierz wszystkie elementy zawierające znacznik a, które posiadają atrybut href, który może zawierać słowo strona.<br/>Jak napisać?<p class="pokaz">a[href*=&quot;strona&quot;] {...}</p>Wybierz wszystkie elementy zawierające znacznik p, które posiadają identyfikator rozpoczynający się od słowa produkt.<br/>Jak napisać?<p class="pokaz">p[id^=&quot;produkt&quot;] {...}</p>Wybierz wszystkie elementy zawierające znacznik a, które posiadają atrybut href rozpoczynający się od słowa http.<br/>Jak napisać?<p class="pokaz">a[href^=&quot;http&quot;] {...}</p>Wybierz wszystkie elementy zawierające znacznik a, które posiadają atrybut href kończący się na słowo jpg.<br/>Jak napisać?<p class="pokaz">a[href$=&quot;jpg&quot;] {...}</p></i>
+							<section id="sposob8"><b>Wybór pseudo-selektorów</b></section><i>Wybierz wszystkie elementy zawierające znacznik input, które są typu radio. Dodatkowo muszą mieć wartość checked.<br/>Jak napisać?<p class="pokaz">input[type=&quot;radio&quot;]:checked {...}</p>Wybierz wszystkie elementy zawierające znacznik input, które są typu text. Dodatkowo muszą mieć wartość focus.<br/>Jak napisać?<p class="pokaz">input[type=&quot;text&quot;]:focus {...}</p>Wybierz wszystkie elementy, zawierające klasę dodaj. Dodatkowo, gdy użytkownik najedzie na element z wybraną klasą, wykonaj określone instrukcje.<br/>Jak napisać?<p class="pokaz">.dodaj:hover:after {...}</p>Wybierz wszystkie elementy, zawierające klasę pobierz. Dodatkowo wykonaj określone instrukcje przed wybraną klasą.<br/>Jak napisać?<p class="pokaz">.pobierz:before {...}</p>Wybierz wszystkie elementy zawierające znacznik input, które są tylko do odczytu.<br/>Jak napisać?<p class="pokaz">input:read-only {...}</p>Wybierz wszystkie elementy zawierające znacznik input, które są zablokowane.<br/>Jak napisać?<p class="pokaz">input:disabled {...}</p>Wybierz wszystkie elementy zawierające znacznik input, które nie są zablokowane.<br/>Jak napisać?<p class="pokaz">input:enabled {...}</p></i>
+							
+							<input type="text" value="2" id="wielkosc" disabled/>
+						</div>
+					</div>
+					
+					<div id="powrot">Powrót do góry</div>
+				
+					<div id="odstep"></div>
+					
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+			</body>
+	</html>

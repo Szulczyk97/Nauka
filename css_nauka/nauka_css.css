@@ -1,0 +1,156 @@
+:root{
+	--rodzina: arial;
+	--kolor: red;
+	--obramowanie: 8px;
+}
+
+html{
+	scroll-behavior: smooth;
+}
+
+body{
+	background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+	background-attachment: fixed;
+}
+
+#kontener{
+	width: 1000px;
+	margin: auto;
+	text-align: center;
+}
+
+a{
+	text-decoration: none;
+}
+
+#naglowek{
+	width: 950px;
+	margin: 10px auto 15px auto;
+	padding: 10px;
+	letter-spacing: 1px;
+	background-color: #d84315;
+}
+
+.klik{
+	width: 125px;
+	margin: 8px;
+	padding: 20px;
+	display: inline-block;
+	font-family: var(--rodzina);
+	font-size: 20px;
+	background-color: var(--kolor);
+}
+
+#naglowek, .klik{
+	font-style: italic;
+	color: black;
+	border: 2px solid black;
+	border-radius: var(--obramowanie);
+	transition: transform .3s ease-in-out;
+}
+
+#powrot{
+	width: 140px;
+	margin-left: 25px;
+	padding: 8px;
+	display: none;
+	position: fixed;
+	font-size: 17px;
+	font-weight: bold;
+	border-radius: var(--obramowanie);
+	background-color: var(--kolor);
+	transition: transform .3s ease-in-out;
+}
+
+#naglowek:hover, .klik:hover, #powrot:hover{
+	cursor: pointer;
+	transform: scale(0.9);
+}
+
+#zawartosc{
+	width: 900px;
+	margin: 5px auto 25px auto;
+	padding: 25px;
+}
+
+#menu{
+	width: 140px;
+	padding-right: 10px;
+	float: left;
+	font-size: 19px;
+	font-style: italic;
+	background-color: #ffc400;
+	border-radius: 8px 0px 0px 8px;
+}
+
+.oczko{
+	margin-left: -15px;
+	list-style-type: circle;
+}
+
+.oczko li:hover{
+	cursor: pointer;
+	font-size: 20px;
+	color: var(--kolor);
+}
+
+#opis{
+	width: 740px;
+	padding: 0px 5px 0px 5px;
+	float: right;
+	font-size: 18px;
+	background-color: #ffc400;
+	border-radius: 0px 8px 8px 8px;
+}
+
+.pokaz{
+	font-family: var(--rodzina);
+}
+
+#wielkosc{
+	visibility: hidden;
+	font-size: 1px;
+}
+
+#odstep{
+	clear: both;
+}
+
+#stopka{
+	width: 950px;
+	margin: 15px auto 10px auto;
+	padding: 10px;
+	font-family: var(--rodzina);
+	font-weight: bold;
+	border-radius: var(--obramowanie);
+	background-color: #d84315;
+	text-shadow: 0.5px 0.5px 1px black;
+}
+
+#przyklad_active:active{
+	color: green;
+}
+
+input{
+	background-color: white;
+}
+
+#przyklad_focus:focus{
+	background-color: red;
+}
+
+#przyklad_hover:hover{
+	color: gray;
+}
+
+#vis{
+	visibility: visible;
+}
+
+#vis:hover{
+	visibility: hidden;
+}
+
+#przyklad_visited:visited{
+	color: white;
+}

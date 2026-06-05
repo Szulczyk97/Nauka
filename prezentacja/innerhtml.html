@@ -1,0 +1,128 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/innerhtml"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, InnerHTML"/>
+      		<meta property="og:description" content="Instrukcje JS, InnerHTML"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, InnerHTML</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#pokaz > span{
+					cursor: pointer;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>InnerHTML</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1</h3>
+							<p>let zmienna = document.getElementById(&quot;kliknij&quot;);<br/>zmienna.addEventListener(&quot;click&quot;,function(){<br/>this.innerHTML = &quot;&lt;b&gt;Zostałem podmieniony i dostałem pogrubienie!&lt;/b&gt;&quot;;});</p>
+							<span id="kliknij">Kliknij mnie, aby mnie podmienić.</span><br/><br/>
+
+							<h3>Przykład 2</h3>
+							<p>let zmienna2 = document.getElementById(&quot;kliknij2&quot;);<br/>zmienna2.addEventListener(&quot;click&quot;,function(){<br/>let dodatek = &quot;Zostałem podmieniony z użyciem zmiennej i dostałem podkreślenie!&quot;;<br/>this.innerHTML = &quot;&lt;u&gt;&quot;+dodatek+&quot;&lt;/u&gt;&quot;;});</p>
+							<span id="kliknij2">Kliknij mnie, aby mnie podmienić za pomocą zmiennej.</span><br/><br/>
+
+							<h3>Przykład 3</h3>
+							<p>let zmienna3 = document.getElementById(&quot;kliknij3&quot;);<br/>zmienna3.addEventListener(&quot;click&quot;,podmien);<br/>function podmien(){<br/>zmienna3.innerHTML = zmienna.innerHTML;}</p>
+							<span id="kliknij3">Kliknij mnie, abym zwrócił tekst z Przykładu 1.</span><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let zmienna = document.getElementById("kliknij");
+						zmienna.addEventListener("click",function(){
+							this.innerHTML = "<b>Zostałem podmieniony i dostałem pogrubienie!</b>";
+							this.style.cursor = "default";
+						});
+						
+						let zmienna2 = document.getElementById("kliknij2");
+						zmienna2.addEventListener("click",function(){
+							let dodatek = "Zostałem podmieniony z użyciem zmiennej i dostałem podkreślenie!";
+							this.innerHTML = "<u>"+dodatek+"</u>";
+							this.style.cursor = "default";
+						});
+						
+						let zmienna3 = document.getElementById("kliknij3");
+						zmienna3.addEventListener("click",podmien);
+						function podmien(){
+							zmienna3.innerHTML = zmienna.innerHTML;
+							zmienna3.style.cursor = "default";
+							zmienna3.removeEventListener("click",podmien);
+						}
+					});
+				</script>
+			</body>
+	</html>

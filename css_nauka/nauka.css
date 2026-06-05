@@ -1,0 +1,74 @@
+:root{
+	--zaokraglenie: 8px;
+}
+
+body{
+	background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+	background-attachment: fixed;
+}
+
+#kontener{
+	width: 1000px;
+	margin: auto;
+	text-align: center;
+}
+
+a{
+	text-decoration: none;
+}
+
+#naglowek{
+	width: 950px;
+	margin: 10px auto 15px auto;
+	padding: 10px;
+	letter-spacing: 1px;
+	background-color: #d84315;
+}
+
+.klik{
+	width: 125px;
+	margin: 8px;
+	padding: 20px;
+	display: inline-block;
+	font-family: arial;
+	font-size: 20px;
+	background-color: red;
+}
+
+#naglowek, .klik{
+	font-style: italic;
+	color: black;
+	border: 2px solid black;
+	border-radius: var(--zaokraglenie);
+	transition: transform .3s ease-in-out;
+}
+
+#naglowek:hover, .klik:hover{
+	cursor: pointer;
+	transform: scale(0.9);
+}
+
+#zawartosc{
+	width: 900px;
+	margin: 25px auto 25px auto;
+	padding: 25px;
+	border-radius: var(--zaokraglenie);
+	letter-spacing: 0.6px;
+	background-color: #ffc400;
+}
+
+.linia{
+	margin-top: 10px;
+	border-top: 4px dotted red;
+}
+
+#stopka{
+	width: 950px;
+	margin: 15px auto 10px auto;
+	padding: 10px;
+	font-family: arial;
+	font-weight: bold;
+	border-radius: var(--zaokraglenie);
+	background-color: #d84315;
+	text-shadow: 0.5px 0.5px 1px black;
+}

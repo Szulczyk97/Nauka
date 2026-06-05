@@ -1,0 +1,138 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/settimeout-cleartimeout"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, SetTimeout i ClearTimeout"/>
+      		<meta property="og:description" content="Instrukcje JS, SetTimeout i ClearTimeout"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, SetTimeout i ClearTimeout</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#kliknij{
+					cursor: pointer;
+					font-family: new times roman;
+				}
+
+				#kliknij2{
+					cursor: default;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>SetTimeout i ClearTimeout</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1 (SetTimeout)</h3>
+							<p>let zmienna = document.getElementById(&quot;kliknij&quot;);<br/>let stop;<br/>zmienna.addEventListener(&quot;click&quot;,dodaj_za_piec);<br/>function dodaj_za_piec(){stop = setTimeout(()=>{zmienna.after(&quot;Jestem Nowym Tekstem!&quot;);},5000);}</p>
+							<p id="kliknij">Kliknij mnie, a za pięć sekund dodam nowy tekst.</p><br/>
+
+							<h3>Przykład 2 (ClearTimeout)</h3>
+							<p>let zmienna2 = document.getElementById(&quot;kliknij2&quot;);<br/>zmienna2.addEventListener(&quot;click&quot;,zatrzymaj);<br/>function zatrzymaj(){clearTimeout(stop);}</p>
+							<span id="kliknij2">Kliknij mnie, jeśli chcesz zatrzymać dodanie nowego tekstu w Przykładzie 1.</span><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let decyzja = 0;
+						let stop;
+						
+						let zmienna = document.getElementById("kliknij");
+						zmienna.addEventListener("click",dodaj_za_piec);
+						function dodaj_za_piec(){
+							zmienna.textContent = "Za pięć sekund dodam nowy tekst!";
+							zmienna.style.cursor = "default";
+							zmienna2.style.cursor = "pointer";
+							decyzja++;
+							stop = setTimeout(()=>{
+								zmienna.after("Jestem Nowym Tekstem!");
+								zmienna.textContent = "Poniżej dodałem nowy tekst!";
+								zmienna2.removeEventListener("click",zatrzymaj);
+								zmienna2.style.cursor = "default";
+							},5000);
+							zmienna.removeEventListener("click",dodaj_za_piec);
+						}
+						
+						let zmienna2 = document.getElementById("kliknij2");
+						zmienna2.addEventListener("click",zatrzymaj);
+						function zatrzymaj(){
+							if(decyzja == 1){
+								clearTimeout(stop);
+								zmienna2.textContent = "Zatrzymałeś dodanie nowego tekstu w Przykładzie 1!";
+								zmienna2.style.cursor = "default";
+								zmienna.textContent = "Dodanie tekstu zatrzymane!";
+							}
+						}
+					});
+				</script>
+			</body>
+	</html>

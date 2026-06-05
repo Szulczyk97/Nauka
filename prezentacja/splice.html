@@ -1,0 +1,126 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/splice"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, Splice"/>
+      		<meta property="og:description" content="Instrukcje JS, Splice"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, Splice</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#kliknij, #kliknij2{
+					cursor: pointer;
+					font-family: new times roman;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>Splice</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1</h3>
+							<p>let zmienna = document.getElementById(&quot;kliknij&quot;);<br/>zmienna.addEventListener(&quot;click&quot;,zmiana);<br/>function zmiana(){<br/>let liczby = [67,32,12,89,45,87,16,76];<br/>liczby.splice(3,4,205,105);<br/>zmienna.after(&quot;Tablica została zmodyfikowana - &quot;+liczby+&quot;.&quot;);}</p>
+							<p id="kliknij">Kliknij mnie, aby zmodyfikować tablicę z wartościami liczbowymi.</p><br/>
+
+							<h3>Przykład 2</h3>
+							<p>let zmienna2 = document.getElementById(&quot;kliknij2&quot;);<br/>zmienna2.addEventListener(&quot;click&quot;,zmiana2);<br/>function zmiana2(){<br/>let wyrazy = [&quot;Ford&quot;,&quot;Peugeot&quot;,&quot;BMW&quot;,&quot;Mercedes&quot;,&quot;Audi&quot;];<br/>wyrazy.splice(1,2,&quot;Toyota&quot;);<br/>zmienna2.after(&quot;Tablica została zmodyfikowana - &quot;+wyrazy+&quot;.&quot;);}</p>
+							<p id="kliknij2">Kliknij mnie, aby zmodyfikować tablicę z wartościami łańcuchowymi.</p><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let zmienna = document.getElementById("kliknij");
+						zmienna.addEventListener("click",zmiana);
+						function zmiana(){
+							let liczby = [67,32,12,89,45,87,16,76];
+							liczby.splice(3,4,205,105);
+							zmienna.after("Tablica została zmodyfikowana - "+liczby+".");
+							zmienna.textContent = "Kliknięcie wykonane!";
+							zmienna.style.cursor = "default";
+							zmienna.removeEventListener("click",zmiana);
+						}
+						
+						let zmienna2 = document.getElementById("kliknij2");
+						zmienna2.addEventListener("click",zmiana2);
+						function zmiana2(){
+							let wyrazy = ["Ford","Peugeot","BMW","Mercedes","Audi"];
+							wyrazy.splice(1,2,"Toyota");
+							zmienna2.after("Tablica została zmodyfikowana - "+wyrazy+".");
+							zmienna2.textContent = "Kliknięcie wykonane!";
+							zmienna2.style.cursor = "default";
+							zmienna2.removeEventListener("click",zmiana2);
+						}
+					});
+				</script>
+			</body>
+	</html>

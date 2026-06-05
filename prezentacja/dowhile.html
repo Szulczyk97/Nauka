@@ -1,0 +1,128 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/dowhile"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, Do while"/>
+      		<meta property="og:description" content="Instrukcje JS, Do while"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, Do while</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#pokaz > span{
+					cursor: pointer;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>Do while</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1</h3>
+							<p>let zmienna = document.getElementById(&quot;kliknij&quot;);<br/>zmienna.addEventListener(&quot;click&quot;,warunek1);<br/>function warunek1(){<br/>let i = 1;<br/>do{<br/>alert(&quot;Pętla do while wykonała się &quot;+i+&quot; raz.&quot;);<br/>}while(5&lt;i);}</p>
+							<span id="kliknij">Kliknij mnie, a pokażę ci, jak działa pętla do while przy braku spełnienia warunku.</span><br/><br/>
+
+							<h3>Przykład 2</h3>
+							<p>let zmienna2 = document.getElementById(&quot;kliknij2&quot;);<br/>zmienna2.addEventListener(&quot;click&quot;,warunek2);<br/>function warunek2(){<br/>let z = 1;<br/>do{<br/>alert(&quot;Pętla do while wykonała się &quot;+z+&quot; razy.&quot;);<br/>z++;<br/>}while(5&gt;z);}</p>
+							<span id="kliknij2">Kliknij mnie, a pokażę ci, jak działa pętla do while przy spełnieniu warunku.</span><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let zmienna = document.getElementById("kliknij");
+						zmienna.addEventListener("click",warunek1);
+						function warunek1(){
+							let i = 1;
+							do{
+								alert("Pętla do while wykonała się "+i+" raz.");
+							}while(5<i);
+							zmienna.style.cursor = "default";
+							zmienna.textContent = "Pętla wykonała się tylko raz pomimo braku spełnienia warunku!";
+							zmienna.removeEventListener("click",warunek1);
+						}
+						
+						let zmienna2 = document.getElementById("kliknij2");
+						zmienna2.addEventListener("click",warunek2);
+						function warunek2(){
+							let z = 1;
+							do{
+								alert("Pętla do while wykonała się "+z+" razy.");
+								z++;
+							}while(5>z);
+							zmienna2.style.cursor = "default";
+							zmienna2.textContent = "Pętla wykonała się cztery razy przy spełnieniu warunku!";
+							zmienna2.removeEventListener("click",warunek2);
+						}
+					});
+				</script>
+			</body>
+	</html>

@@ -1,0 +1,210 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/pobranieczasu"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, GetSeconds, GetMinutes, GetHours, GetDate, GetDay, GetMonth, GetFullYear i GetTime"/>
+      		<meta property="og:description" content="Instrukcje JS, GetSeconds, GetMinutes, GetHours, GetDate, GetDay, GetMonth, GetFullYear i GetTime"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, GetSeconds, GetMinutes, GetHours, GetDate, GetDay, GetMonth, GetFullYear i GetTime</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#kliknij, #kliknij2, #kliknij3, #kliknij4, #kliknij5, #kliknij6, #kliknij7, #kliknij8{
+					cursor: pointer;
+					font-family: new times roman;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>GetSeconds, GetMinutes, GetHours, GetDate, GetDay, GetMonth, GetFullYear i GetTime</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1 (GetSeconds)</h3>
+							<p>let aktualna_data = new Date();<br/>let sekunda = aktualna_data.getSeconds();<br/>let zmienna = document.getElementById(&quot;kliknij&quot;);<br/>zmienna.addEventListener(&quot;click&quot;,pokaz_czas);<br/>function pokaz_czas(){<br/>zmienna.after(&quot;Aktualna ilość sekund wynosi &quot;+sekunda+&quot; sekundy.&quot;);}</p>
+							<p id="kliknij">Kliknij mnie, abym pobrał aktualną ilość sekund.</p><br/>
+
+							<h3>Przykład 2 (GetMinutes)</h3>
+							<p>let aktualna_data = new Date();<br/>let minuta = aktualna_data.getMinutes();<br/>let zmienna2 = document.getElementById(&quot;kliknij2&quot;);<br/>zmienna2.addEventListener(&quot;click&quot;,pokaz_czas2);<br/>function pokaz_czas2(){<br/>zmienna2.after(&quot;Aktualna ilość minut wynosi &quot;+minuta+&quot; minuty.&quot;);}</p>
+							<p id="kliknij2">Kliknij mnie, abym pobrał aktualną ilość minut.</p><br/>
+
+							<h3>Przykład 3 (GetHours)</h3>
+							<p>let aktualna_data = new Date();<br/>let godzina = aktualna_data.getHours();<br/>let zmienna3 = document.getElementById(&quot;kliknij3&quot;);<br/>zmienna3.addEventListener(&quot;click&quot;,pokaz_czas3);<br/>function pokaz_czas3(){<br/>zmienna3.after(&quot;Aktualna ilość godzin wynosi &quot;+godzina+&quot; godziny.&quot;);}</p>
+							<p id="kliknij3">Kliknij mnie, abym pobrał aktualną ilość godzin.</p><br/>
+
+							<h3>Przykład 4 (GetDate)</h3>
+							<p>let aktualna_data = new Date();<br/>let dzien = aktualna_data.getDate();<br/>let zmienna4 = document.getElementById(&quot;kliknij4&quot;);<br/>zmienna4.addEventListener(&quot;click&quot;,pokaz_czas4);<br/>function pokaz_czas4(){<br/>zmienna4.after(&quot;Aktualna ilość dni wynosi &quot;+dzien+&quot; dni.&quot;);}</p>
+							<p id="kliknij4">Kliknij mnie, abym pobrał aktualną ilość dni.</p><br/>
+
+							<h3>Przykład 5 (GetDay)</h3>
+							<p>let aktualna_data = new Date();<br/>let dzien_tygodnia = aktualna_data.getDay();<br/>let zmienna5 = document.getElementById(&quot;kliknij5&quot;);<br/>zmienna5.addEventListener(&quot;click&quot;,pokaz_czas5);<br/>function pokaz_czas5(){<br/>zmienna5.after(&quot;Aktualny dzień tygodnia wynosi &quot;+dzien_tygodnia+&quot;. Dni tygodnia zwracane są jako liczby z zakresu od 0 do 6, gdzie 0 zaczyna się od niedzieli.&quot;);}</p>
+							<p id="kliknij5">Kliknij mnie, abym pobrał aktualny dzień tygodnia.</p><br/>
+
+							<h3>Przykład 6 (GetMonth)</h3>
+							<p>let aktualna_data = new Date();<br/>let miesiac = aktualna_data.getMonth();<br/>let zmienna6 = document.getElementById(&quot;kliknij6&quot;);<br/>zmienna6.addEventListener(&quot;click&quot;,pokaz_czas6);<br/>function pokaz_czas6(){<br/>zmienna6.after(&quot;Aktualny miesiąc wynosi &quot;+miesiac+&quot;. Miesiące zwracane są jako liczby z zakresu od 0 do 11, gdzie 0 zaczyna się od stycznia.&quot;);}</p>
+							<p id="kliknij6">Kliknij mnie, abym pobrał aktualny miesiąc.</p><br/>
+
+							<h3>Przykład 7 (GetFullYear)</h3>
+							<p>let aktualna_data = new Date();<br/>let rok = aktualna_data.getFullYear();<br/>let zmienna7 = document.getElementById(&quot;kliknij7&quot;);<br/>zmienna7.addEventListener(&quot;click&quot;,pokaz_czas7);<br/>function pokaz_czas7(){<br/>zmienna7.after(&quot;Aktualnie mamy &quot;+rok+&quot; rok.&quot;);}</p>
+							<p id="kliknij7">Kliknij mnie, abym pobrał aktualny rok.</p><br/>
+
+							<h3>Przykład 8 (GetTime)</h3>
+							<p>let aktualna_data = new Date();<br/>let czas = aktualna_data.getTime();<br/>let zmienna8 = document.getElementById(&quot;kliknij8&quot;);<br/>zmienna8.addEventListener(&quot;click&quot;,pokaz_czas8);<br/>function pokaz_czas8(){<br/>zmienna8.after(&quot;Aktualna ilość milisekund, które minęły od 1970 roku, aż do teraz wynosi - &quot;+czas+&quot;.&quot;);}</p>
+							<p id="kliknij8">Kliknij mnie, abym pobrał aktualny czas w postaci liczby milisekund, które minęły od 1970 roku do teraz.</p><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let aktualna_data = new Date();
+						let sekunda = aktualna_data.getSeconds();
+						let minuta = aktualna_data.getMinutes();
+						let godzina = aktualna_data.getHours();
+						let dzien = aktualna_data.getDate();
+						let dzien_tygodnia = aktualna_data.getDay();
+						let miesiac = aktualna_data.getMonth();
+						let rok = aktualna_data.getFullYear();
+						let czas = aktualna_data.getTime();
+						
+						let zmienna = document.getElementById("kliknij");
+						zmienna.addEventListener("click",pokaz_czas);
+						function pokaz_czas(){
+							zmienna.after("Aktualna ilość sekund wynosi "+sekunda+" sekundy.");
+							zmienna.textContent = "Kliknięcie wykonane!";
+							zmienna.style.cursor = "default";
+							zmienna.removeEventListener("click",pokaz_czas);
+						}
+						
+						let zmienna2 = document.getElementById("kliknij2");
+						zmienna2.addEventListener("click",pokaz_czas2);
+						function pokaz_czas2(){
+							zmienna2.after("Aktualna ilość minut wynosi "+minuta+" minuty.");
+							zmienna2.textContent = "Kliknięcie wykonane!";
+							zmienna2.style.cursor = "default";
+							zmienna2.removeEventListener("click",pokaz_czas2);
+						}
+						
+						let zmienna3 = document.getElementById("kliknij3");
+						zmienna3.addEventListener("click",pokaz_czas3);
+						function pokaz_czas3(){
+							zmienna3.after("Aktualna ilość godzin wynosi "+godzina+" godziny.");
+							zmienna3.textContent = "Kliknięcie wykonane!";
+							zmienna3.style.cursor = "default";
+							zmienna3.removeEventListener("click",pokaz_czas3);
+						}
+						
+						let zmienna4 = document.getElementById("kliknij4");
+						zmienna4.addEventListener("click",pokaz_czas4);
+						function pokaz_czas4(){
+							zmienna4.after("Aktualna ilość dni wynosi "+dzien+" dni.");
+							zmienna4.textContent = "Kliknięcie wykonane!";
+							zmienna4.style.cursor = "default";
+							zmienna4.removeEventListener("click",pokaz_czas4);
+						}
+						
+						let zmienna5 = document.getElementById("kliknij5");
+						zmienna5.addEventListener("click",pokaz_czas5);
+						function pokaz_czas5(){
+							zmienna5.after("Aktualny dzień tygodnia wynosi "+dzien_tygodnia+". Dni tygodnia zwracane są jako liczby z zakresu od 0 do 6, gdzie 0 zaczyna się od niedzieli.");
+							zmienna5.textContent = "Kliknięcie wykonane!";
+							zmienna5.style.cursor = "default";
+							zmienna5.removeEventListener("click",pokaz_czas5);
+						}
+						
+						let zmienna6 = document.getElementById("kliknij6");
+						zmienna6.addEventListener("click",pokaz_czas6);
+						function pokaz_czas6(){
+							zmienna6.after("Aktualny miesiąc wynosi "+miesiac+". Miesiące zwracane są jako liczby z zakresu od 0 do 11, gdzie 0 zaczyna się od stycznia.");
+							zmienna6.textContent = "Kliknięcie wykonane!";
+							zmienna6.style.cursor = "default";
+							zmienna6.removeEventListener("click",pokaz_czas6);
+						}
+						
+						let zmienna7 = document.getElementById("kliknij7");
+						zmienna7.addEventListener("click",pokaz_czas7);
+						function pokaz_czas7(){
+							zmienna7.after("Aktualnie mamy "+rok+" rok.");
+							zmienna7.textContent = "Kliknięcie wykonane!";
+							zmienna7.style.cursor = "default";
+							zmienna7.removeEventListener("click",pokaz_czas7);
+						}
+						
+						let zmienna8 = document.getElementById("kliknij8");
+						zmienna8.addEventListener("click",pokaz_czas8);
+						function pokaz_czas8(){
+							zmienna8.after("Aktualna ilość milisekund, które minęły od 1970 roku, aż do teraz wynosi - "+czas+".");
+							zmienna8.textContent = "Kliknięcie wykonane!";
+							zmienna8.style.cursor = "default";
+							zmienna8.removeEventListener("click",pokaz_czas8);
+						}
+					});
+				</script>
+			</body>
+	</html>

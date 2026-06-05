@@ -1,0 +1,134 @@
+<!doctype html>
+	<html lang="pl">
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="robots" content="index, follow"/>
+			<meta name="author" content="Przemysław Szułczyński"/>
+			<meta name="description" content="Projekt Nauka - zbiór stron zawierających spis znaczników HTML, selektorów CSS, instrukcji JS i reszty informacji dotyczących programowania."/>
+
+			<meta property="og:type" content="website"/>
+      		<meta property="og:url" content="https://szulczyk.pl/projekt-4/prezentacja/queryselector"/>
+      		<meta property="og:title" content="Szulczyk.pl | Projekt 4: Technologia JS, QuerySelector"/>
+      		<meta property="og:description" content="Instrukcje JS, QuerySelector"/>
+      		<meta property="og:image" content="../../favicon-512x512.webp"/>
+
+			<title>Instrukcje JS, QuerySelector</title>
+			<style>
+				:root{
+					--obramowanie: 8px;
+				}
+
+				body{
+					background: radial-gradient(circle, #999999 40%, #757575, #3a3a3a);
+					background-attachment: fixed;
+				}
+
+				#kontener{
+					width: 1000px;
+					margin: auto;
+					text-align: center;
+				}
+
+				#naglowek{
+					width: 950px;
+					margin: 10px auto 15px auto;
+					padding: 10px;
+					font-style: italic;
+					letter-spacing: 1px;
+					border: 2px solid black;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+				}
+
+				#zawartosc{
+					width: 900px;
+					margin: 25px auto 25px auto;
+					padding: 25px;
+					font-size: 18px;
+					border-radius: var(--obramowanie);
+					background-color: #ffc400;
+				}
+
+				#pokaz{
+					border: 1px solid black;
+					background-color: orange;
+				}
+
+				#pokaz > span{
+					cursor: pointer;
+				}
+
+				p{
+					font-family: arial;
+				}
+
+				#stopka{
+					width: 950px;
+					margin: 15px auto 10px auto;
+					padding: 10px;
+					font-family: arial;
+					font-weight: bold;
+					border-radius: var(--obramowanie);
+					background-color: #d84315;
+					text-shadow: 0.5px 0.5px 1px black;
+				}
+			</style>
+			<link rel="apple-touch-icon" sizes="180x180" href="../../favicon-touch-icon.webp"/>
+      		<link rel="icon" type="image/webp" sizes="32x32" href="../../favicon-32x32.webp"/>
+      		<link rel="icon" type="image/webp" sizes="16x16" href="../../favicon-16x16.webp"/>
+			<link rel="shortcut icon" href="../../favicon.ico"/>
+		</head>
+			<body>
+				<div id="kontener">
+					<div id="naglowek"><h1>QuerySelector</h1></div>
+
+					<div id="zawartosc">
+						<div id="pokaz">
+							<h3>Przykład 1</h3>
+							<p>let zmienna = document.getElementById(&quot;kliknij&quot;);<br/>zmienna.addEventListener(&quot;click&quot;,()=&gt;{<br/>let selektor = document.querySelector(&quot;span&quot;);<br/>selektor.style.color = &quot;blue&quot;;<br/>selektor.style.fontWeight = &quot;bold&quot;;<br/>selektor.textContent = &quot;Mam teraz niebieski kolor i pogrubienie!&quot;;});</p>
+							<span id="kliknij">Kliknij mnie, a pokażę ci działanie funkcji querySelector, pobierając element za pomocą nazwy znacznika.</span><br/><br/>
+
+							<h3>Przykład 2</h3>
+							<p>let zmienna2 = document.getElementById(&quot;kliknij2&quot;);<br/>zmienna2.addEventListener(&quot;click&quot;,()=&gt;{<br/>let selektor2 = document.querySelector(&quot;.przyklad&quot;);<br/>selektor2.style.color = &quot;red&quot;;<br/>selektor2.style.fontWeight = &quot;bold&quot;;<br/>selektor2.textContent = &quot;Mam teraz czerwony kolor i pogrubienie!&quot;;});</p>
+							<span id="kliknij2" class="przyklad">Kliknij mnie, a pokażę ci działanie funkcji querySelector, pobierając element za pomocą klasy.</span><br/><br/>
+
+							<h3>Przykład 3</h3>
+							<p>let zmienna3 = document.getElementById(&quot;kliknij3&quot;);<br/>zmienna3.addEventListener(&quot;click&quot;,()=&gt;{<br/>let selektor3 = document.querySelector(&quot;#kliknij3 &gt; span[alt]&quot;);<br/>selektor3.style.color = &quot;brown&quot;;<br/>selektor3.style.fontWeight = &quot;bold&quot;;<br/>selektor3.textContent = &quot;Mam teraz brązowy kolor i pogrubienie!&quot;;});</p>
+							<span id="kliknij3"><span alt="przyklad">Kliknij mnie, a pokażę ci działanie funkcji querySelector, pobierając element za pomocą parametru alt.</span></span><br/><br/>
+						</div>
+					</div>
+
+					<div id="stopka">&copy; 2024 Szulczyk - Przemysław Szułczyński</div>
+				</div>
+				<script>
+					window.addEventListener("load",()=>{
+						let zmienna = document.getElementById("kliknij");
+						zmienna.addEventListener("click",()=>{
+							let selektor = document.querySelector("span");
+							selektor.style.color = "blue";
+							selektor.style.fontWeight = "bold";
+							selektor.textContent = "Mam teraz niebieski kolor i pogrubienie!";
+							selektor.style.cursor = "default";
+						});
+						
+						let zmienna2 = document.getElementById("kliknij2");
+						zmienna2.addEventListener("click",()=>{
+							let selektor2 = document.querySelector(".przyklad");
+							selektor2.style.color = "red";
+							selektor2.style.fontWeight = "bold";
+							selektor2.textContent = "Mam teraz czerwony kolor i pogrubienie!";
+							selektor2.style.cursor = "default";
+						});
+						
+						let zmienna3 = document.getElementById("kliknij3");
+						zmienna3.addEventListener("click",()=>{
+							let selektor3 = document.querySelector("#kliknij3 > span[alt]");
+							selektor3.style.color = "brown";
+							selektor3.style.fontWeight = "bold";
+							selektor3.textContent = "Mam teraz brązowy kolor i pogrubienie!";
+							selektor3.style.cursor = "default";
+						});
+					});
+				</script>
+			</body>
+	</html>
