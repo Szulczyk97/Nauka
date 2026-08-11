@@ -1,13 +1,13 @@
 # ***[Projekt Nauka](https://szulczyk.pl/projekt-4/nauka)***
 
 ## 🖼️ ***Zrzuty ekranu***
-![Obrazek 1](.github/ss1.webp)
+![Obrazek 1](dokumentacja/zrzuty-ekranu/ss1.webp)
 
-![Obrazek 2](.github/ss5.webp)
+![Obrazek 2](dokumentacja/zrzuty-ekranu/ss5.webp)
 
-![Obrazek 3](.github/ss7.webp)
+![Obrazek 3](dokumentacja/zrzuty-ekranu/ss7.webp)
 
-![Obrazek 4](.github/ss9.webp)
+![Obrazek 4](dokumentacja/zrzuty-ekranu/ss9.webp)
 
 <br/>
 
